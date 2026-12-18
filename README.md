@@ -101,6 +101,8 @@ Discord (außer mit „Discord in Clips voll“, siehe [7](#7-clips-aufnehmen)),
 ### Programme
 Jedes Programm einzeln: eigener Regler (zusätzlich zum Kanal), stumm, Kanal wählen und mit dem Schild-Symbol den Stream-Schutz nur für dieses Programm an- oder ausschalten. Darunter steht, was mit dem Programm gerade passiert, zum Beispiel „Stream hört es voll“ oder „Bitte einmal neu starten“.
 
+Auch die **Systemklänge** von Windows (Benachrichtigungen, Fehlertöne) tauchen als eigenes „Programm“ auf und lassen sich so leiser stellen oder stummschalten. Einen Stream-Schutz gibt es für sie nicht, nur die Lautstärke für dich.
+
 ### Mikrofon
 **Ohne BEACN Mic** bearbeitet Pegel deine Stimme selbst:
 - **Automatisch einstellen:** Pegel hört gut 10 Sekunden zu (still sein, leises Rauschen im Kopfhörer, dann sprechen) und stellt Verstärkung, Rauschsperre, Kompressor, Echo-Schutz, Klangfarbe und Hintergrundfilter passend ein.
@@ -184,6 +186,7 @@ Clip-Programme nehmen auf zwei Arten auf. Je nachdem stellst du in Pegel etwas a
 **Alles, was du hörst** (NVIDIA, AMD, Xbox Game Bar):
 - Diese Programme nehmen deinen Kopfhörer-Ton auf, also genau deine Mischung.
 - Stell dir die Lautstärken in Pegel so ein, wie der Clip klingen soll. Lieber die Regler in Pegel höher und die Windows-Lautstärke niedriger, dann werden die Clips nicht zu leise.
+- Pegel hält diese Aufnahme-Programme selbst auf 100 %, damit sie den Clip nicht noch zusätzlich leiser machen. Du musst dafür nichts einstellen.
 
 Als Mikrofon im Clip-Programm immer dein echtes Mikrofon wählen (mit BEACN: „Microphone (BEACN Mic)“).
 
@@ -247,7 +250,7 @@ Was sich in jeder Version geändert hat, steht in **AENDERUNGEN.md** im Pegel-Or
 | Jemand hört sich doppelt / Echo | Mikrofon „Automatisch einstellen“, Kopfhörer etwas leiser, keine Lautsprecher benutzen, in Discord Echoentfernung an |
 | Stimmen in Clips sind leise | Siehe [Clips aufnehmen](#7-clips-aufnehmen) |
 | Ton knackt oder stottert | Einstellungen → „Extra stabil“ einschalten |
-| „Automatisch einstellen“ hört mich nicht | Richtiges Mikrofon als Windows-Standard? Näher ans Mikrofon (etwa eine Handbreit) und normal laut sprechen |
+| „Automatisch einstellen“ hört mich nicht | Zuerst die **Mikrofon-Berechtigung**: Windows-Einstellungen → Datenschutz → Mikrofon: „Mikrofonzugriff“ und ganz unten „Desktop-Apps den Zugriff erlauben“ einschalten. Pegel bietet dafür einen Knopf an. Danach: richtiges Mikrofon als Windows-Standard, nicht stumm/auf 0, näher ran (etwa eine Handbreit) und normal laut sprechen |
 | Discord: „Ausgabegerät auf Standard“ | In Discord unter Sprache & Video das Ausgabegerät auf „Standard“ stellen und Discord neu starten |
 | Mix-Create-Display hängt | BEACN → „Display neu verbinden“, notfalls USB-Kabel kurz ab- und wieder anstecken |
 | Pegel reagiert gar nicht | Unten rechts neben der Uhr Rechtsklick aufs Pegel-Symbol → Beenden, dann „Pegel starten“ |
