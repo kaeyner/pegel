@@ -1,2 +1,287 @@
-# pegel
-Pegel - Lautstärke pro Programm, Stream bleibt laut
+# Pegel – Mischpult für Windows
+
+Mit Pegel regelst du Spiel, Browser, Musik und Discord **einzeln für dich**. Wer deinen **Discord-Stream** schaut, hört Spiel und Programme trotzdem **in voller Lautstärke**. Dazu kommen ein Mikrofon mit Profi-Effekten, ein Kopfhörer-Equalizer und die Steuerung von BEACN-Geräten ohne BEACN-App.
+
+**Download:** [Pegel.zip (neueste Version)](https://github.com/kaeyner/pegel/releases/latest/download/Pegel.zip) · [Alle Versionen](https://github.com/kaeyner/pegel/releases)
+
+---
+
+## Inhalt
+1. [Installieren und starten](#1-installieren-und-starten)
+2. [Der Start-Check](#2-der-start-check)
+3. [So funktioniert Pegel](#3-so-funktioniert-pegel)
+4. [Die Seiten im Überblick](#4-die-seiten-im-überblick)
+5. [Discord richtig einstellen](#5-discord-richtig-einstellen)
+6. [Windows richtig einstellen](#6-windows-richtig-einstellen)
+7. [Clips aufnehmen](#7-clips-aufnehmen)
+8. [BEACN Mic und Mix Create](#8-beacn-mic-und-mix-create)
+9. [Updates](#9-updates)
+10. [Wenn etwas nicht klappt](#10-wenn-etwas-nicht-klappt)
+11. [Pegel beenden oder entfernen](#11-pegel-beenden-oder-entfernen)
+12. [Für Bastler: selbst weiterbauen](#12-für-bastler-selbst-weiterbauen)
+
+---
+
+## 1. Installieren und starten
+
+1. **Pegel.zip** herunterladen (Link oben).
+2. Rechtsklick auf die zip → **„Alle extrahieren“**. Den Ordner an einen festen Platz legen, zum Beispiel unter `Dokumente\Pegel`. Nicht im Download-Ordner lassen, wenn du ihn dort öfter aufräumst.
+3. Im Ordner **„Pegel starten“** doppelklicken.
+   - Fragt Windows „Der Computer wurde durch Windows geschützt“: auf **„Weitere Informationen“** → **„Trotzdem ausführen“**. Pegel ist nicht bei Microsoft registriert, deshalb fragt Windows nach.
+4. Pegel öffnet sich in einem eigenen Fenster und beginnt mit dem **Start-Check**.
+
+**Voraussetzung:** Windows 11 oder ein aktuelles Windows 10. Sonst muss nichts installiert werden.
+
+Pegel läuft danach unten rechts neben der Uhr (Taskleisten-Symbol). Ein Klick darauf öffnet das Fenster. Schließt du das Fenster, läuft Pegel sparsam im Hintergrund weiter.
+
+---
+
+## 2. Der Start-Check
+
+Der Start-Check ist eine Checkliste, die dich **Schritt für Schritt** durch alles führt, was für perfekten Ton nötig ist. Du findest ihn links im Menü unter **„Start-Check“** und in den Einstellungen.
+
+- Beim allerersten Start öffnet Pegel ihn von selbst.
+- Was Pegel selbst prüfen kann (zum Beispiel ob Discord das richtige Mikrofon nutzt), hakt es **von allein ab**.
+- Den Rest hakst du mit **„Erledigt“** ab. Optionale Punkte kannst du mit **„Brauche ich nicht“** wegklicken.
+- Der nächste offene Schritt ist blau umrandet. **„Zum nächsten Schritt“** springt direkt hin.
+- **„Von vorn“** öffnet alle selbst abgehakten Punkte wieder.
+
+Die Punkte passen sich deinem PC an. Mit einem BEACN Mic geht es zum Beispiel um das Mic statt um virtuelle Kabel.
+
+| Schritt | Worum es geht |
+|---|---|
+| So funktioniert Pegel | Was die Balken „Ich“ und „Stream“ bedeuten |
+| Stream-Schutz einrichten | Damit der Stream immer voll laut ist (siehe [3](#3-so-funktioniert-pegel)) |
+| Richtiges Hörgerät | Worüber du hörst |
+| Windows-Standardgeräte | Kopfhörer und Mikrofon als Standard in Windows |
+| BEACN übernehmen | Nur mit BEACN-Geräten |
+| Mikrofon automatisch einstellen | Pegel misst dein Mikrofon und stellt es ein |
+| Mikrofon in Windows auf 100 % | Mit einem Klick |
+| Discord nimmt das richtige Mikrofon | Prüft Pegel live, sobald du im Sprachkanal bist |
+| Discord-Einstellungen | Siehe [5](#5-discord-richtig-einstellen) |
+| Windows spielt dein Mikrofon nicht selbst ab | Sonst landet deine Stimme im Stream |
+| Windows macht nichts leiser | Siehe [6](#6-windows-richtig-einstellen) |
+| Pegel mit Windows starten | Damit der Stream-Schutz nach jedem Neustart läuft |
+| Tastenkürzel, Clips, Streamen, Kanäle, Profile | Die Feinheiten |
+
+---
+
+## 3. So funktioniert Pegel
+
+### Zwei Lautstärken: „Ich“ und „Stream“
+Im **Mixer** hat jeder Kanal (Spiel, Browser, Musik …) zwei Balken:
+
+- **Ich**: Wie laut **du** etwas hörst. Den stellst du ein.
+- **Stream**: Wie laut es die Zuschauer in deinem **Discord-Stream** hören. Der bleibt immer auf 100 % (Schloss-Symbol).
+
+So kannst du dir das Spiel leise stellen, um deine Freunde gut zu verstehen, und im Stream ist es trotzdem gut zu hören.
+
+### Der Stream-Schutz (die Technik dahinter, kurz)
+Pegel legt deine Programme auf ein Gerät, das du nicht benutzt (das **„stille Gerät“**, zum Beispiel den Ton deines Monitors), und schaltet es stumm. Dort nimmt Discord sie in voller Lautstärke auf. Gleichzeitig spielt Pegel dir alles in **deiner** Lautstärke auf dem Kopfhörer vor, und zwar so, dass es nicht ein zweites Mal im Stream landet.
+
+- Ein freies Gerät findet Pegel meistens selbst: den Ton von Monitor oder Fernseher (HDMI/DisplayPort), einen Digitalausgang oder die Lautsprecher-Buchse des Mainboards.
+- Gibt es keins, hilft das kostenlose [VB-CABLE](https://vb-audio.com/Cable/). Installieren, PC neu starten, fertig.
+- Programme, die schon liefen, als du den Stream-Schutz eingeschaltet hast, müssen eventuell **einmal neu gestartet** werden. Pegel sagt dir dann, welche.
+
+### Was nie umgeleitet wird
+Discord (außer mit „Discord in Clips voll“, siehe [7](#7-clips-aufnehmen)), OBS, Voicemeeter, TeamSpeak, Wave Link, SteelSeries Sonar und die BEACN-App. Diese Programme hört Pegel nur an, verändert sie aber nicht.
+
+---
+
+## 4. Die Seiten im Überblick
+
+### Mixer
+- Ein Streifen pro Kanal, dazu **Ausgang** (deine Gesamtlautstärke) und **Mikrofon**.
+- **Programme in Kanäle ziehen:** Das Programm-Symbol unten im Streifen mit der Maus in einen anderen Kanal ziehen. Neue Programme sortiert Pegel selbst ein (Discord → Chat, Browser → Browser, Spotify → Musik …).
+- **„+“** legt einen neuen Kanal an, **„…“** benennt ihn um, gibt ihm Farbe und Symbol oder löscht ihn.
+- **An/Stumm** unten am Streifen. Stumm gilt nur für dich, der Stream hört weiter.
+- Oben rechts: das **Profil** wechseln und der Zustand des Stream-Schutzes.
+- Beim Mikrofon: **„Stream an/aus“**. Ob deine Stimme zusätzlich im Discord-Stream zu hören sein soll (Standard: aus, weil man dich im Sprachkanal ohnehin hört).
+
+### Programme
+Jedes Programm einzeln: eigener Regler (zusätzlich zum Kanal), stumm, Kanal wählen und mit dem Schild-Symbol den Stream-Schutz nur für dieses Programm an- oder ausschalten. Darunter steht, was mit dem Programm gerade passiert, zum Beispiel „Stream hört es voll“ oder „Bitte einmal neu starten“.
+
+### Mikrofon
+**Ohne BEACN Mic** bearbeitet Pegel deine Stimme selbst:
+- **Automatisch einstellen:** Pegel hört gut 10 Sekunden zu (still sein, leises Rauschen im Kopfhörer, dann sprechen) und stellt Verstärkung, Rauschsperre, Kompressor, Echo-Schutz, Klangfarbe und Hintergrundfilter passend ein.
+- **Klang:** Natürlich, Klar, Bassig, Warm oder Podcast.
+- **Mikrofon-Effekte:** Damit Discord die bearbeitete Stimme bekommt, schickt Pegel sie an ein virtuelles Kabel (z. B. VB-CABLE). In Discord wählst du dann „CABLE Output“ als Mikrofon. Ohne Kabel hört Discord dein Mikrofon unbearbeitet, das geht auch.
+- **Mikrofon-Kanal:** Für Soundkarten, bei denen das Mikrofon nur links oder rechts ankommt.
+- **Hintergrundgeräusche entfernen** (Aus, Leicht, Mittel, Stark), **Rauschsperre**, **Kompressor**, **S-Laute zähmen**, **Bass**, **Klarheit**, **Klangfarbe** (Equalizer).
+- **Mithören:** Deine eigene Stimme leise im Kopfhörer.
+- **Echo-Schutz:** Wenn andere reden, lässt Pegel nur deine Stimme durch, nicht ihren Ton aus deinem Kopfhörer.
+
+**Mit BEACN Mic** wird alles direkt im Mic eingestellt, siehe [8](#8-beacn-mic-und-mix-create).
+
+### Kopfhörer
+- **Equalizer** mit Voreinstellungen für alles, was über Pegel läuft. Punkte ziehen, Werte eintippen.
+- **Extra laut:** Bis zu achtmal lauter, wenn dir trotz voller Regler alles zu leise ist. Ein Begrenzer verhindert Kratzen. Nur für dich, der Stream bleibt gleich.
+
+### Profile
+Speichere deine Einstellung, zum Beispiel als „Zocken“ oder „Stream“. Ein Profil kann **automatisch laden**, sobald ein bestimmtes Spiel läuft, und danach kommt dein vorheriges zurück. Mit einem Tastenkürzel wechselst du der Reihe nach durch.
+
+### Einstellungen
+- **Updates:** Version, nach Updates suchen, was neu ist.
+- **Einrichtung:** Start-Check öffnen.
+- **Ton:**
+  - **Stream-Schutz** an, aus oder ändern.
+  - **Worüber hörst du?**
+  - **Extra stabil:** Gegen Knacken auf schwächeren PCs.
+  - **Extra laut**
+  - **Spiel im Stream und in Clips:** Wie laut Spiel und Programme im Stream und in Clips sind. Für dich ändert sich nichts.
+  - **Discord in Clips voll:** Siehe [7](#7-clips-aufnehmen).
+- **Im Spiel:**
+  - **Tastenkürzel:** Mikrofon stumm/an (Standard Strg+Alt+F9) und nächstes Profil (Strg+Alt+F10). Sie funktionieren auch mitten im Spiel.
+  - **Anzeige im Bild:** „Mikrofon stumm“ oben am Bildschirm.
+  - **Automatisch leiser:** Spiel und Musik werden für dich leiser, sobald jemand in Discord spricht.
+- **Darstellung:** Hell/Dunkel, Stil (Glas, Schlicht, Gamer, Kontrast), Farbe, Hintergrund, Leichte Darstellung (spart Grafikleistung).
+- **Programm:** Mit Windows starten, Desktop-Verknüpfung, Pegel beenden.
+
+---
+
+## 5. Discord richtig einstellen
+
+In Discord unten links aufs **Zahnrad** → **Sprache & Video**:
+
+| Einstellung | Wert | Warum |
+|---|---|---|
+| Eingabegerät | Mit BEACN Mic: **„Microphone (BEACN Mic)“**. Mit Pegels Effekten: **„CABLE Output“**. Sonst dein Mikrofon | Damit Discord die richtige Stimme bekommt. Pegel prüft das live |
+| Ausgabegerät | **„Standard“** | Damit du Discord über deinen Kopfhörer hörst und Pegel es für Clips voll halten kann |
+| Eingabeempfindlichkeit | „Automatisch bestimmen“ **aus**, Regler **ganz nach links** | Wann man dich hört, entscheidet die Geräusch-Sperre |
+| Rauschunterdrückung | **„Keine“** | Doppelt gefiltert klingt die Stimme blechern |
+| Echoentfernung | **an** | Zusätzlicher Schutz vor Echo |
+| Automatische Verstärkungsregelung | **aus** | Sonst verstellt Discord deine Lautstärke |
+| Abschwächung | **0 %** | Sonst macht Discord Spiel und Musik auch **im Stream** leiser, sobald jemand spricht. Für dich übernimmt das Pegels „Automatisch leiser“ |
+
+**Streamen:** Im Sprachkanal auf **„Bildschirm teilen“** und das **Spiel als Anwendung** wählen. Der Spielton geht voll in den Stream. Deine Stimme und die deiner Freunde hören die Zuschauer über den Sprachkanal, nicht doppelt.
+
+**Lautstärke einzelner Freunde:** Rechtsklick auf die Person → Benutzerlautstärke (bis 200 %).
+
+---
+
+## 6. Windows richtig einstellen
+
+Alles in **Windows-Sound**. Der Start-Check hat dafür einen Knopf, oder: Windows-Taste, „Sound“ eintippen → „Soundeinstellungen“ → „Weitere Soundeinstellungen“.
+
+- **Wiedergabe:** Dein Kopfhörer per Rechtsklick → **„Als Standardgerät festlegen“**.
+- **Aufnahme:** Dein Mikrofon als Standardgerät. Mit BEACN: „Microphone (BEACN Mic)“, nicht „Voice Chat Mic“. Pegel erkennt solche Zwischenwege inzwischen selbst.
+- **Aufnahme → Mikrofon → Eigenschaften → Abhören:** „Dieses Gerät als Wiedergabequelle verwenden“ muss **aus** sein. Sonst spielt Windows deine Stimme selbst ab, und sie landet im Stream. Pegel erkennt das und schaltet es mit einem Klick ab.
+- **Aufnahme → Mikrofon → Eigenschaften → Pegel:** **100 %**. Pegel hat dafür einen Knopf.
+- **Kommunikation:** **„Nichts unternehmen“**. Sonst dämpft Windows alle anderen Programme, sobald Discord läuft.
+
+---
+
+## 7. Clips aufnehmen
+
+Clip-Programme nehmen auf zwei Arten auf. Je nachdem stellst du in Pegel etwas anderes ein.
+
+**Programm für Programm** (Discord-Clips, Medal, Steam, Outplayed):
+- Sie nehmen jedes Programm in der Lautstärke auf, die Windows ihm gibt. Spiel und Musik sind dort dank Stream-Schutz voll laut.
+- **„Discord in Clips voll“** (Einstellungen → Ton) einschalten. Dann bekommen Clips die Stimmen deiner Freunde immer voll, du hörst sie weiter in deiner Lautstärke. Dafür muss in Discord das Ausgabegerät auf **„Standard“** stehen.
+- Ist das Spiel im Clip zu laut gegenüber den Stimmen: **„Spiel im Stream und in Clips“** zurückdrehen, zum Beispiel auf 50 %. Für dich ändert sich nichts, und Discord bleibt voll.
+- **Discord-Clips:** Discord → Einstellungen → Clips: einschalten und das Tastenkürzel merken.
+
+**Alles, was du hörst** (NVIDIA, AMD, Xbox Game Bar):
+- Diese Programme nehmen deinen Kopfhörer-Ton auf, also genau deine Mischung.
+- Stell dir die Lautstärken in Pegel so ein, wie der Clip klingen soll. Lieber die Regler in Pegel höher und die Windows-Lautstärke niedriger, dann werden die Clips nicht zu leise.
+
+Als Mikrofon im Clip-Programm immer dein echtes Mikrofon wählen (mit BEACN: „Microphone (BEACN Mic)“).
+
+---
+
+## 8. BEACN Mic und Mix Create
+
+Pegel kann die **BEACN-App ersetzen**. Die Seite **BEACN** erscheint nur, wenn ein BEACN-Gerät angeschlossen ist.
+
+**Übernehmen:** BEACN → **„Pegel übernehmen“** → wählen, worüber du hörst.
+- Pegel schließt die BEACN-App, solange es die Geräte steuert. Beides gleichzeitig geht nicht.
+- Deine Mic-Einstellungen werden beim ersten Verbinden **automatisch gesichert**.
+- Am besten nicht mitten in einem Discord-Gespräch umstellen, der Ton setzt kurz aus.
+- **Zurück** geht es jederzeit mit „Zurückgeben“. Dann startet die BEACN-App wieder.
+
+**Mikrofon-Seite mit BEACN Mic:** Alles zum Mic steht an einer Stelle und wird **direkt im Mic** eingestellt, ganz ohne virtuelles Kabel:
+- Verstärkung, Ausgang
+- Rauschunterdrückung, Geräusch-Sperre, Kompressor
+- S-Laute, Klarheit, Bass und der Equalizer aus der BEACN-App
+
+**„Automatisch einstellen“** misst dein BEACN Mic:
+- Vor der Messung wird gesichert.
+- Während der 12 Sekunden sind Rauschunterdrückung, Sperre und Kompressor kurz aus, damit Pegel dein echtes Mikrofon hört. Danach gehen sie von selbst wieder an.
+- Danach stellt Pegel Verstärkung, Ausgang, Rauschunterdrückung, Geräusch-Sperre und Kompressor passend ein. Klang, Equalizer und Licht bleiben, wie sie sind.
+
+**BEACN-Seite:**
+- Verbindung
+- **Hörgerät A/B** zum Wechseln, zum Beispiel AirPods und Kopfhörer am Mic
+- Kopfhörer am Mic: Lautstärke, eigene Stimme, Kopfhörer-Art
+- **Licht am Mic**
+- Mix-Create-Display in drei Designs
+- **Sicherungen** zum Zurückspielen
+
+**Mix Create:**
+
+| Bedienelement | Was es tut |
+|---|---|
+| Drehregler | Lautstärke der Pegel-Kanäle, der letzte ist der Ausgang |
+| Regler drücken | Stumm an und aus |
+| Pfeiltasten | Nächste Seite mit Kanälen |
+| Mix-Taste | Hörgerät A/B wechseln |
+| Tasten 1 bis 4 | Profil 1 bis 4 laden |
+
+---
+
+## 9. Updates
+
+Pegel sucht alle 6 Stunden selbst nach Updates und zeigt oben einen Hinweis mit **„Was ist neu?“**. Ein Klick auf **„Jetzt aktualisieren“** lädt das Update, prüft es und startet Pegel neu. Deine Einstellungen bleiben erhalten. Selbst suchen: Einstellungen → Updates → „Nach Updates suchen“.
+
+Was sich in jeder Version geändert hat, steht in **AENDERUNGEN.md** im Pegel-Ordner und bei den [Versionen auf GitHub](https://github.com/kaeyner/pegel/releases).
+
+---
+
+## 10. Wenn etwas nicht klappt
+
+| Problem | Lösung |
+|---|---|
+| Ein Programm ist stumm oder Pegel zeigt „neu starten“ | Das Programm einmal schließen und neu öffnen |
+| Im Stream ist etwas zu leise | Stream-Schutz an? In Discord die **Abschwächung auf 0 %**? Bei Windows-Sound → Kommunikation „Nichts unternehmen“? |
+| Meine Stimme ist doppelt im Stream | In Pegel „Stream aus“ beim Mikrofon, und bei Windows „Diesem Gerät zuhören“ aus (Pegel zeigt dafür einen Hinweis) |
+| Jemand hört sich doppelt / Echo | Mikrofon „Automatisch einstellen“, Kopfhörer etwas leiser, keine Lautsprecher benutzen, in Discord Echoentfernung an |
+| Stimmen in Clips sind leise | Siehe [Clips aufnehmen](#7-clips-aufnehmen) |
+| Ton knackt oder stottert | Einstellungen → „Extra stabil“ einschalten |
+| „Automatisch einstellen“ hört mich nicht | Richtiges Mikrofon als Windows-Standard? Näher ans Mikrofon (etwa eine Handbreit) und normal laut sprechen |
+| Discord: „Ausgabegerät auf Standard“ | In Discord unter Sprache & Video das Ausgabegerät auf „Standard“ stellen und Discord neu starten |
+| Mix-Create-Display hängt | BEACN → „Display neu verbinden“, notfalls USB-Kabel kurz ab- und wieder anstecken |
+| Pegel reagiert gar nicht | Unten rechts neben der Uhr Rechtsklick aufs Pegel-Symbol → Beenden, dann „Pegel starten“ |
+
+Pegel stellt beim Beenden, beim Abmelden und sogar nach einem Absturz alle Programme von selbst wieder zurück.
+
+---
+
+## 11. Pegel beenden oder entfernen
+
+- **Beenden:** Rechtsklick aufs Pegel-Symbol neben der Uhr → Beenden. Alle Programme spielen dann wieder wie gewohnt.
+- **Entfernen:**
+  1. In den Einstellungen „Mit Windows starten“ ausschalten.
+  2. Pegel beenden.
+  3. Den Pegel-Ordner löschen.
+  4. Wenn du willst, auch `%APPDATA%\Pegel`. Dort liegen deine Einstellungen und die BEACN-Sicherungen.
+
+Pegel installiert nichts in Windows und schickt keine Daten weg. Es fragt nur bei GitHub nach, ob es eine neue Version gibt.
+
+---
+
+## 12. Für Bastler: selbst weiterbauen
+
+Öffne den Pegel-Ordner in deinem KI-Programm (Claude Code, Cursor, Copilot usw.) und beschreib, was du willst. Alles Technische für die KI steht in **AGENTS.md** (für Claude zusätzlich in **CLAUDE.md**).
+
+| Datei | Inhalt |
+|---|---|
+| `index.html` | Oberfläche (Aussehen, Seiten, Start-Check) |
+| `motor/Programm.cs` | Steuerung: Programme erkennen, umleiten, speichern, kleiner Server |
+| `motor/Audio.cs` | Ton: Abgreifen, Mischen, Equalizer, Mikrofon-Effekte, Einmessen |
+| `motor/Beacn.cs`, `motor/Pult.cs` | BEACN Mic und Mix Create |
+| `motor/Extras.cs` | Tastenkürzel und Anzeige im Bild |
+| `motor/Update.cs` | Updates |
+| `motor/bauen.cmd` | baut `Pegel.exe` |
+| `Pegel starten.vbs` | baut bei Bedarf und startet |
+
+**Achtung:** Ein Update überschreibt eigene Änderungen. Pegel sichert sie vorher unter `Sicherungen\`. Wer Pegel nur für sich verändert, löscht `motor/update-quelle.txt`, dann kommen keine Updates mehr.
