@@ -251,6 +251,7 @@ Was sich in jeder Version geändert hat, steht in **AENDERUNGEN.md** im Pegel-Or
 | Jemand hört sich doppelt / Echo | Mikrofon „Automatisch einstellen“, Kopfhörer etwas leiser, keine Lautsprecher benutzen, in Discord Echoentfernung an |
 | Stimmen in Clips sind leise | Siehe [Clips aufnehmen](#7-clips-aufnehmen) |
 | Ton knackt oder stottert | Einstellungen → „Extra stabil“ einschalten |
+| Discord-Balken bleibt dauerhaft grün / andere hören mein Hintergrundgeräusch | Die Geräusch-Sperre muss die Pausen schließen. BEACN Mic: einmal **„Neu einmessen“** oder Mikrofon → **Geräusch-Sperre** → Schwelle „Ab“ höher, bis der Balken in der Stille abfällt. Alternativ den Discord-Empfindlichkeitsregler so weit nach rechts, dass er in der Stille nicht auslöst |
 | Ich komme mal lauter, mal leiser an | BEACN Mic: einmal **„Neu einmessen“** (stellt den Kompressor ausgleichend ein). Über Pegels Mikrofon-Effekte: **Lautstärke-Ausgleich** einschalten (ist standardmäßig an) |
 | „Automatisch einstellen“ hört mich nicht | Zuerst die **Mikrofon-Berechtigung**: Windows-Einstellungen → Datenschutz → Mikrofon: „Mikrofonzugriff“ und ganz unten „Desktop-Apps den Zugriff erlauben“ einschalten. Pegel bietet dafür einen Knopf an. Danach: richtiges Mikrofon als Windows-Standard, nicht stumm/auf 0, näher ran (etwa eine Handbreit) und normal laut sprechen |
 | Discord: „Ausgabegerät auf Standard“ | In Discord unter Sprache & Video das Ausgabegerät auf „Standard“ stellen und Discord neu starten |
