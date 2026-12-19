@@ -148,7 +148,7 @@ In Discord unten links aufs **Zahnrad** → **Sprache & Video**:
 
 | Einstellung | Wert | Warum |
 |---|---|---|
-| Eingabegerät | Mit BEACN Mic: **„Microphone (BEACN Mic)“**. Mit Pegels Effekten: **„CABLE Output“**. Sonst dein Mikrofon | Damit Discord die richtige Stimme bekommt. Pegel prüft das live |
+| Eingabegerät | Mit BEACN Mic: **„Microphone (BEACN Mic)“**. Mit Pegels Effekten: **„CABLE Output“**. Sonst dein Mikrofon. **Nicht** „Voice Chat Mic (BEACN Mix Create)“ oder „Standard“ | „Voice Chat Mic“ ist eine **Mischung inkl. Spiel-/Systemton** – dann hören die anderen „alles von dir“. Pegel prüft das live und warnt dich |
 | Ausgabegerät | **„Standard“** | Damit du Discord über deinen Kopfhörer hörst und Pegel es für Clips voll halten kann |
 | Eingabeempfindlichkeit | „Automatisch bestimmen“ **aus**, Regler **ganz nach links** | Wann man dich hört, entscheidet die Geräusch-Sperre |
 | Rauschunterdrückung | **„Keine“** | Doppelt gefiltert klingt die Stimme blechern |
