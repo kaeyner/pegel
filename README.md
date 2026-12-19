@@ -109,7 +109,8 @@ Auch die **Systemklänge** von Windows (Benachrichtigungen, Fehlertöne) tauchen
 - **Klang:** Natürlich, Klar, Bassig, Warm oder Podcast.
 - **Mikrofon-Effekte:** Damit Discord die bearbeitete Stimme bekommt, schickt Pegel sie an ein virtuelles Kabel (z. B. VB-CABLE). In Discord wählst du dann „CABLE Output“ als Mikrofon. Ohne Kabel hört Discord dein Mikrofon unbearbeitet, das geht auch.
 - **Mikrofon-Kanal:** Für Soundkarten, bei denen das Mikrofon nur links oder rechts ankommt.
-- **Hintergrundgeräusche entfernen** (Aus, Leicht, Mittel, Stark), **Rauschsperre**, **Kompressor**, **S-Laute zähmen**, **Bass**, **Klarheit**, **Klangfarbe** (Equalizer).
+- **Hintergrundgeräusche entfernen** (Aus, Leicht, Mittel, Stark, Maximum), **Rauschsperre**, **Kompressor**, **Lautstärke-Ausgleich**, **S-Laute zähmen**, **Bass**, **Klarheit**, **Klangfarbe** (Equalizer).
+- **Lautstärke-Ausgleich** hält deine Stimme auf gleichmäßiger Lautstärke, auch wenn du näher ans Mikro gehst oder dich zurücklehnst. Er regelt langsam über Sekunden (anders als der Kompressor, der kurze Spitzen glättet). Standardmäßig an. Wenn Freunde sagen „mal lauter, mal leiser“, ist das der richtige Regler. „Maximum“ drückt am stärksten, auch in Sprechpausen; bei sehr lauter Umgebung sinnvoll, kann die Stimme aber etwas verarbeitet klingen lassen. Gleichmäßige Geräusche (Lüfter, PC, Straße, Brummen) entfernt Pegel sehr gut; andere Stimmen oder Tastatur direkt während des Sprechens lassen sich damit nicht ganz wegfiltern.
 - **Mithören:** Deine eigene Stimme leise im Kopfhörer.
 - **Echo-Schutz:** Wenn andere reden, lässt Pegel nur deine Stimme durch, nicht ihren Ton aus deinem Kopfhörer.
 
@@ -250,6 +251,7 @@ Was sich in jeder Version geändert hat, steht in **AENDERUNGEN.md** im Pegel-Or
 | Jemand hört sich doppelt / Echo | Mikrofon „Automatisch einstellen“, Kopfhörer etwas leiser, keine Lautsprecher benutzen, in Discord Echoentfernung an |
 | Stimmen in Clips sind leise | Siehe [Clips aufnehmen](#7-clips-aufnehmen) |
 | Ton knackt oder stottert | Einstellungen → „Extra stabil“ einschalten |
+| Ich komme mal lauter, mal leiser an | BEACN Mic: einmal **„Neu einmessen“** (stellt den Kompressor ausgleichend ein). Über Pegels Mikrofon-Effekte: **Lautstärke-Ausgleich** einschalten (ist standardmäßig an) |
 | „Automatisch einstellen“ hört mich nicht | Zuerst die **Mikrofon-Berechtigung**: Windows-Einstellungen → Datenschutz → Mikrofon: „Mikrofonzugriff“ und ganz unten „Desktop-Apps den Zugriff erlauben“ einschalten. Pegel bietet dafür einen Knopf an. Danach: richtiges Mikrofon als Windows-Standard, nicht stumm/auf 0, näher ran (etwa eine Handbreit) und normal laut sprechen |
 | Discord: „Ausgabegerät auf Standard“ | In Discord unter Sprache & Video das Ausgabegerät auf „Standard“ stellen und Discord neu starten |
 | Mix-Create-Display hängt | BEACN → „Display neu verbinden“, notfalls USB-Kabel kurz ab- und wieder anstecken |
