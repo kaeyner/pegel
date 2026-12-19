@@ -218,7 +218,7 @@ Pegel kann die **BEACN-App ersetzen**. Die Seite **BEACN** erscheint nur, wenn e
 - **Hörgerät A/B** zum Wechseln, zum Beispiel AirPods und Kopfhörer am Mic
 - Kopfhörer am Mic: Lautstärke, eigene Stimme, Kopfhörer-Art
 - **Licht am Mic**
-- Mix-Create-Display in drei Designs
+- Mix-Create-Display in vier Designs (Pegel, Balken, Minimal, Kräftig)
 - **Sicherungen** zum Zurückspielen
 
 **Mix Create:**
@@ -229,7 +229,7 @@ Pegel kann die **BEACN-App ersetzen**. Die Seite **BEACN** erscheint nur, wenn e
 | Regler drücken | Stumm an und aus |
 | Pfeiltasten | Nächste Seite mit Kanälen |
 | Mix-Taste | Hörgerät A/B wechseln |
-| Tasten 1 bis 4 | Profil 1 bis 4 laden |
+| Tasten unter den Reglern | **Frei belegbar** (Profil laden, nächstes Profil, Mikrofon stumm, Hörgerät wechseln). Unter BEACN → Mix Create einstellen; ein **Tasten-Test** zeigt beim Drücken, welche Taste es ist |
 
 ---
 
