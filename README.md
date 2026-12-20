@@ -129,6 +129,7 @@ Speichere deine Einstellung, zum Beispiel als „Zocken“ oder „Stream“. Ei
 - **Ton:**
   - **Stream-Schutz** an, aus oder ändern.
   - **Worüber hörst du?**
+  - **Zusätzliche Ausgänge (gleichzeitig):** Gib denselben Ton auf mehrere Geräte zugleich aus – z. B. Boxen am PC und Subwoofer am Monitor. Jedes Gerät einzeln an/aus, zum schnellen Umschalten. Läuft über Pegels Mix, also bei eingeschaltetem Stream-Schutz.
   - **Extra stabil:** Gegen Knacken auf schwächeren PCs.
   - **Extra laut**
   - **Spiel im Stream und in Clips:** Wie laut Spiel und Programme im Stream und in Clips sind. Für dich ändert sich nichts.
