@@ -134,7 +134,7 @@ Speichere deine Einstellung, zum Beispiel als „Zocken“ oder „Stream“. Ei
   - **Extra laut**
   - **Spiel im Stream und in Clips:** Wie laut Spiel und Programme im Stream und in Clips sind. Für dich ändert sich nichts.
   - **Discord in Clips voll:** Siehe [7](#7-clips-aufnehmen).
-- **Soundkarte:** Pegel erkennt automatisch deine Soundkarten samt Modell, zeigt das aktive Wiedergabegerät mit Format (kHz, Bit, Kanäle) und ob Exklusivmodus und Audioverbesserungen an sind. Zum Ändern führt ein Knopf direkt in die Windows-Soundeinstellungen (sicher, nichts wird im Hintergrund verstellt).
+- **Soundkarte:** Eigener Reiter links. Oben groß das aktive Wiedergabegerät mit Live-Pegel, Abtastrate/Bit/Kanäle als Kacheln, Lautstärke sowie Exklusivmodus und Audioverbesserungen. Darunter jede erkannte Soundkarte als eigene Kachel mit Anschlussart (USB, PCIe, HD-Audio …), Hersteller, Treiber-Version samt Datum und Status; die aktive Karte ist hervorgehoben. Zum Ändern führt ein Knopf direkt in die Windows-Soundeinstellungen (sicher, nichts wird im Hintergrund verstellt).
 - **Im Spiel:**
   - **Tastenkürzel:** Mikrofon stumm/an (Standard Strg+Alt+F9) und nächstes Profil (Strg+Alt+F10). Sie funktionieren auch mitten im Spiel.
   - **Anzeige im Bild:** „Mikrofon stumm“ oben am Bildschirm.
