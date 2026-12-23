@@ -27,7 +27,7 @@ Mit Pegel regelst du Spiel, Browser, Musik und Discord **einzeln für dich**. We
 1. **Pegel.zip** herunterladen (Link oben).
 2. Rechtsklick auf die zip → **„Alle extrahieren“**. Den Ordner an einen festen Platz legen, zum Beispiel unter `Dokumente\Pegel`. Nicht im Download-Ordner lassen, wenn du ihn dort öfter aufräumst.
 3. Im Ordner **„Pegel starten“** doppelklicken.
-   - Fragt Windows „Der Computer wurde durch Windows geschützt“: auf **„Weitere Informationen“** → **„Trotzdem ausführen“**. Pegel ist nicht bei Microsoft registriert, deshalb fragt Windows nach.
+   - Fragt Windows „Der Computer wurde durch Windows geschützt“: auf **„Weitere Informationen“** → **„Trotzdem ausführen“**. Pegel ist digital signiert („Pegel“), aber noch nicht bei Microsoft als bekannt registriert, deshalb fragt Windows beim ersten Mal nach.
 4. Pegel öffnet sich in einem eigenen Fenster und beginnt mit dem **Start-Check**.
 
 **Voraussetzung:** Windows 11 oder ein aktuelles Windows 10. Sonst muss nichts installiert werden.
@@ -140,7 +140,7 @@ Speichere deine Einstellung, zum Beispiel als „Zocken“ oder „Stream“. Ei
   - **Anzeige im Bild:** „Mikrofon stumm“ oben am Bildschirm.
   - **Automatisch leiser:** Spiel und Musik werden für dich leiser, sobald jemand in Discord spricht.
 - **Darstellung:** Hell/Dunkel, Stil (Glas, Schlicht, Gamer, Kontrast), Farbe, Hintergrund, Leichte Darstellung (spart Grafikleistung).
-- **Programm:** Mit Windows starten, Desktop-Verknüpfung, Pegel beenden.
+- **Programm:** Mit Windows starten, Desktop-Verknüpfung, **Pegel vertrauen** und Pegel beenden. Mit „Pegel vertrauen“ trägst du Pegels Signatur einmalig auf deinem PC als vertrauenswürdig ein. Windows fragt dabei selbst nach, bestätige mit „Ja“. Das hilft gegen Fehlalarme vom Virenscanner. Ist es schon erledigt, steht dort ein Haken.
 
 ---
 
@@ -262,6 +262,7 @@ Was sich in jeder Version geändert hat, steht in **AENDERUNGEN.md** im Pegel-Or
 | Discord: „Ausgabegerät auf Standard“ | In Discord unter Sprache & Video das Ausgabegerät auf „Standard“ stellen und Discord neu starten |
 | Mix-Create-Display hängt | BEACN → „Display neu verbinden“, notfalls USB-Kabel kurz ab- und wieder anstecken |
 | Pegel reagiert gar nicht | Unten rechts neben der Uhr Rechtsklick aufs Pegel-Symbol → Beenden, dann „Pegel starten“ |
+| Virenschutz meldet Pegel oder schließt es von selbst | Fehlalarm, weil Pegel (noch) nicht weit verbreitet ist. Im Defender-Fenster einmal **„Auf Gerät zulassen“** wählen. Pegel ist signiert. Unter **Einstellungen → Programm → Pegel vertrauen** trägst du die Signatur mit einem Klick auf deinem PC als vertrauenswürdig ein |
 
 Pegel stellt beim Beenden, beim Abmelden und sogar nach einem Absturz alle Programme von selbst wieder zurück.
 
