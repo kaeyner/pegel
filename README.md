@@ -237,7 +237,7 @@ Pegel kann die **BEACN-App ersetzen**. Die Seite **BEACN** erscheint nur, wenn e
 
 ## 9. Updates
 
-Pegel sucht alle 6 Stunden selbst nach Updates und zeigt oben einen Hinweis mit **„Was ist neu?“**. Ein Klick auf **„Jetzt aktualisieren“** lädt das Update, prüft es und startet Pegel neu. Deine Einstellungen bleiben erhalten. Selbst suchen: Einstellungen → Updates → „Nach Updates suchen“.
+Pegel sieht alle 10 Minuten selbst nach Updates. Gibt es eine neue Version, gleitet oben im Fenster ein Hinweis herein, egal auf welcher Seite du bist, und Windows meldet sich kurz am Pegel-Symbol unten rechts. Im Hinweis findest du **„Was ist neu?“**. Ein Klick auf **„Jetzt aktualisieren“** lädt das Update, prüft es und startet Pegel neu. Deine Einstellungen bleiben erhalten. Selbst suchen: Einstellungen → Updates → „Nach Updates suchen“.
 
 Was sich in jeder Version geändert hat, steht in **AENDERUNGEN.md** im Pegel-Ordner und bei den [Versionen auf GitHub](https://github.com/kaeyner/pegel/releases).
 
