@@ -124,23 +124,19 @@ Auch die **Systemklänge** von Windows (Benachrichtigungen, Fehlertöne) tauchen
 Speichere deine Einstellung, zum Beispiel als „Zocken“ oder „Stream“. Ein Profil kann **automatisch laden**, sobald ein bestimmtes Spiel läuft, und danach kommt dein vorheriges zurück. Mit einem Tastenkürzel wechselst du der Reihe nach durch.
 
 ### Einstellungen
-- **Updates:** Version, nach Updates suchen, was neu ist.
-- **Einrichtung:** Start-Check öffnen.
+Die Einstellungen sind in vier Reiter aufgeteilt. Pegel merkt sich, welchen du zuletzt offen hattest.
 - **Ton:**
-  - **Stream-Schutz** an, aus oder ändern.
-  - **Worüber hörst du?**
-  - **Zusätzliche Ausgänge (gleichzeitig):** Gib denselben Ton auf mehrere Geräte zugleich aus – z. B. Boxen am PC und Subwoofer am Monitor. Jedes Gerät einzeln an/aus, zum schnellen Umschalten. Läuft über Pegels Mix, also bei eingeschaltetem Stream-Schutz.
-  - **Extra stabil:** Gegen Knacken auf schwächeren PCs.
-  - **Extra laut**
-  - **Spiel im Stream und in Clips:** Wie laut Spiel und Programme im Stream und in Clips sind. Für dich ändert sich nichts.
-  - **Discord in Clips voll:** Siehe [7](#7-clips-aufnehmen).
-- **Soundkarte:** Eigener Reiter links. Oben groß das aktive Wiedergabegerät mit Live-Pegel, Abtastrate/Bit/Kanäle als Kacheln, Lautstärke sowie Exklusivmodus und Audioverbesserungen. Darunter jede erkannte Soundkarte als eigene Kachel mit Anschlussart (USB, PCIe, HD-Audio …), Hersteller, Treiber-Version samt Datum und Status; die aktive Karte ist hervorgehoben. Zum Ändern führt ein Knopf direkt in die Windows-Soundeinstellungen (sicher, nichts wird im Hintergrund verstellt).
+  - *Stream-Schutz:* Stream-Schutz an, aus oder ändern. **Spiel im Stream und in Clips:** Wie laut Spiel und Programme im Stream und in Clips sind, für dich ändert sich nichts. **Discord in Clips voll:** Siehe [7](#7-clips-aufnehmen).
+  - *Wiedergabe:* **Worüber hörst du?**, **Zusätzliche Ausgänge (gleichzeitig)** und **Extra laut**. Mit den zusätzlichen Ausgängen gibst du denselben Ton auf mehrere Geräte zugleich aus, z. B. Boxen am PC und Subwoofer am Monitor. Jedes Gerät lässt sich einzeln an- und ausschalten. Das läuft über Pegels Mix, also nur bei eingeschaltetem Stream-Schutz.
+  - *Bei Problemen:* **Extra stabil** gegen Knacken auf schwächeren PCs.
 - **Im Spiel:**
-  - **Tastenkürzel:** Mikrofon stumm/an (Standard Strg+Alt+F9) und nächstes Profil (Strg+Alt+F10). Sie funktionieren auch mitten im Spiel.
-  - **Anzeige im Bild:** „Mikrofon stumm“ oben am Bildschirm.
-  - **Automatisch leiser:** Spiel und Musik werden für dich leiser, sobald jemand in Discord spricht.
-- **Darstellung:** Hell/Dunkel, Stil (Glas, Schlicht, Gamer, Kontrast), Farbe, Hintergrund, Leichte Darstellung (spart Grafikleistung).
-- **Programm:** Mit Windows starten, Desktop-Verknüpfung, **Pegel vertrauen** und Pegel beenden. Mit „Pegel vertrauen“ trägst du Pegels Signatur einmalig auf deinem PC als vertrauenswürdig ein. Windows fragt dabei selbst nach, bestätige mit „Ja“. Das hilft gegen Fehlalarme vom Virenscanner. Ist es schon erledigt, steht dort ein Haken.
+  - *Tastenkürzel:* Mikrofon stumm/an (Standard Strg+Alt+F9) und nächstes Profil (Strg+Alt+F10). Sie funktionieren auch mitten im Spiel.
+  - *Automatisch leiser:* Spiel und Musik werden für dich leiser, sobald jemand in Discord spricht. Wie viel leiser, stellst du ein.
+  - *Anzeige im Bild:* „Mikrofon stumm“ oben am Bildschirm.
+- **Aussehen:** Hell/Dunkel, Stil (Glas, Schlicht, Gamer, Kontrast), Farbe, Hintergrund und Leichte Darstellung (spart Grafikleistung).
+- **Programm:** Updates (Version, nach Updates suchen, was neu ist), Start-Check, Mit Windows starten, Desktop-Verknüpfung, **Pegel vertrauen** und Pegel beenden.
+- **Soundkarte** ist ein eigener Reiter links. Oben siehst du groß das aktive Wiedergabegerät mit Live-Pegel, Abtastrate/Bit/Kanäle als Kacheln, Lautstärke sowie Exklusivmodus und Audioverbesserungen. Darunter steht jede erkannte Soundkarte als eigene Kachel mit Anschlussart (USB, PCIe, HD-Audio …), Hersteller, Treiber-Version samt Datum und Status. Die aktive Karte ist hervorgehoben. Zum Ändern führt ein Knopf direkt in die Windows-Soundeinstellungen. Das ist sicher, im Hintergrund wird nichts verstellt.
+- **Pegel vertrauen** (unter Programm): Mit „Pegel vertrauen“ trägst du Pegels Signatur einmalig auf deinem PC als vertrauenswürdig ein. Windows fragt dabei selbst nach, bestätige mit „Ja“. Das hilft gegen Fehlalarme vom Virenscanner. Ist es schon erledigt, steht dort ein Haken.
 
 ---
 
@@ -237,7 +233,7 @@ Pegel kann die **BEACN-App ersetzen**. Die Seite **BEACN** erscheint nur, wenn e
 
 ## 9. Updates
 
-Pegel sieht alle 10 Minuten selbst nach Updates. Gibt es eine neue Version, gleitet oben im Fenster ein Hinweis herein, egal auf welcher Seite du bist, und Windows meldet sich kurz am Pegel-Symbol unten rechts. Im Hinweis findest du **„Was ist neu?“**. Ein Klick auf **„Jetzt aktualisieren“** lädt das Update, prüft es und startet Pegel neu. Deine Einstellungen bleiben erhalten. Selbst suchen: Einstellungen → Updates → „Nach Updates suchen“.
+Pegel sieht alle 10 Minuten selbst nach Updates. Gibt es eine neue Version, gleitet oben im Fenster ein Hinweis herein, egal auf welcher Seite du bist, und Windows meldet sich kurz am Pegel-Symbol unten rechts. Im Hinweis findest du **„Was ist neu?“**. Ein Klick auf **„Jetzt aktualisieren“** lädt das Update, prüft es und startet Pegel neu. Deine Einstellungen bleiben erhalten. Selbst suchen: Einstellungen → Programm → „Nach Updates suchen“.
 
 Was sich in jeder Version geändert hat, steht in **AENDERUNGEN.md** im Pegel-Ordner und bei den [Versionen auf GitHub](https://github.com/kaeyner/pegel/releases).
 
@@ -252,7 +248,7 @@ Was sich in jeder Version geändert hat, steht in **AENDERUNGEN.md** im Pegel-Or
 | Meine Stimme ist doppelt im Stream | In Pegel „Stream aus“ beim Mikrofon, und bei Windows „Diesem Gerät zuhören“ aus (Pegel zeigt dafür einen Hinweis) |
 | Jemand hört sich doppelt / Echo | Mikrofon „Automatisch einstellen“, Kopfhörer etwas leiser, keine Lautsprecher benutzen, in Discord Echoentfernung an |
 | Stimmen in Clips sind leise | Siehe [Clips aufnehmen](#7-clips-aufnehmen) |
-| Ton knackt oder stottert | Einstellungen → „Extra stabil“ einschalten |
+| Ton knackt oder stottert | Einstellungen → Ton → „Extra stabil“ einschalten |
 | Discord-Balken bleibt dauerhaft grün / andere hören mein Hintergrundgeräusch | Die Geräusch-Sperre muss die Pausen schließen. BEACN Mic: einmal **„Neu einmessen“** oder Mikrofon → **Geräusch-Sperre** → Schwelle „Ab“ höher, bis der Balken in der Stille abfällt. Alternativ den Discord-Empfindlichkeitsregler so weit nach rechts, dass er in der Stille nicht auslöst |
 | Ich komme mal lauter, mal leiser an | BEACN Mic: einmal **„Neu einmessen“** (stellt den Kompressor ausgleichend ein). Über Pegels Mikrofon-Effekte: **Lautstärke-Ausgleich** einschalten (ist standardmäßig an) |
 | Ich bin beim Reden erst laut, dann wird es leiser | BEACN Mic: einmal **„Neu einmessen“**. Pegel setzt jetzt feste Ansprech- und Abklingzeiten, damit der Kompressor den lauten Wortanfang sofort fasst statt erst verzögert. Prüfe außerdem in Discord, dass die **Automatische Verstärkungsregelung aus** ist |
