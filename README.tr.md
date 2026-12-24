@@ -216,6 +216,7 @@ Pegel **BEACN uygulamasının yerini alabilir**. **BEACN** sayfası sadece bir B
 
 **“Otomatik ayarla”** BEACN Mic'ini ölçer:
 - Önceden hiçbir şeyi değiştirmen gerekmez. Gerekirse Pegel mikrofonu BEACN uygulamasından kendisi devralır, tam olarak BEACN Mic'i ölçer (Windows varsayılanı hangi mikrofon olursa olsun), Windows'ta sesini açar, %100'e getirir ve yönetici hakları olmadan mümkün olduğu kadar Windows'ta mikrofon erişimine izin verir.
+- Her zaman gerçek mikrofon “Microphone (BEACN Mic)” ölçülür, asla BEACN uygulamasının “Audience Mix”, “Voice Chat Mic” veya “VOD Track” gibi ara yolları değil. Mix Create yoksa bunlar da BEACN Mic'e bağlıdır.
 - Ölçümden önce yedek alınır.
 - 12 saniye boyunca gürültü azaltma, kapı ve kompresör, Pegel gerçek mikrofonunu duyabilsin diye kısa süre kapalıdır. Sonrasında kendiliğinden yeniden açılırlar.
 - Ardından Pegel kazancı, çıkışı, gürültü azaltmayı, gürültü kapısını ve kompresörü uygun şekilde ayarlar. Ton, ekolayzır ve ışık olduğu gibi kalır.
