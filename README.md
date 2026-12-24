@@ -94,7 +94,7 @@ Discord (außer mit „Discord in Clips voll“, siehe [7](#7-clips-aufnehmen)),
 - Ein Streifen pro Kanal, dazu **Ausgang** (deine Gesamtlautstärke) und **Mikrofon**.
 - **Programme in Kanäle ziehen:** Das Programm-Symbol unten im Streifen mit der Maus in einen anderen Kanal ziehen. Neue Programme sortiert Pegel selbst ein (Discord → Chat, Browser → Browser, Spotify → Musik …).
 - **„+“** legt einen neuen Kanal an, **„…“** benennt ihn um, gibt ihm Farbe (auch jede eigene über das bunte Farbfeld) und Symbol oder löscht ihn.
-- **Große Bildschirme:** Im Vollbild rücken Seitenleiste und Regler als ein Block in die Mitte, statt sich über die ganze Fläche zu verteilen.
+- **Große Bildschirme:** Im Vollbild (ab etwa 1900 × 1000 Bildpunkten) nutzen die Regler die ganze Breite. Darunter erscheinen Statuskacheln: Discord-Stream (geschützte Programme), **Gerade zu hören** (die drei lautesten Programme mit Pegel), Mikrofon (sprichst du, stumm, Kompressor), Wiedergabe (Gerät, Lautstärke, ob der Ton stabil läuft) sowie Uhrzeit, Datum und aktives Profil. Auf kleineren Fenstern bleiben die Kacheln ausgeblendet.
 - Die **Pegelanzeige** neben jedem Regler steigt schnell und fällt sanft. Ein kleiner Strich zeigt kurz die letzte Spitze, rot heißt: Es war sehr laut.
 - **An/Stumm** unten am Streifen. Stumm gilt nur für dich, der Stream hört weiter.
 - Oben rechts: das **Profil** wechseln und der Zustand des Stream-Schutzes.
