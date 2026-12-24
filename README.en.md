@@ -84,7 +84,7 @@ So you can turn the game down to understand your friends well, and it's still ea
 Pegel puts your apps on a device you don't use (the **“silent device”**, for example your monitor's audio) and mutes it. Discord records them there at full volume. At the same time Pegel plays everything to you in **your** volume on your headphones, in a way that it doesn't end up in the stream a second time.
 
 - Pegel usually finds a free device by itself: the audio of a monitor or TV (HDMI/DisplayPort), a digital output or the mainboard's speaker jack.
-- If there is none, the free [VB-CABLE](https://vb-audio.com/Cable/) helps. Install it, restart the PC, done.
+- If there is none (for example because you only listen through a headset on the BEACN Mic), the free [VB-CABLE](https://vb-audio.com/Cable/) helps. Pegel then offers the button **“Install VB-CABLE”** in the setup: it downloads the official package, Windows asks for permission once, then it continues by itself. If the device does not show up, restart the PC. With **“Continue without stream protection”** you can also skip this step, then the stream hears everything as loud as you do.
 - Apps that were already running when you turned on stream protection may need to be **restarted once**. Pegel tells you which ones.
 
 ### What is never rerouted
