@@ -1,4 +1,4 @@
-﻿# Pegel – Mischpult für Windows
+# Pegel – Mischpult für Windows
 
 Mit Pegel regelst du Spiel, Browser, Musik und Discord **einzeln für dich**. Wer deinen **Discord-Stream** schaut, hört Spiel und Programme trotzdem **in voller Lautstärke**. Dazu kommen ein Mikrofon mit Profi-Effekten, ein Kopfhörer-Equalizer und die Steuerung von BEACN-Geräten ohne BEACN-App.
 
@@ -94,7 +94,7 @@ Discord (außer mit „Discord in Clips voll“, siehe [7](#7-clips-aufnehmen)),
 - Ein Streifen pro Kanal, dazu **Ausgang** (deine Gesamtlautstärke) und **Mikrofon**.
 - **Programme in Kanäle ziehen:** Das Programm-Symbol unten im Streifen mit der Maus in einen anderen Kanal ziehen. Neue Programme sortiert Pegel selbst ein (Discord → Chat, Browser → Browser, Spotify → Musik …).
 - **„+“** legt einen neuen Kanal an, **„…“** benennt ihn um, gibt ihm Farbe (auch jede eigene über das bunte Farbfeld) und Symbol oder löscht ihn.
-- **Große Bildschirme:** Im Vollbild (ab etwa 1900 × 1000 Bildpunkten) nutzen die Regler die ganze Breite. Darunter erscheinen Statuskacheln: Discord-Stream (geschützte Programme), **Gerade zu hören** (die drei lautesten Programme mit Pegel), Mikrofon (sprichst du, stumm, Kompressor), Wiedergabe (Gerät, Lautstärke, ob der Ton stabil läuft) sowie Uhrzeit, Datum und aktives Profil. Lange Gerätenamen stehen in zwei Teilen da: groß der Name, klein darunter der Zusatz in Klammern. Mit eingeschalteten **Effekten** leuchten die Kacheln in ihrer Farbe heller, wenn etwas passiert. Beim Sprechen und bei den lautesten Programmen glitzert es, und ein grüner Punkt atmet, solange der Stream alles hört. Auf kleineren Fenstern bleiben die Kacheln ausgeblendet.
+- **Große Bildschirme:** Im Vollbild (ab etwa 1900 × 1000 Bildpunkten) nutzen die Regler die ganze Breite. Darunter erscheinen Statuskacheln: Discord-Stream (geschützte Programme), **Gerade zu hören** (die drei lautesten Programme mit Pegel), Mikrofon (sprichst du, stumm, Kompressor), Wiedergabe (Gerät, Lautstärke, ob der Ton stabil läuft) sowie Uhrzeit, Datum und aktives Profil. Lange Gerätenamen stehen in zwei Teilen da: groß der Name, klein darunter der Zusatz in Klammern. Mit eingeschalteten **Effekten** leuchten die Kacheln in ihrer Farbe heller, wenn etwas passiert. Beim Sprechen und bei den lautesten Programmen glitzert es, und ein grüner Punkt atmet, solange der Stream alles hört. Auch in kleineren Fenstern (ab etwa 880 Bildpunkten Höhe, z. B. ein halber Bildschirm) erscheinen die Kacheln, dann etwas kleiner, und die Regler werden dafür kürzer: In mittelbreiten Fenstern fehlt die Uhr, in schmalen zusätzlich die Wiedergabe. Ist das Fenster schmal, aber hoch, stehen alle Kacheln in zwei Reihen. In niedrigen Fenstern und auf breiten, flachen Bildschirmen (z. B. einer Touch-Leiste) bleiben sie ausgeblendet, damit die Regler genug Platz haben.
 - Die **Pegelanzeige** neben jedem Regler steigt schnell und fällt sanft. Ein kleiner Strich zeigt kurz die letzte Spitze, rot heißt: Es war sehr laut.
 - **An/Stumm** unten am Streifen. Stumm gilt nur für dich, der Stream hört weiter.
 - Oben rechts: das **Profil** wechseln und der Zustand des Stream-Schutzes.
@@ -218,7 +218,7 @@ Pegel kann die **BEACN-App ersetzen**. Die Seite **BEACN** erscheint nur, wenn e
 - **Hörgerät A/B** zum Wechseln, zum Beispiel AirPods und Kopfhörer am Mic
 - Kopfhörer am Mic: Lautstärke, eigene Stimme, Kopfhörer-Art
 - **Licht am Mic**
-- Mix-Create-Display in vier Designs (Pegel, Balken, Minimal, Kräftig)
+- Mix-Create-Display in fünf Designs (Glas, Pegel, Balken, Minimal, Kräftig). **Glas** sieht aus wie die Statuskacheln in Pegel: echtes Schwarz, jede Karte leuchtet in ihrer Kanalfarbe (heller bei höherer Lautstärke), hat eine Glaskante, einen weichen Schein unter dem Ring mit hellem Spitzen-Punkt und Glitzer, der mit der Lautstärke mehr wird. Beim Drehen funkelt er neu. Mit **Glitzer funkelt** (nur beim Design Glas) wechselt er zusätzlich alle 2 Sekunden in einer Spalte ein wenig, solange der Bildschirm nicht abgedunkelt ist. Dafür schickt Pegel dann ein kleines Bild an das Gerät.
 - **Farben der Regler:** Jeder Kanal und der Ausgang bekommt eine eigene Farbe für Display und Tastenlicht, z. B. Spiel in Grün. Das bunte Feld am Ende öffnet die freie Farbwahl. Die Kanalfarbe gilt auch im Mixer.
 - **Sicherungen** zum Zurückspielen
 
