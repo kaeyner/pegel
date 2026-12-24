@@ -122,11 +122,15 @@ Windows'un **sistem sesleri** (bildirimler, hata sesleri) de kendi “programı�
 - **Kendini dinleme:** kendi sesin kulaklıkta hafifçe.
 - **Yankı koruması:** diğerleri konuşurken Pegel sadece senin sesini geçirir, kulaklığındaki onların sesini değil.
 
-**BEACN Mic ile** her şey doğrudan mikrofonda ayarlanır, bkz. [8](#8-beacn-mic-ve-mix-create).
+**BEACN Mic ile** sayfanın üstünde parlayan bir **“BEACN Mic algılandı”** kartı görünür ve ışık dahil her şey doğrudan mikrofonda ayarlanır. Bkz. [8](#8-beacn-mic-ve-mix-create).
 
 ### Kulaklık
+- Pegel BEACN cihazlarını yönetiyorsa burada üstte **dinleme cihazı A/B** ve (BEACN Mic ile) **BEACN Mic'teki kulaklık** bulunur.
 - Pegel üzerinden geçen her şey için hazır ayarlı **ekolayzır**. Noktaları sürükle, değerleri yaz.
 - **Ekstra yüksek:** kaydırıcılar sonuna kadar açıkken bile her şey çok kısık geliyorsa sekiz kata kadar daha yüksek. Bir sınırlayıcı cızırtıyı önler. Sadece senin için, yayın aynı kalır.
+
+### Mix Create
+Sadece bir BEACN Mix Create bağlıyken görünür. Üstte bir **“Mix Create algılandı”** kartı (bağlantı, yazılım, tasarım), altında ekran, düğme renkleri ile düğmeler ve tuşlar. Bkz. [8](#8-beacn-mic-ve-mix-create).
 
 ### Profiller
 Ayarını kaydet, örneğin “Oyun” veya “Yayın” olarak. Bir profil belirli bir oyun çalışır çalışmaz **otomatik yüklenebilir**, sonrasında önceki profilin geri gelir. Bir klavye kısayoluyla profiller arasında sırayla geçersin.
@@ -143,7 +147,7 @@ Ayarlar dört sekmeye ayrılmıştır. Pegel en son hangisini açık bıraktığ
   - *Ekran üstü gösterge:* ekranın üstünde “Mikrofon sessiz”.
 - **Görünüm:** **Dil** (Otomatik, Deutsch, English, Türkçe; “Otomatik” Windows'un dilini kullanır, Pegel simgesindeki menü, oyun içi bildirimler ve Mix Create ekranı için de), açık/koyu, stil (Cam, Sade, Oyuncu, Kontrast), renk, arka plan (koyu modda **Siyah (OLED)** gri perde olmadan gerçek siyahtır), **efektler** (ses çalarken kaydırıcılar parlar ve ses ne kadar yüksekse o kadar çok sim saçar; düğmeler dokununca içe çöker) hafif görünüm (grafik gücünden tasarruf sağlar, efektleri de kapatır) ve **oyun modu** (varsayılan: açık): bir oyun çalışırken, kenarlıksız tam ekranda (borderless) da, ya da oyun simgeli kanaldaki bir program ses çalarken, Pegel açık pencereyi kendiliğinden tasarruf moduna alır (hafif görünüm gibi, göstergeler 60 yerine saniyede 30 kare). Sonrasında her şey eskisi gibi olur. Genel olarak Pegel pencereyi saniyede en fazla 60 kez çizer, 144 veya 320 Hz'lik hızlı ekranlarda da. Pencere simge durumuna küçültülmüşse ya da tamamen örtülüyse 3 saniye sonra tamamen durur ve Pegel göstergeleri hesaplamayı bırakır. “Yok” arka planında kenar çubuğu ve kartların arkasındaki bulanıklık kaldırılır, çünkü orada görünmez.
 - **Program:** güncellemeler (sürüm, güncellemeleri denetle, yenilikler), kurulum kontrolü, Windows ile başlat, masaüstü kısayolu, **Pegel'e güven** ve Pegel'den çık.
-- **Ses kartı** soldaki ayrı bir sekmedir. Üstte aktif kayıttan yürütme cihazını canlı seviyesiyle, örnekleme hızı/bit/kanalları kutucuklar hâlinde, ses seviyesini, özel modu ve ses geliştirmelerini görürsün. Altında algılanan her ses kartı bağlantı türü (USB, PCIe, HD Audio …), üretici, tarihiyle sürücü sürümü ve durumuyla birlikte kendi kutucuğunda gösterilir. Değiştirmek için bir düğme doğrudan Windows ses ayarlarına götürür. Bu güvenlidir, arka planda hiçbir şey değiştirilmez.
+- **Ses kartı** soldaki ayrı bir sekmedir. Pegel gerçek bir ses kartı algılar algılamaz görünür (dahili veya harici; sanal kablolar, BEACN cihazları ve HDMI üzerinden ses sayılmaz). Üstte aktif kayıttan yürütme cihazını canlı seviyesiyle, örnekleme hızı/bit/kanalları kutucuklar hâlinde, ses seviyesini, özel modu ve ses geliştirmelerini görürsün. Altında algılanan her ses kartı bağlantı türü (USB, PCIe, HD Audio …), üretici, tarihiyle sürücü sürümü ve durumuyla birlikte kendi kutucuğunda gösterilir. Değiştirmek için bir düğme doğrudan Windows ses ayarlarına götürür. Bu güvenlidir, arka planda hiçbir şey değiştirilmez.
 - **Pegel'e güven** (Program altında): “Pegel'e güven” ile Pegel'in imzasını bilgisayarında bir kez güvenilir olarak kaydedersin. Windows kendisi onay ister, “Evet” ile onayla. Bu, virüs tarayıcısının yanlış alarmlarına karşı yardımcı olur. Zaten yapıldıysa orada bir onay işareti görünür.
 
 ---
@@ -201,9 +205,14 @@ Klip programında mikrofon olarak her zaman gerçek mikrofonunu seç (BEACN ile:
 
 ## 8. BEACN Mic ve Mix Create
 
-Pegel **BEACN uygulamasının yerini alabilir**. **BEACN** sayfası sadece bir BEACN cihazı bağlıyken görünür.
+Pegel **BEACN uygulamasının yerini alabilir**. Artık ayrı bir BEACN sayfası yok, her şey ilgili cihazın yanında:
+- **Mikrofon:** “BEACN Mic algılandı” kartı, ses, **mikrofondaki ışık**, yedekler ve “BEACN uygulamasını tekrar kullan”
+- **Kulaklık:** dinleme cihazı A/B ve BEACN Mic'teki kulaklık
+- **Mix Create** (kendi sayfası, sadece bağlıyken): ekran, renkler, düğmeler ve tuşlar
 
-**Devralmak:** BEACN → **“Pegel devralsın”** → neyle dinlediğini seç.
+Mikrofon ve Mix Create sayfalarının üstündeki kartlar mikrofonunun ışık renginde veya vurgu renginde parlar. **Efektler** açıkken konuştuğunda veya ses çalarken daha parlak olur ve ışıldarlar. BEACN bölümleri küçük bir **BEACN** etiketiyle işaretlidir.
+
+**Devralmak:** Mikrofon veya Mix Create → **“Pegel devralsın”** → neyle dinlediğini seç. Bu iki cihaz için birlikte geçerlidir.
 - Pegel cihazları yönettiği sürece BEACN uygulamasını kapatır. İkisi aynı anda olmaz.
 - Mikrofon ayarların ilk bağlantıda **otomatik olarak yedeklenir**.
 - En iyisi bir Discord görüşmesinin ortasında değiştirme, ses kısa süre kesilir.
@@ -221,14 +230,14 @@ Pegel **BEACN uygulamasının yerini alabilir**. **BEACN** sayfası sadece bir B
 - 12 saniye boyunca gürültü azaltma, kapı ve kompresör, Pegel gerçek mikrofonunu duyabilsin diye kısa süre kapalıdır. Sonrasında kendiliğinden yeniden açılırlar.
 - Ardından Pegel kazancı, çıkışı, gürültü azaltmayı, gürültü kapısını ve kompresörü uygun şekilde ayarlar. Ton, ekolayzır ve ışık olduğu gibi kalır.
 
-**BEACN sayfası:**
-- Bağlantı
-- Geçiş için **dinleme cihazı A/B**, örneğin AirPods ve mikrofondaki kulaklık
-- Mikrofondaki kulaklık: ses seviyesi, kendi sesin, kulaklık türü
-- **Mikrofondaki ışık**
-- Altı tasarımda Mix Create ekranı (Cam, Cam + çubuklar, Pegel, Çubuklar, Minimal, Canlı). **Cam**, Pegel'deki durum kutucukları gibi görünür. **Cam + çubuklar** ses seviyesini büyük, parlayan bir çubuk olarak gösterir. Ekran yalnızca bir şey değiştiğinde (ör. bir düğmeyi çevirdiğinde) yeni bir görüntü alır, o zaman da yalnızca değişen kaydırıcılar için. Bu işlem süresinden tasarruf sağlar (2.22'den beri simsiz).
+**Ne nerede:**
+- Bağlantı ve yazılım: Mikrofon veya Mix Create sayfasının üstündeki kartta
+- Geçiş için **dinleme cihazı A/B**, örneğin AirPods ve mikrofondaki kulaklık (Kulaklık)
+- Mikrofondaki kulaklık: ses seviyesi, kendi sesin, kulaklık türü (Kulaklık)
+- Renklerinde önizleme halkalı **mikrofondaki ışık** (Mikrofon)
+- Altı tasarımda Mix Create ekranı (Mix Create sayfası) (Cam, Cam + çubuklar, Pegel, Çubuklar, Minimal, Canlı). **Cam**, Pegel'deki durum kutucukları gibi görünür. **Cam + çubuklar** ses seviyesini büyük, parlayan bir çubuk olarak gösterir. Ekran yalnızca bir şey değiştiğinde (ör. bir düğmeyi çevirdiğinde) yeni bir görüntü alır, o zaman da yalnızca değişen kaydırıcılar için. Bu işlem süresinden tasarruf sağlar (2.22'den beri simsiz).
 - **Düğme renkleri:** her kanal ve çıkış, ekran ve tuş ışığı için kendi rengini alır, ör. Oyun yeşil. Sondaki renkli alan serbest renk seçimini açar. Kanal rengi mikserde de geçerlidir.
-- Geri yüklemek için **yedekler**
+- Geri yüklemek için **yedekler** ve **“BEACN uygulamasını tekrar kullan”** (Mikrofon; mikrofon yoksa Mix Create sayfası)
 
 **Mix Create:**
 
@@ -238,7 +247,7 @@ Pegel **BEACN uygulamasının yerini alabilir**. **BEACN** sayfası sadece bir B
 | Düğmeye basmak | Sessiz aç ve kapat |
 | Ok tuşları | Sonraki kanal sayfası |
 | Mix tuşu | Dinleme cihazı A/B değiştir |
-| Düğmelerin altındaki tuşlar | **Serbestçe atanabilir** (profil yükle, sonraki profil, mikrofon sessiz, dinleme cihazını değiştir). BEACN → Mix Create altında ayarlanır; bir **tuş testi** basınca hangi tuş olduğunu gösterir |
+| Düğmelerin altındaki tuşlar | **Serbestçe atanabilir** (profil yükle, sonraki profil, mikrofon sessiz, dinleme cihazını değiştir). Mix Create sayfasında ayarlanır; bir **tuş testi** basınca hangi tuş olduğunu gösterir |
 
 ---
 
@@ -265,7 +274,7 @@ Her sürümde nelerin değiştiği Pegel klasöründeki **AENDERUNGEN.md** dosya
 | Sesim kesik kesik geliyor / kelime sonları eksik | Genelde gürültü kapısı çok erken kesiyor. BEACN Mic: bir kez **“Yeniden ölç”**. Discord'da hassasiyet kaydırıcısını **çok fazla sağa kaydırma** |
 | “Otomatik ayarla” beni duymuyor | 2.23.1'den beri sesinin gelip gelmediğine yalnızca asıl ölçüm karar veriyor. Mikrofona uzakken ya da odada iki kişiyken bile toleranslı. Mesaj yine de çıkarsa: önce **mikrofon izni**: Windows Ayarları → Gizlilik → Mikrofon: “Mikrofon erişimi”ni ve en altta “Masaüstü uygulamalarının mikrofonunuza erişmesine izin verin”i aç. Pegel bunun için bir düğme sunar. Sonra: Windows varsayılanı olarak doğru mikrofon, sessizde/0'da değil, daha yakın (yaklaşık bir el genişliği) ve normal sesle konuş |
 | Discord: “Çıkış cihazını Varsayılan yap” | Discord'da Ses ve Görüntü altında çıkış cihazını “Varsayılan” yap ve Discord'u yeniden başlat |
-| Mix Create ekranı donuyor | BEACN → “Ekranı yeniden bağla”, gerekirse USB kablosunu kısa süre çıkarıp tekrar tak |
+| Mix Create ekranı donuyor | Mix Create → “Ekranı yeniden bağla”, gerekirse USB kablosunu kısa süre çıkarıp tekrar tak |
 | Pegel hiç tepki vermiyor | Sağ altta saatin yanında Pegel simgesine sağ tıkla → Çık, sonra “Pegel starten” |
 | Virüs koruması Pegel'i bildiriyor veya kendiliğinden kapatıyor | Pegel (henüz) yaygın tanınmadığı için yanlış alarm. Defender penceresinde bir kez **“Cihazda izin ver”**'i seç. Pegel imzalıdır. **Ayarlar → Program → Pegel'e güven** altında imzayı tek tıkla bilgisayarında güvenilir olarak kaydedersin |
 
