@@ -1,4 +1,4 @@
-# Pegel – Mischpult für Windows
+﻿# Pegel – Mischpult für Windows
 
 Mit Pegel regelst du Spiel, Browser, Musik und Discord **einzeln für dich**. Wer deinen **Discord-Stream** schaut, hört Spiel und Programme trotzdem **in voller Lautstärke**. Dazu kommen ein Mikrofon mit Profi-Effekten, ein Kopfhörer-Equalizer und die Steuerung von BEACN-Geräten ohne BEACN-App.
 
@@ -134,7 +134,7 @@ Die Einstellungen sind in vier Reiter aufgeteilt. Pegel merkt sich, welchen du z
   - *Tastenkürzel:* Mikrofon stumm/an (Standard Strg+Alt+F9) und nächstes Profil (Strg+Alt+F10). Sie funktionieren auch mitten im Spiel.
   - *Automatisch leiser:* Spiel und Musik werden für dich leiser, sobald jemand in Discord spricht. Wie viel leiser, stellst du ein.
   - *Anzeige im Bild:* „Mikrofon stumm“ oben am Bildschirm.
-- **Aussehen:** Hell/Dunkel, Stil (Glas, Schlicht, Gamer, Kontrast), Farbe, Hintergrund, **Effekte** (Regler leuchten und funkeln, solange Ton läuft, Knöpfe geben beim Tippen nach) und Leichte Darstellung (spart Grafikleistung, schaltet auch die Effekte ab).
+- **Aussehen:** Hell/Dunkel, Stil (Glas, Schlicht, Gamer, Kontrast), Farbe, Hintergrund, **Effekte** (Regler leuchten, solange Ton läuft, und versprühen Glitzerstaub, je lauter, desto mehr, Knöpfe geben beim Tippen nach) und Leichte Darstellung (spart Grafikleistung, schaltet auch die Effekte ab).
 - **Programm:** Updates (Version, nach Updates suchen, was neu ist), Start-Check, Mit Windows starten, Desktop-Verknüpfung, **Pegel vertrauen** und Pegel beenden.
 - **Soundkarte** ist ein eigener Reiter links. Oben siehst du groß das aktive Wiedergabegerät mit Live-Pegel, Abtastrate/Bit/Kanäle als Kacheln, Lautstärke sowie Exklusivmodus und Audioverbesserungen. Darunter steht jede erkannte Soundkarte als eigene Kachel mit Anschlussart (USB, PCIe, HD-Audio …), Hersteller, Treiber-Version samt Datum und Status. Die aktive Karte ist hervorgehoben. Zum Ändern führt ein Knopf direkt in die Windows-Soundeinstellungen. Das ist sicher, im Hintergrund wird nichts verstellt.
 - **Pegel vertrauen** (unter Programm): Mit „Pegel vertrauen“ trägst du Pegels Signatur einmalig auf deinem PC als vertrauenswürdig ein. Windows fragt dabei selbst nach, bestätige mit „Ja“. Das hilft gegen Fehlalarme vom Virenscanner. Ist es schon erledigt, steht dort ein Haken.
