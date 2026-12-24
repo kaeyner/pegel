@@ -215,6 +215,7 @@ Pegel **BEACN uygulamasının yerini alabilir**. **BEACN** sayfası sadece bir B
 - S sesleri, netlik, bass ve BEACN uygulamasındaki ekolayzır
 
 **“Otomatik ayarla”** BEACN Mic'ini ölçer:
+- Önceden hiçbir şeyi değiştirmen gerekmez. Gerekirse Pegel mikrofonu BEACN uygulamasından kendisi devralır, tam olarak BEACN Mic'i ölçer (Windows varsayılanı hangi mikrofon olursa olsun), Windows'ta sesini açar, %100'e getirir ve yönetici hakları olmadan mümkün olduğu kadar Windows'ta mikrofon erişimine izin verir.
 - Ölçümden önce yedek alınır.
 - 12 saniye boyunca gürültü azaltma, kapı ve kompresör, Pegel gerçek mikrofonunu duyabilsin diye kısa süre kapalıdır. Sonrasında kendiliğinden yeniden açılırlar.
 - Ardından Pegel kazancı, çıkışı, gürültü azaltmayı, gürültü kapısını ve kompresörü uygun şekilde ayarlar. Ton, ekolayzır ve ışık olduğu gibi kalır.
@@ -261,7 +262,7 @@ Her sürümde nelerin değiştiği Pegel klasöründeki **AENDERUNGEN.md** dosya
 | Discord çubuğu sürekli yeşil kalıyor / diğerleri arka plan gürültümü duyuyor | Gürültü kapısı aralarda kapanmalı. BEACN Mic: bir kez **“Yeniden ölç”** ya da Mikrofon → **Gürültü kapısı** → “Başlangıç” eşiğini sessizlikte çubuk düşene kadar yükselt. Alternatif olarak Discord hassasiyet kaydırıcısını sessizlikte tetiklenmeyecek kadar sağa kaydır |
 | Sesim bazen yüksek, bazen alçak ulaşıyor | BEACN Mic: bir kez **“Yeniden ölç”**. Pegel'in mikrofon efektleriyle: **ses seviyesi dengelemeyi** aç (varsayılan olarak açık) |
 | Sesim kesik kesik geliyor / kelime sonları eksik | Genelde gürültü kapısı çok erken kesiyor. BEACN Mic: bir kez **“Yeniden ölç”**. Discord'da hassasiyet kaydırıcısını **çok fazla sağa kaydırma** |
-| “Otomatik ayarla” beni duymuyor | Önce **mikrofon izni**: Windows Ayarları → Gizlilik → Mikrofon: “Mikrofon erişimi”ni ve en altta “Masaüstü uygulamalarının mikrofonunuza erişmesine izin verin”i aç. Pegel bunun için bir düğme sunar. Sonra: Windows varsayılanı olarak doğru mikrofon, sessizde/0'da değil, daha yakın (yaklaşık bir el genişliği) ve normal sesle konuş |
+| “Otomatik ayarla” beni duymuyor | 2.23.1'den beri sesinin gelip gelmediğine yalnızca asıl ölçüm karar veriyor. Mikrofona uzakken ya da odada iki kişiyken bile toleranslı. Mesaj yine de çıkarsa: önce **mikrofon izni**: Windows Ayarları → Gizlilik → Mikrofon: “Mikrofon erişimi”ni ve en altta “Masaüstü uygulamalarının mikrofonunuza erişmesine izin verin”i aç. Pegel bunun için bir düğme sunar. Sonra: Windows varsayılanı olarak doğru mikrofon, sessizde/0'da değil, daha yakın (yaklaşık bir el genişliği) ve normal sesle konuş |
 | Discord: “Çıkış cihazını Varsayılan yap” | Discord'da Ses ve Görüntü altında çıkış cihazını “Varsayılan” yap ve Discord'u yeniden başlat |
 | Mix Create ekranı donuyor | BEACN → “Ekranı yeniden bağla”, gerekirse USB kablosunu kısa süre çıkarıp tekrar tak |
 | Pegel hiç tepki vermiyor | Sağ altta saatin yanında Pegel simgesine sağ tıkla → Çık, sonra “Pegel starten” |
