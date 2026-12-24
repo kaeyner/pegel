@@ -215,6 +215,7 @@ Pegel can **replace the BEACN app**. The **BEACN** page only appears when a BEAC
 - S sounds, clarity, bass and the equalizer from the BEACN app
 
 **“Set up automatically”** measures your BEACN Mic:
+- You don't need to change anything beforehand. If needed, Pegel takes over the mic from the BEACN app by itself, measures exactly the BEACN Mic (no matter which microphone is the Windows default), unmutes it in Windows, sets it to 100 % and allows microphone access in Windows as far as possible without admin rights.
 - A backup is made before measuring.
 - During the 12 seconds noise suppression, gate and compressor are briefly off so Pegel hears your real microphone. Afterwards they turn back on by themselves.
 - Then Pegel sets gain, output, noise suppression, noise gate and compressor to match. Tone, equalizer and lighting stay as they are.
@@ -261,7 +262,7 @@ What changed in each version is listed in **AENDERUNGEN.md** in the Pegel folder
 | Discord bar stays green all the time / others hear my background noise | The noise gate must close the pauses. BEACN Mic: run **“Measure again”** once or Microphone → **Noise gate** → raise the “From” threshold until the bar drops in silence. Alternatively move the Discord sensitivity slider far enough to the right that it doesn't trigger in silence |
 | I come across sometimes louder, sometimes quieter | BEACN Mic: run **“Measure again”** once. With Pegel's microphone effects: turn on **volume leveling** (on by default) |
 | My voice sounds choppy / word endings are missing | Usually the noise gate cuts off too early. BEACN Mic: run **“Measure again”** once. In Discord **don't push the sensitivity slider too far to the right** |
-| “Set up automatically” doesn't hear me | First the **microphone permission**: Windows Settings → Privacy → Microphone: turn on “Microphone access” and, at the very bottom, “Let desktop apps access your microphone”. Pegel offers a button for this. Then: the right microphone as Windows default, not muted/at 0, move closer (about a hand's width) and speak at normal volume |
+| “Set up automatically” doesn't hear me | Since 2.23.1 only the actual measurement decides whether your voice came through. It is generous, even with distance to the mic or two people in the room. If the message still appears: first the **microphone permission**: Windows Settings → Privacy → Microphone: turn on “Microphone access” and, at the very bottom, “Let desktop apps access your microphone”. Pegel offers a button for this. Then: the right microphone as Windows default, not muted/at 0, move closer (about a hand's width) and speak at normal volume |
 | Discord: “Output device to Default” | In Discord under Voice & Video set the output device to “Default” and restart Discord |
 | Mix Create display freezes | BEACN → “Reconnect display”, if necessary unplug the USB cable briefly and plug it back in |
 | Pegel doesn't respond at all | Bottom right next to the clock, right-click the Pegel icon → Quit, then “Pegel starten” |
