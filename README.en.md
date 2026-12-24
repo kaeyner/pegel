@@ -1,0 +1,303 @@
+# Pegel – mixer for Windows
+
+[🇩🇪 Deutsch](README.md) · **🇬🇧 English** · [🇹🇷 Türkçe](README.tr.md)
+
+With Pegel you control game, browser, music and Discord **separately for yourself**. Anyone watching your **Discord stream** still hears game and apps **at full volume**. On top of that you get a microphone with pro effects, a headphone equalizer and control of BEACN devices without the BEACN app.
+
+**Download:** [Pegel.zip (latest version)](https://github.com/kaeyner/pegel/releases/latest/download/Pegel.zip) · [All versions](https://github.com/kaeyner/pegel/releases)
+
+---
+
+## Contents
+1. [Install and start](#1-install-and-start)
+2. [The setup check](#2-the-setup-check)
+3. [How Pegel works](#3-how-pegel-works)
+4. [The pages at a glance](#4-the-pages-at-a-glance)
+5. [Setting up Discord](#5-setting-up-discord)
+6. [Setting up Windows](#6-setting-up-windows)
+7. [Recording clips](#7-recording-clips)
+8. [BEACN Mic and Mix Create](#8-beacn-mic-and-mix-create)
+9. [Updates](#9-updates)
+10. [If something doesn't work](#10-if-something-doesnt-work)
+11. [Quitting or removing Pegel](#11-quitting-or-removing-pegel)
+12. [For tinkerers: build it yourself](#12-for-tinkerers-build-it-yourself)
+
+---
+
+## 1. Install and start
+
+1. Download **Pegel.zip** (link above).
+2. Right-click the zip → **“Extract All”**. Put the folder in a permanent place, for example `Documents\Pegel`. Don't leave it in your Downloads folder if you clean that up often.
+3. In the folder, double-click **“Pegel starten”** (that's “Start Pegel”).
+   - If Windows says “Windows protected your PC”: click **“More info”** → **“Run anyway”**. Pegel is digitally signed (“Pegel”), but not yet registered as known with Microsoft, so Windows asks the first time.
+4. Pegel opens in its own window and starts with the **setup check**.
+
+**Language:** Pegel uses the language of Windows automatically (German, English or Turkish; any other language gets English). You can change it anytime under **Settings → Appearance → Language**.
+
+**Requirement:** Windows 11 or an up-to-date Windows 10. Nothing else needs to be installed.
+
+Pegel then runs at the bottom right next to the clock (taskbar icon). Clicking it opens the window. If you close the window, Pegel keeps running lightly in the background.
+
+---
+
+## 2. The setup check
+
+The setup check is a checklist that walks you **step by step** through everything needed for perfect sound. You'll find it in the menu on the left under **“Setup check”** and in the settings.
+
+- On the very first start Pegel opens it by itself.
+- Whatever Pegel can check itself (for example whether Discord uses the right microphone) gets **ticked off automatically**.
+- You tick off the rest with **“Done”**. Optional items can be dismissed with **“I don't need this”**.
+- The next open step has a blue outline. **“Next step”** jumps straight to it.
+- **“Start over”** reopens all items you ticked off yourself.
+
+The items adapt to your PC. With a BEACN Mic, for example, it's about the mic instead of virtual cables.
+
+| Step | What it's about |
+|---|---|
+| How Pegel works | What the “Me” and “Stream” bars mean |
+| Set up stream protection | So the stream is always at full volume (see [3](#3-how-pegel-works)) |
+| Correct listening device | What you're listening through |
+| Windows default devices | Headphones and microphone as defaults in Windows |
+| Let Pegel take over BEACN | Only with BEACN devices |
+| Set up microphone automatically | Pegel measures your microphone and sets it up |
+| Microphone at 100 % in Windows | With one click |
+| Discord uses the right microphone | Pegel checks this live as soon as you're in a voice channel |
+| Discord settings | See [5](#5-setting-up-discord) |
+| Windows doesn't play back your microphone itself | Otherwise your voice ends up in the stream |
+| Windows doesn't lower anything | See [6](#6-setting-up-windows) |
+| Start Pegel with Windows | So stream protection runs after every restart |
+| Shortcuts, clips, streaming, channels, profiles | The fine details |
+
+---
+
+## 3. How Pegel works
+
+### Two volumes: “Me” and “Stream”
+In the **mixer** every channel (Game, Browser, Music …) has two bars:
+
+- **Me**: how loud **you** hear something. You set this one.
+- **Stream**: how loud the viewers of your **Discord stream** hear it. This always stays at 100 % (lock icon).
+
+So you can turn the game down to understand your friends well, and it's still easy to hear in the stream.
+
+### Stream protection (the technology behind it, briefly)
+Pegel puts your apps on a device you don't use (the **“silent device”**, for example your monitor's audio) and mutes it. Discord records them there at full volume. At the same time Pegel plays everything to you in **your** volume on your headphones, in a way that it doesn't end up in the stream a second time.
+
+- Pegel usually finds a free device by itself: the audio of a monitor or TV (HDMI/DisplayPort), a digital output or the mainboard's speaker jack.
+- If there is none, the free [VB-CABLE](https://vb-audio.com/Cable/) helps. Install it, restart the PC, done.
+- Apps that were already running when you turned on stream protection may need to be **restarted once**. Pegel tells you which ones.
+
+### What is never rerouted
+Discord (except with “Discord at full volume in clips”, see [7](#7-recording-clips)), OBS, Voicemeeter, TeamSpeak, Wave Link, SteelSeries Sonar and the BEACN app. Pegel only listens to these apps but doesn't change them.
+
+---
+
+## 4. The pages at a glance
+
+### Mixer
+- One strip per channel, plus **Output** (your overall volume) and **Microphone**.
+- **Drag apps into channels:** drag the app icon at the bottom of a strip into another channel with the mouse. Pegel sorts new apps in by itself (Discord → Chat, browser → Browser, Spotify → Music …). An app only shows up once it has played sound. Until then a channel says “Drag an app here”.
+- Below each fader there's room for two apps. If a channel has more, you can scroll in that field. That way all faders stay the same height.
+- **Many channels:** if not all channels fit next to the sidebar, it only shows icons (name on hover). If there's still not enough room, the channels are exactly wide enough that only whole channels are visible. You reach the rest by swiping or scrolling sideways, snapping channel by channel.
+- **“+”** creates a new channel, **“…”** renames it, gives it a color (including any custom color via the colorful field) and an icon, or deletes it.
+- **Large screens:** in fullscreen (from about 1900 × 1000 pixels) the faders use the full width. Below them status tiles appear: Discord stream (protected apps), **Playing now** (the three loudest apps with level), Microphone (speaking, muted, compressor), Playback (device, volume, whether the sound runs stable) as well as time, date and active profile. With **effects** turned on, the tiles glow brighter in their color when something happens. When you speak and for the loudest apps it glitters, and a green dot breathes while the stream hears everything. The tiles also appear in smaller windows (from about 880 pixels high, e.g. half a screen), a bit smaller, and the faders get shorter for them. In low windows and on wide, flat screens (e.g. a touch bar) they stay hidden so the faders have enough room.
+- The **level meter** next to each fader rises quickly and falls gently. A small line briefly shows the last peak, red means it was very loud.
+- **On/Muted** at the bottom of the strip. Muted only applies to you, the stream keeps hearing it.
+- Top right: switch the **profile** and the state of stream protection.
+- On the microphone: **“Stream on/off”**. Whether your voice should also be heard in the Discord stream (default: off, because people hear you in the voice channel anyway).
+
+### Apps
+Every app individually: its own fader (in addition to its channel), mute, choose a channel, and with the shield icon turn stream protection on or off just for this app. Below it says what's happening with the app right now, for example “Stream hears it at full volume” or “Please restart this app once”.
+
+The Windows **system sounds** (notifications, error sounds) also show up as their own “app” and can be turned down or muted that way. There's no stream protection for them, only the volume for you.
+
+### Microphone
+**Without a BEACN Mic** Pegel processes your voice itself:
+- **Set up automatically:** Pegel listens for about 10 seconds (stay quiet, soft hiss in your headphones, then speak) and sets gain, noise gate, compressor, echo protection, tone and background filter to match.
+- **Sound:** Natural, Clear, Bassy, Warm or Podcast.
+- **Microphone effects:** so Discord gets the processed voice, Pegel sends it to a virtual cable (e.g. VB-CABLE). In Discord you then choose “CABLE Output” as the microphone. Without a cable Discord hears your microphone unprocessed, which works too.
+- **Microphone channel:** for sound cards where the microphone only arrives on the left or right.
+- **Remove background noise** (Off, Light, Medium, Strong, Maximum), **noise gate**, **compressor**, **volume leveling**, **tame S sounds**, **bass**, **clarity**, **tone** (equalizer).
+- **Volume leveling** keeps your voice at an even volume, even when you move closer to the mic or lean back. It adjusts slowly over seconds (unlike the compressor, which smooths short peaks). On by default. If friends say “sometimes louder, sometimes quieter”, this is the right control. Pegel removes steady noise (fans, PC, street, hum) very well; other voices or keyboard right while you speak can't be filtered out completely.
+- **Monitoring:** your own voice quietly in your headphones.
+- **Echo protection:** when others talk, Pegel only lets your voice through, not their sound from your headphones.
+
+**With a BEACN Mic** everything is set directly in the mic, see [8](#8-beacn-mic-and-mix-create).
+
+### Headphones
+- **Equalizer** with presets for everything that runs through Pegel. Drag points, type in values.
+- **Extra loud:** up to eight times louder if everything is too quiet for you even with full faders. A limiter prevents crackling. Only for you, the stream stays the same.
+
+### Profiles
+Save your setup, for example as “Gaming” or “Stream”. A profile can **load automatically** as soon as a certain game runs, and afterwards your previous one comes back. With a keyboard shortcut you cycle through them in order.
+
+### Settings
+The settings are split into four tabs. Pegel remembers which one you had open last.
+- **Sound:**
+  - *Stream protection:* turn stream protection on, off or change it. **Game in stream and clips:** how loud game and apps are in the stream and in clips, nothing changes for you. **Discord at full volume in clips:** see [7](#7-recording-clips).
+  - *Playback:* **What are you listening through?**, **Additional outputs (at the same time)** and **Extra loud**. With additional outputs you play the same sound on several devices at once, e.g. speakers on the PC and a subwoofer on the monitor. Each device can be turned on and off individually. This runs through Pegel's mix, so only with stream protection turned on.
+  - *If there are problems:* **Extra stable** against crackling on weaker PCs.
+- **In game:**
+  - *Keyboard shortcuts:* microphone mute/on (default Ctrl+Alt+F9) and next profile (Ctrl+Alt+F10). They work even in the middle of a game.
+  - *Automatically quieter:* game and music get quieter for you as soon as someone speaks in Discord. You set how much quieter.
+  - *On-screen display:* “Microphone muted” at the top of the screen.
+- **Appearance:** **Language** (Automatic, Deutsch, English, Türkçe; “Automatic” uses the language of Windows, also for the menu on the Pegel icon, the in-game notices and the Mix Create display), light/dark, style (Glass, Plain, Gamer, Contrast), color, background (in dark mode **Black (OLED)** is true black without a gray haze), **effects** (faders glow while sound is playing and spray glitter dust, the louder the more; buttons give way when tapped) and light display (saves graphics power, also turns off the effects).
+- **App:** updates (version, check for updates, what's new), setup check, start with Windows, desktop shortcut, **Trust Pegel** and quit Pegel.
+- **Sound card** is its own tab on the left. At the top you see the active playback device with live level, sample rate/bit/channels as tiles, volume as well as exclusive mode and audio enhancements. Below, every detected sound card is shown as its own tile with connection type (USB, PCIe, HD Audio …), manufacturer, driver version with date and status. To change anything, a button leads straight into the Windows sound settings. This is safe, nothing is changed in the background.
+- **Trust Pegel** (under App): with “Trust Pegel” you register Pegel's signature as trusted on your PC once. Windows asks for confirmation itself, confirm with “Yes”. This helps against false alarms from your antivirus. If it's already done, there's a checkmark.
+
+---
+
+## 5. Setting up Discord
+
+In Discord click the **gear** at the bottom left → **Voice & Video**:
+
+| Setting | Value | Why |
+|---|---|---|
+| Input device | With BEACN Mic: **“Microphone (BEACN Mic)”**. With Pegel's effects: **“CABLE Output”**. Otherwise your microphone. **Not** “Voice Chat Mic (BEACN Mix Create)” or “Default” | “Voice Chat Mic” is a **mix including game/system sound** – then the others hear “everything of yours”. Pegel checks this live and warns you |
+| Output device | **“Default”** | So you hear Discord through your headphones and Pegel can keep it at full volume for clips |
+| Input sensitivity | “Automatically determine” **off**, slider **all the way to the left** | The noise gate decides when you can be heard |
+| Noise suppression | **“None”** | Filtered twice, the voice sounds tinny |
+| Echo cancellation | **on** | Extra protection against echo |
+| Automatic gain control | **off** | Otherwise Discord changes your volume |
+| Attenuation | **0 %** | Otherwise Discord also lowers game and music **in the stream** as soon as someone speaks. For you, Pegel's “Automatically quieter” takes care of that |
+
+**Streaming:** in the voice channel click **“Share your screen”** and choose the **game as the application**. The game sound goes into the stream at full volume. Viewers hear your voice and your friends' voices through the voice channel, not twice.
+
+**Volume of individual friends:** right-click the person → User Volume (up to 200 %).
+
+---
+
+## 6. Setting up Windows
+
+Everything is in **Windows Sound**. The setup check has a button for it, or: Windows key, type “Sound” → “Sound settings” → “More sound settings”.
+
+- **Playback:** right-click your headphones → **“Set as Default Device”**.
+- **Recording:** your microphone as the default device. With BEACN: “Microphone (BEACN Mic)”, not “Voice Chat Mic”. Pegel now detects such intermediate devices itself.
+- **Recording → Microphone → Properties → Listen:** “Listen to this device” must be **off**. Otherwise Windows plays back your voice itself and it ends up in the stream. Pegel detects this and turns it off with one click.
+- **Recording → Microphone → Properties → Levels:** **100 %**. Pegel has a button for this.
+- **Communications:** **“Do nothing”**. Otherwise Windows lowers all other apps as soon as Discord is running.
+
+---
+
+## 7. Recording clips
+
+Clip apps record in two ways. Depending on which, you set something different in Pegel.
+
+**App by app** (Discord Clips, Medal, Steam, Outplayed):
+- They record every app at the volume Windows gives it. Thanks to stream protection, game and music are at full volume there.
+- Turn on **“Discord at full volume in clips”** (Settings → Sound). Then clips always get your friends' voices at full volume, while you keep hearing them at your volume. For this, Discord's output device must be set to **“Default”**.
+- If the game is too loud compared to the voices in the clip: turn down **“Game in stream and clips”**, for example to 50 %. Nothing changes for you, and Discord stays at full volume.
+- **Discord Clips:** Discord → Settings → Clips: turn on and remember the shortcut.
+
+**Everything you hear** (NVIDIA, AMD, Xbox Game Bar):
+- These apps record your headphone sound, so exactly your mix.
+- Set the volumes in Pegel the way the clip should sound. Better to have the faders in Pegel higher and the Windows volume lower, then the clips won't be too quiet.
+- Pegel keeps these recording apps at 100 % itself so they don't make the clip even quieter. You don't need to set anything for this.
+
+Always choose your real microphone as the microphone in the clip app (with BEACN: “Microphone (BEACN Mic)”).
+
+---
+
+## 8. BEACN Mic and Mix Create
+
+Pegel can **replace the BEACN app**. The **BEACN** page only appears when a BEACN device is connected.
+
+**Take over:** BEACN → **“Let Pegel take over”** → choose what you're listening through.
+- Pegel closes the BEACN app while it controls the devices. Both at the same time isn't possible.
+- Your mic settings are **backed up automatically** on the first connection.
+- Best not to switch in the middle of a Discord call, the sound drops out briefly.
+- You can go **back** anytime with “Hand back”. The BEACN app then starts again.
+
+**Microphone page with BEACN Mic:** everything about the mic is in one place and is set **directly in the mic**, no virtual cable needed:
+- Gain, output
+- Noise suppression, noise gate, compressor
+- S sounds, clarity, bass and the equalizer from the BEACN app
+
+**“Set up automatically”** measures your BEACN Mic:
+- A backup is made before measuring.
+- During the 12 seconds noise suppression, gate and compressor are briefly off so Pegel hears your real microphone. Afterwards they turn back on by themselves.
+- Then Pegel sets gain, output, noise suppression, noise gate and compressor to match. Tone, equalizer and lighting stay as they are.
+
+**BEACN page:**
+- Connection
+- **Listening device A/B** to switch, for example AirPods and headphones on the mic
+- Headphones on the mic: volume, own voice, headphone type
+- **Light on the mic**
+- Mix Create display in six designs (Glass, Glass + bars, Pegel, Bars, Minimal, Bold). **Glass** looks like the status tiles in Pegel. **Glass + bars** shows the volume as a big glowing bar. **Glitter sparkles** (in all designs except Minimal, default: on) mirrors the mixer: when a channel plays, glitter dust rises smoothly on the display, the louder the more.
+- **Knob colors:** every channel and the output get their own color for the display and button light, e.g. Game in green. The colorful field at the end opens the free color picker. The channel color also applies in the mixer.
+- **Backups** for restoring
+
+**Mix Create:**
+
+| Control | What it does |
+|---|---|
+| Knobs | Volume of the Pegel channels, the last one is the output |
+| Press a knob | Mute on and off |
+| Arrow buttons | Next page of channels |
+| Mix button | Switch listening device A/B |
+| Buttons below the knobs | **Freely assignable** (load profile, next profile, microphone mute, switch listening device). Set under BEACN → Mix Create; a **button test** shows which button it is when you press it |
+
+---
+
+## 9. Updates
+
+Pegel checks for updates every 10 minutes by itself. When there's a new version, a notice slides in at the top of the window, no matter which page you're on, and Windows briefly shows a message at the Pegel icon at the bottom right. In the notice you'll find **“What's new?”**. A click on **“Update now”** downloads the update, checks it and restarts Pegel. Your settings are kept. To check yourself: Settings → App → “Check for updates”.
+
+What changed in each version is listed in **AENDERUNGEN.md** in the Pegel folder (German) and in the [versions on GitHub](https://github.com/kaeyner/pegel/releases).
+
+---
+
+## 10. If something doesn't work
+
+| Problem | Solution |
+|---|---|
+| An app is silent or Pegel shows “restart” | Close the app once and open it again |
+| Something is too quiet in the stream | Stream protection on? **Attenuation at 0 %** in Discord? “Do nothing” under Windows Sound → Communications? |
+| My voice is doubled in the stream | In Pegel “Stream off” on the microphone, and in Windows “Listen to this device” off (Pegel shows a notice for this) |
+| Someone hears themselves twice / echo | Microphone “Set up automatically”, headphones a bit quieter, don't use speakers, echo cancellation on in Discord |
+| Voices in clips are quiet | See [Recording clips](#7-recording-clips) |
+| Sound crackles or stutters | Settings → Sound → turn on “Extra stable” |
+| Discord bar stays green all the time / others hear my background noise | The noise gate must close the pauses. BEACN Mic: run **“Measure again”** once or Microphone → **Noise gate** → raise the “From” threshold until the bar drops in silence. Alternatively move the Discord sensitivity slider far enough to the right that it doesn't trigger in silence |
+| I come across sometimes louder, sometimes quieter | BEACN Mic: run **“Measure again”** once. With Pegel's microphone effects: turn on **volume leveling** (on by default) |
+| My voice sounds choppy / word endings are missing | Usually the noise gate cuts off too early. BEACN Mic: run **“Measure again”** once. In Discord **don't push the sensitivity slider too far to the right** |
+| “Set up automatically” doesn't hear me | First the **microphone permission**: Windows Settings → Privacy → Microphone: turn on “Microphone access” and, at the very bottom, “Let desktop apps access your microphone”. Pegel offers a button for this. Then: the right microphone as Windows default, not muted/at 0, move closer (about a hand's width) and speak at normal volume |
+| Discord: “Output device to Default” | In Discord under Voice & Video set the output device to “Default” and restart Discord |
+| Mix Create display freezes | BEACN → “Reconnect display”, if necessary unplug the USB cable briefly and plug it back in |
+| Pegel doesn't respond at all | Bottom right next to the clock, right-click the Pegel icon → Quit, then “Pegel starten” |
+| Antivirus reports Pegel or closes it by itself | A false alarm because Pegel isn't widely known (yet). In the Defender window choose **“Allow on device”** once. Pegel is signed. Under **Settings → App → Trust Pegel** you register the signature as trusted on your PC with one click |
+
+Pegel restores all apps by itself when quitting, when signing out and even after a crash.
+
+---
+
+## 11. Quitting or removing Pegel
+
+- **Quit:** right-click the Pegel icon next to the clock → Quit. All apps then play as usual again.
+- **Remove:**
+  1. In the settings turn off “Start with Windows”.
+  2. Quit Pegel.
+  3. Delete the Pegel folder.
+  4. If you like, also `%APPDATA%\Pegel`. Your settings and the BEACN backups are stored there.
+
+Pegel doesn't install anything in Windows and doesn't send any data. It only asks GitHub whether there's a new version.
+
+---
+
+## 12. For tinkerers: build it yourself
+
+Open the Pegel folder in your AI tool (Claude Code, Cursor, Copilot etc.) and describe what you want. Everything technical for the AI is in **AGENTS.md** (for Claude additionally in **CLAUDE.md**). The source code and its comments are in German.
+
+| File | Contents |
+|---|---|
+| `index.html` | User interface (look, pages, setup check) |
+| `motor/Programm.cs` | Control: detect apps, reroute, save, small server |
+| `motor/Audio.cs` | Sound: capture, mixing, equalizer, microphone effects, measuring |
+| `motor/Beacn.cs`, `motor/Pult.cs` | BEACN Mic and Mix Create |
+| `motor/Extras.cs` | Keyboard shortcuts and on-screen display |
+| `motor/Update.cs` | Updates |
+| `motor/bauen.cmd` | builds `Pegel.exe` |
+| `Pegel starten.vbs` | builds if needed and starts |
+| `sprachen/` | Translations (English, Turkish) in `texte-*.tsv`, tool `sprachen.mjs` |
+
+**Note:** an update overwrites your own changes. Pegel backs them up first under `Sicherungen\`. If you only change Pegel for yourself, delete `motor/update-quelle.txt`, then no more updates will come.
