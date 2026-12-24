@@ -180,7 +180,7 @@ Everything is in **Windows Sound**. The setup check has a button for it, or: Win
 - **Recording:** your microphone as the default device. With BEACN: “Microphone (BEACN Mic)”, not “Voice Chat Mic”. Pegel now detects such intermediate devices itself.
 - **Recording → Microphone → Properties → Listen:** “Listen to this device” must be **off**. Otherwise Windows plays back your voice itself and it ends up in the stream. Pegel detects this and turns it off with one click.
 - **Recording → Microphone → Properties → Levels:** **100 %**. Pegel has a button for this.
-- **Communications:** **“Do nothing”**. Otherwise Windows lowers all other apps as soon as Discord is running.
+- **Communications:** **“Do nothing”**. Otherwise Windows lowers all other apps as soon as Discord is running. Since 2.24.1, Pegel itself no longer triggers this lowering (before, it could make Discord's join sounds quiet or silent).
 
 ---
 
@@ -273,6 +273,7 @@ What changed in each version is listed in **AENDERUNGEN.md** in the Pegel folder
 | I come across sometimes louder, sometimes quieter | BEACN Mic: run **“Measure again”** once. With Pegel's microphone effects: turn on **volume leveling** (on by default) |
 | My voice sounds choppy / word endings are missing | Usually the noise gate cuts off too early. BEACN Mic: run **“Measure again”** once. In Discord **don't push the sensitivity slider too far to the right** |
 | “Set up automatically” doesn't hear me | Since 2.23.1 only the actual measurement decides whether your voice came through. It is generous, even with distance to the mic or two people in the room. If the message still appears: first the **microphone permission**: Windows Settings → Privacy → Microphone: turn on “Microphone access” and, at the very bottom, “Let desktop apps access your microphone”. Pegel offers a button for this. Then: the right microphone as Windows default, not muted/at 0, move closer (about a hand's width) and speak at normal volume |
+| Discord sounds (someone joins/leaves) are quiet or missing, voices are normal | Update Pegel to 2.24.1 or newer. If that doesn't help: Windows Sound → Communications → **“Do nothing”** and restart Discord |
 | Discord: “Output device to Default” | In Discord under Voice & Video set the output device to “Default” and restart Discord |
 | Mix Create display freezes | Mix Create → “Reconnect display”, if necessary unplug the USB cable briefly and plug it back in |
 | Pegel doesn't respond at all | Bottom right next to the clock, right-click the Pegel icon → Quit, then “Pegel starten” |
