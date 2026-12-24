@@ -216,6 +216,7 @@ Pegel can **replace the BEACN app**. The **BEACN** page only appears when a BEAC
 
 **“Set up automatically”** measures your BEACN Mic:
 - You don't need to change anything beforehand. If needed, Pegel takes over the mic from the BEACN app by itself, measures exactly the BEACN Mic (no matter which microphone is the Windows default), unmutes it in Windows, sets it to 100 % and allows microphone access in Windows as far as possible without admin rights.
+- Pegel always measures the real microphone “Microphone (BEACN Mic)”, never the BEACN app's routing devices such as “Audience Mix”, “Voice Chat Mic” or “VOD Track”. Without a Mix Create, these are attached to the BEACN Mic as well.
 - A backup is made before measuring.
 - During the 12 seconds noise suppression, gate and compressor are briefly off so Pegel hears your real microphone. Afterwards they turn back on by themselves.
 - Then Pegel sets gain, output, noise suppression, noise gate and compressor to match. Tone, equalizer and lighting stay as they are.
