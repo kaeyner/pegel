@@ -213,6 +213,7 @@ Pegel kann die **BEACN-App ersetzen**. Die Seite **BEACN** erscheint nur, wenn e
 - S-Laute, Klarheit, Bass und der Equalizer aus der BEACN-App
 
 **„Automatisch einstellen“** misst dein BEACN Mic:
+- Du musst vorher nichts umstellen. Pegel übernimmt das Mic bei Bedarf selbst von der BEACN-App, misst genau das BEACN Mic (egal, welches Mikrofon Windows-Standard ist), schaltet es in Windows an und auf 100 % und erlaubt den Mikrofonzugriff in Windows, soweit das ohne Admin geht.
 - Vor der Messung wird gesichert.
 - Während der 12 Sekunden sind Rauschunterdrückung, Sperre und Kompressor kurz aus, damit Pegel dein echtes Mikrofon hört. Danach gehen sie von selbst wieder an.
 - Danach stellt Pegel Verstärkung, Ausgang, Rauschunterdrückung, Geräusch-Sperre und Kompressor passend ein. Klang, Equalizer und Licht bleiben, wie sie sind.
@@ -261,7 +262,7 @@ Was sich in jeder Version geändert hat, steht in **AENDERUNGEN.md** im Pegel-Or
 | Ich bin beim Reden erst laut, dann wird es leiser | BEACN Mic: einmal **„Neu einmessen“**. Pegel setzt jetzt feste Ansprech- und Abklingzeiten, damit der Kompressor den lauten Wortanfang sofort fasst statt erst verzögert. Prüfe außerdem in Discord, dass die **Automatische Verstärkungsregelung aus** ist |
 | Meine Stimme klingt abgehackt / Wortenden fehlen | Meist schneidet die Geräusch-Sperre zu früh ab. BEACN Mic: einmal **„Neu einmessen“** – die Sperre hält jetzt mehr Abstand zu deiner Stimme. In Discord den Empfindlichkeitsregler **nicht zu weit nach rechts** schieben (nur so weit, dass er in echter Stille nicht auslöst) |
 | Beim Einmessen bricht das Mikrofon/BEACN weg und es klappt nicht | Tritt auf, wenn der Kopfhörer direkt am Mikrofon hängt (z. B. hinten am BEACN Mic, keine Soundkarte): Aufnahme, Wiedergabe und USB-Steuerung auf demselben Gerät kollidieren. Pegel erkennt das jetzt und lässt den Testrausch-Schritt automatisch weg – einfach einmal neu einmessen |
-| „Automatisch einstellen“ hört mich nicht | Zuerst die **Mikrofon-Berechtigung**: Windows-Einstellungen → Datenschutz → Mikrofon: „Mikrofonzugriff“ und ganz unten „Desktop-Apps den Zugriff erlauben“ einschalten. Pegel bietet dafür einen Knopf an. Danach: richtiges Mikrofon als Windows-Standard, nicht stumm/auf 0, näher ran (etwa eine Handbreit) und normal laut sprechen |
+| „Automatisch einstellen“ hört mich nicht | Ab 2.23.1 entscheidet nur noch die eigentliche Messung, ob deine Stimme ankam. Sie ist großzügig, auch mit Abstand zum Mic oder zu zweit im Raum. Kommt die Meldung trotzdem: zuerst die **Mikrofon-Berechtigung**: Windows-Einstellungen → Datenschutz → Mikrofon: „Mikrofonzugriff“ und ganz unten „Desktop-Apps den Zugriff erlauben“ einschalten. Pegel bietet dafür einen Knopf an. Danach: richtiges Mikrofon als Windows-Standard, nicht stumm/auf 0, näher ran (etwa eine Handbreit) und normal laut sprechen |
 | Discord: „Ausgabegerät auf Standard“ | In Discord unter Sprache & Video das Ausgabegerät auf „Standard“ stellen und Discord neu starten |
 | Mix-Create-Display hängt | BEACN → „Display neu verbinden“, notfalls USB-Kabel kurz ab- und wieder anstecken |
 | Pegel reagiert gar nicht | Unten rechts neben der Uhr Rechtsklick aufs Pegel-Symbol → Beenden, dann „Pegel starten“ |
