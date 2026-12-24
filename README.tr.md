@@ -180,7 +180,7 @@ Her şey **Windows Ses** içinde. Kurulum kontrolünde bunun için bir düğme v
 - **Kayıt:** mikrofonunu varsayılan cihaz yap. BEACN ile: “Microphone (BEACN Mic)”, “Voice Chat Mic” değil. Pegel bu tür ara cihazları artık kendisi tanır.
 - **Kayıt → Mikrofon → Özellikler → Dinle:** “Bu cihazı dinle” **kapalı** olmalı. Yoksa Windows sesini kendisi çalar ve sesin yayına karışır. Pegel bunu algılar ve tek tıkla kapatır.
 - **Kayıt → Mikrofon → Özellikler → Düzeyler:** **%100**. Pegel'de bunun için bir düğme var.
-- **İletişim:** **“Hiçbir şey yapma”**. Yoksa Discord çalışır çalışmaz Windows diğer tüm programları kısar.
+- **İletişim:** **“Hiçbir şey yapma”**. Yoksa Discord çalışır çalışmaz Windows diğer tüm programları kısar. Pegel 2.24.1'den beri bu kısmayı kendisi tetiklemiyor (önceden Discord'un katılma seslerini kısık veya sessiz yapabiliyordu).
 
 ---
 
@@ -273,6 +273,7 @@ Her sürümde nelerin değiştiği Pegel klasöründeki **AENDERUNGEN.md** dosya
 | Sesim bazen yüksek, bazen alçak ulaşıyor | BEACN Mic: bir kez **“Yeniden ölç”**. Pegel'in mikrofon efektleriyle: **ses seviyesi dengelemeyi** aç (varsayılan olarak açık) |
 | Sesim kesik kesik geliyor / kelime sonları eksik | Genelde gürültü kapısı çok erken kesiyor. BEACN Mic: bir kez **“Yeniden ölç”**. Discord'da hassasiyet kaydırıcısını **çok fazla sağa kaydırma** |
 | “Otomatik ayarla” beni duymuyor | 2.23.1'den beri sesinin gelip gelmediğine yalnızca asıl ölçüm karar veriyor. Mikrofona uzakken ya da odada iki kişiyken bile toleranslı. Mesaj yine de çıkarsa: önce **mikrofon izni**: Windows Ayarları → Gizlilik → Mikrofon: “Mikrofon erişimi”ni ve en altta “Masaüstü uygulamalarının mikrofonunuza erişmesine izin verin”i aç. Pegel bunun için bir düğme sunar. Sonra: Windows varsayılanı olarak doğru mikrofon, sessizde/0'da değil, daha yakın (yaklaşık bir el genişliği) ve normal sesle konuş |
+| Discord sesleri (biri katılınca/ayrılınca) kısık veya hiç yok, konuşmalar normal | Pegel'i 2.24.1 veya daha yeni sürüme güncelle. İşe yaramazsa: Windows Ses → İletişim → **“Hiçbir şey yapma”** ve Discord'u yeniden başlat |
 | Discord: “Çıkış cihazını Varsayılan yap” | Discord'da Ses ve Görüntü altında çıkış cihazını “Varsayılan” yap ve Discord'u yeniden başlat |
 | Mix Create ekranı donuyor | Mix Create → “Ekranı yeniden bağla”, gerekirse USB kablosunu kısa süre çıkarıp tekrar tak |
 | Pegel hiç tepki vermiyor | Sağ altta saatin yanında Pegel simgesine sağ tıkla → Çık, sonra “Pegel starten” |
