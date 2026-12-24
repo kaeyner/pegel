@@ -122,11 +122,15 @@ The Windows **system sounds** (notifications, error sounds) also show up as thei
 - **Monitoring:** your own voice quietly in your headphones.
 - **Echo protection:** when others talk, Pegel only lets your voice through, not their sound from your headphones.
 
-**With a BEACN Mic** everything is set directly in the mic, see [8](#8-beacn-mic-and-mix-create).
+**With a BEACN Mic** the page shows a glowing **“BEACN Mic detected”** card at the top, and everything is set directly in the mic, including the light. See [8](#8-beacn-mic-and-mix-create).
 
 ### Headphones
+- When Pegel controls your BEACN devices, **listening device A/B** and (with a BEACN Mic) the **headphones on the BEACN Mic** are at the top here.
 - **Equalizer** with presets for everything that runs through Pegel. Drag points, type in values.
 - **Extra loud:** up to eight times louder if everything is too quiet for you even with full faders. A limiter prevents crackling. Only for you, the stream stays the same.
+
+### Mix Create
+Only appears when a BEACN Mix Create is connected. At the top a **“Mix Create detected”** card (connection, firmware, design), below it the display, knob colors, and knobs and buttons. See [8](#8-beacn-mic-and-mix-create).
 
 ### Profiles
 Save your setup, for example as “Gaming” or “Stream”. A profile can **load automatically** as soon as a certain game runs, and afterwards your previous one comes back. With a keyboard shortcut you cycle through them in order.
@@ -143,7 +147,7 @@ The settings are split into four tabs. Pegel remembers which one you had open la
   - *On-screen display:* “Microphone muted” at the top of the screen.
 - **Appearance:** **Language** (Automatic, Deutsch, English, Türkçe; “Automatic” uses the language of Windows, also for the menu on the Pegel icon, the in-game notices and the Mix Create display), light/dark, style (Glass, Plain, Gamer, Contrast), color, background (in dark mode **Black (OLED)** is true black without a gray haze), **effects** (faders glow while sound is playing and spray glitter dust, the louder the more; buttons give way when tapped) light display (saves graphics power, also turns off the effects) and **game mode** (default: on): while a game is running, also in borderless fullscreen, or an app in the channel with the game icon plays sound, Pegel switches the open window to power saving by itself (like light display, meters at 30 instead of 60 frames per second). Afterwards everything is back as before. In general Pegel draws the window at most 60 times per second, also on fast screens with 144 or 320 Hz. If the window is minimized or completely covered, it pauses entirely after 3 seconds and Pegel stops calculating the meters. With the background “None” the blur behind the sidebar and cards is dropped, because you can't see it there.
 - **App:** updates (version, check for updates, what's new), setup check, start with Windows, desktop shortcut, **Trust Pegel** and quit Pegel.
-- **Sound card** is its own tab on the left. At the top you see the active playback device with live level, sample rate/bit/channels as tiles, volume as well as exclusive mode and audio enhancements. Below, every detected sound card is shown as its own tile with connection type (USB, PCIe, HD Audio …), manufacturer, driver version with date and status. To change anything, a button leads straight into the Windows sound settings. This is safe, nothing is changed in the background.
+- **Sound card** is its own tab on the left. It appears as soon as Pegel detects a real sound card (built-in or external, not virtual cables, BEACN devices or sound over HDMI). At the top you see the active playback device with live level, sample rate/bit/channels as tiles, volume as well as exclusive mode and audio enhancements. Below, every detected sound card is shown as its own tile with connection type (USB, PCIe, HD Audio …), manufacturer, driver version with date and status. To change anything, a button leads straight into the Windows sound settings. This is safe, nothing is changed in the background.
 - **Trust Pegel** (under App): with “Trust Pegel” you register Pegel's signature as trusted on your PC once. Windows asks for confirmation itself, confirm with “Yes”. This helps against false alarms from your antivirus. If it's already done, there's a checkmark.
 
 ---
@@ -201,9 +205,14 @@ Always choose your real microphone as the microphone in the clip app (with BEACN
 
 ## 8. BEACN Mic and Mix Create
 
-Pegel can **replace the BEACN app**. The **BEACN** page only appears when a BEACN device is connected.
+Pegel can **replace the BEACN app**. There's no separate BEACN page anymore, everything is with the matching device:
+- **Microphone:** “BEACN Mic detected” card, sound, **light on the mic**, backups and “Use the BEACN app again”
+- **Headphones:** listening device A/B and the headphones on the BEACN Mic
+- **Mix Create** (its own page, only when connected): display, colors, knobs and buttons
 
-**Take over:** BEACN → **“Let Pegel take over”** → choose what you're listening through.
+The cards at the top of Microphone and Mix Create glow in your mic's light color or your accent color. With **effects** turned on they get brighter and sparkle when you speak or sound is playing. BEACN sections are marked with a small **BEACN** badge.
+
+**Take over:** Microphone or Mix Create → **“Let Pegel take over”** → choose what you're listening through. This applies to both devices together.
 - Pegel closes the BEACN app while it controls the devices. Both at the same time isn't possible.
 - Your mic settings are **backed up automatically** on the first connection.
 - Best not to switch in the middle of a Discord call, the sound drops out briefly.
@@ -221,14 +230,14 @@ Pegel can **replace the BEACN app**. The **BEACN** page only appears when a BEAC
 - During the 12 seconds noise suppression, gate and compressor are briefly off so Pegel hears your real microphone. Afterwards they turn back on by themselves.
 - Then Pegel sets gain, output, noise suppression, noise gate and compressor to match. Tone, equalizer and lighting stay as they are.
 
-**BEACN page:**
-- Connection
-- **Listening device A/B** to switch, for example AirPods and headphones on the mic
-- Headphones on the mic: volume, own voice, headphone type
-- **Light on the mic**
-- Mix Create display in six designs (Glass, Glass + bars, Pegel, Bars, Minimal, Bold). **Glass** looks like the status tiles in Pegel. **Glass + bars** shows the volume as a big glowing bar. The display only gets a new image when something changes (e.g. when you turn a knob), and then only for the changed faders. That saves processing time (no glitter since 2.22).
+**Where to find what:**
+- Connection and firmware: in the card at the top of Microphone or Mix Create
+- **Listening device A/B** to switch, for example AirPods and headphones on the mic (Headphones)
+- Headphones on the mic: volume, own voice, headphone type (Headphones)
+- **Light on the mic** with a preview ring in your colors (Microphone)
+- Mix Create display (Mix Create page) in six designs (Glass, Glass + bars, Pegel, Bars, Minimal, Bold). **Glass** looks like the status tiles in Pegel. **Glass + bars** shows the volume as a big glowing bar. The display only gets a new image when something changes (e.g. when you turn a knob), and then only for the changed faders. That saves processing time (no glitter since 2.22).
 - **Knob colors:** every channel and the output get their own color for the display and button light, e.g. Game in green. The colorful field at the end opens the free color picker. The channel color also applies in the mixer.
-- **Backups** for restoring
+- **Backups** for restoring and **“Use the BEACN app again”** (Microphone; without a mic on the Mix Create page)
 
 **Mix Create:**
 
@@ -238,7 +247,7 @@ Pegel can **replace the BEACN app**. The **BEACN** page only appears when a BEAC
 | Press a knob | Mute on and off |
 | Arrow buttons | Next page of channels |
 | Mix button | Switch listening device A/B |
-| Buttons below the knobs | **Freely assignable** (load profile, next profile, microphone mute, switch listening device). Set under BEACN → Mix Create; a **button test** shows which button it is when you press it |
+| Buttons below the knobs | **Freely assignable** (load profile, next profile, microphone mute, switch listening device). Set on the Mix Create page; a **button test** shows which button it is when you press it |
 
 ---
 
@@ -265,7 +274,7 @@ What changed in each version is listed in **AENDERUNGEN.md** in the Pegel folder
 | My voice sounds choppy / word endings are missing | Usually the noise gate cuts off too early. BEACN Mic: run **“Measure again”** once. In Discord **don't push the sensitivity slider too far to the right** |
 | “Set up automatically” doesn't hear me | Since 2.23.1 only the actual measurement decides whether your voice came through. It is generous, even with distance to the mic or two people in the room. If the message still appears: first the **microphone permission**: Windows Settings → Privacy → Microphone: turn on “Microphone access” and, at the very bottom, “Let desktop apps access your microphone”. Pegel offers a button for this. Then: the right microphone as Windows default, not muted/at 0, move closer (about a hand's width) and speak at normal volume |
 | Discord: “Output device to Default” | In Discord under Voice & Video set the output device to “Default” and restart Discord |
-| Mix Create display freezes | BEACN → “Reconnect display”, if necessary unplug the USB cable briefly and plug it back in |
+| Mix Create display freezes | Mix Create → “Reconnect display”, if necessary unplug the USB cable briefly and plug it back in |
 | Pegel doesn't respond at all | Bottom right next to the clock, right-click the Pegel icon → Quit, then “Pegel starten” |
 | Antivirus reports Pegel or closes it by itself | A false alarm because Pegel isn't widely known (yet). In the Defender window choose **“Allow on device”** once. Pegel is signed. Under **Settings → App → Trust Pegel** you register the signature as trusted on your PC with one click |
 
