@@ -84,7 +84,7 @@ Böylece arkadaşlarını iyi anlamak için oyunu kendin için kısabilirsin, ya
 Pegel programlarını kullanmadığın bir cihaza (**“sessiz cihaz”**, örneğin monitörünün sesi) yönlendirir ve onu sessize alır. Discord onları orada tam seste kaydeder. Aynı anda Pegel her şeyi kulaklığında **senin** ses seviyende çalar, hem de yayına ikinci kez karışmayacak şekilde.
 
 - Pegel boş bir cihazı çoğu zaman kendisi bulur: monitörün veya televizyonun sesi (HDMI/DisplayPort), dijital bir çıkış ya da anakartın hoparlör girişi.
-- Hiç yoksa ücretsiz [VB-CABLE](https://vb-audio.com/Cable/) yardımcı olur. Kur, bilgisayarı yeniden başlat, bitti.
+- Hiç yoksa (örneğin yalnızca BEACN Mic'e takılı bir kulaklıkla dinlediğin için) ücretsiz [VB-CABLE](https://vb-audio.com/Cable/) yardımcı olur. Pegel kurulumda **“VB-CABLE'ı kur”** düğmesini sunar: resmi paketi indirir, Windows bir kez izin ister, sonra kendiliğinden devam eder. Aygıt görünmezse bilgisayarı yeniden başlat. **“Yayın koruması olmadan devam et”** ile bu adımı atlayabilirsin de, o zaman yayın her şeyi senin duyduğun seste duyar.
 - Yayın korumasını açtığında zaten çalışan programların **bir kez yeniden başlatılması** gerekebilir. Pegel hangileri olduğunu söyler.
 
 ### Asla yönlendirilmeyenler
