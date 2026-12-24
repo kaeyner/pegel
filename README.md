@@ -120,11 +120,15 @@ Auch die **Systemklänge** von Windows (Benachrichtigungen, Fehlertöne) tauchen
 - **Mithören:** Deine eigene Stimme leise im Kopfhörer.
 - **Echo-Schutz:** Wenn andere reden, lässt Pegel nur deine Stimme durch, nicht ihren Ton aus deinem Kopfhörer.
 
-**Mit BEACN Mic** wird alles direkt im Mic eingestellt, siehe [8](#8-beacn-mic-und-mix-create).
+**Mit BEACN Mic** zeigt die Seite oben eine leuchtende Karte **„BEACN Mic erkannt“** und alles wird direkt im Mic eingestellt, auch das Licht. Siehe [8](#8-beacn-mic-und-mix-create).
 
 ### Kopfhörer
+- Steuert Pegel deine BEACN-Geräte, stehen hier oben **Hörgerät A/B** und (mit BEACN Mic) der **Kopfhörer am BEACN Mic**.
 - **Equalizer** mit Voreinstellungen für alles, was über Pegel läuft. Punkte ziehen, Werte eintippen.
 - **Extra laut:** Bis zu achtmal lauter, wenn dir trotz voller Regler alles zu leise ist. Ein Begrenzer verhindert Kratzen. Nur für dich, der Stream bleibt gleich.
+
+### Mix Create
+Erscheint nur, wenn ein BEACN Mix Create angeschlossen ist. Oben eine Karte **„Mix Create erkannt“** (Verbindung, Firmware, Design), darunter Display, Farben der Regler sowie Regler und Tasten. Siehe [8](#8-beacn-mic-und-mix-create).
 
 ### Profile
 Speichere deine Einstellung, zum Beispiel als „Zocken“ oder „Stream“. Ein Profil kann **automatisch laden**, sobald ein bestimmtes Spiel läuft, und danach kommt dein vorheriges zurück. Mit einem Tastenkürzel wechselst du der Reihe nach durch.
@@ -141,7 +145,7 @@ Die Einstellungen sind in vier Reiter aufgeteilt. Pegel merkt sich, welchen du z
   - *Anzeige im Bild:* „Mikrofon stumm“ oben am Bildschirm.
 - **Aussehen:** **Sprache** (Automatisch, Deutsch, English, Türkçe; „Automatisch“ nimmt die Sprache von Windows, auch für das Menü am Pegel-Symbol, die Hinweise im Spiel und das Mix-Create-Display), Hell/Dunkel, Stil (Glas, Schlicht, Gamer, Kontrast), Farbe, Hintergrund (im dunklen Modus ist **Schwarz (OLED)** echtes Schwarz ohne Grauschleier, die Karten wirken dann über feine Lichtkanten wie Glas), **Effekte** (Regler leuchten, solange Ton läuft, und versprühen Glitzerstaub, je lauter, desto mehr, Knöpfe geben beim Tippen nach) Leichte Darstellung (spart Grafikleistung, schaltet auch die Effekte ab) und **Spielmodus** (Standard: an): Läuft ein Spiel, auch im randlosen Vollbild (Borderless), oder spielt ein Programm aus dem Kanal mit Spiel-Symbol Ton, schaltet Pegel das offene Fenster von selbst auf sparsam (wie Leichte Darstellung, Anzeigen mit 30 statt 60 Bildern pro Sekunde). Danach ist alles wieder wie vorher. Allgemein zeichnet Pegel das Fenster höchstens 60-mal pro Sekunde, auch auf schnellen Bildschirmen mit 144 oder 320 Hz. Ist das Fenster minimiert oder ganz verdeckt, pausiert es nach 3 Sekunden komplett, und Pegel rechnet keine Anzeigen mehr aus. Beim Hintergrund „Ohne“ entfällt die Unschärfe hinter Seitenleiste und Karten, weil man sie dort nicht sieht.
 - **Programm:** Updates (Version, nach Updates suchen, was neu ist), Start-Check, Mit Windows starten, Desktop-Verknüpfung, **Pegel vertrauen** und Pegel beenden.
-- **Soundkarte** ist ein eigener Reiter links. Oben siehst du groß das aktive Wiedergabegerät mit Live-Pegel, Abtastrate/Bit/Kanäle als Kacheln, Lautstärke sowie Exklusivmodus und Audioverbesserungen. Darunter steht jede erkannte Soundkarte als eigene Kachel mit Anschlussart (USB, PCIe, HD-Audio …), Hersteller, Treiber-Version samt Datum und Status. Die aktive Karte ist hervorgehoben. Zum Ändern führt ein Knopf direkt in die Windows-Soundeinstellungen. Das ist sicher, im Hintergrund wird nichts verstellt.
+- **Soundkarte** ist ein eigener Reiter links. Er erscheint, sobald Pegel eine echte Soundkarte erkennt (eingebaut oder extern, nicht virtuelle Kabel, BEACN-Geräte oder den Ton über HDMI). Oben siehst du groß das aktive Wiedergabegerät mit Live-Pegel, Abtastrate/Bit/Kanäle als Kacheln, Lautstärke sowie Exklusivmodus und Audioverbesserungen. Darunter steht jede erkannte Soundkarte als eigene Kachel mit Anschlussart (USB, PCIe, HD-Audio …), Hersteller, Treiber-Version samt Datum und Status. Die aktive Karte ist hervorgehoben. Zum Ändern führt ein Knopf direkt in die Windows-Soundeinstellungen. Das ist sicher, im Hintergrund wird nichts verstellt.
 - **Pegel vertrauen** (unter Programm): Mit „Pegel vertrauen“ trägst du Pegels Signatur einmalig auf deinem PC als vertrauenswürdig ein. Windows fragt dabei selbst nach, bestätige mit „Ja“. Das hilft gegen Fehlalarme vom Virenscanner. Ist es schon erledigt, steht dort ein Haken.
 
 ---
@@ -199,9 +203,14 @@ Als Mikrofon im Clip-Programm immer dein echtes Mikrofon wählen (mit BEACN: „
 
 ## 8. BEACN Mic und Mix Create
 
-Pegel kann die **BEACN-App ersetzen**. Die Seite **BEACN** erscheint nur, wenn ein BEACN-Gerät angeschlossen ist.
+Pegel kann die **BEACN-App ersetzen**. Es gibt dafür keine eigene BEACN-Seite mehr, alles steht beim passenden Gerät:
+- **Mikrofon:** Karte „BEACN Mic erkannt“, Klang, **Licht am Mic**, Sicherungen und „BEACN-App wieder benutzen“
+- **Kopfhörer:** Hörgerät A/B und der Kopfhörer am BEACN Mic
+- **Mix Create** (eigene Seite, nur wenn er angeschlossen ist): Display, Farben, Regler und Tasten
 
-**Übernehmen:** BEACN → **„Pegel übernehmen“** → wählen, worüber du hörst.
+Die Karten oben auf Mikrofon und Mix Create leuchten in der Lichtfarbe deines Mics bzw. deiner Akzentfarbe. Mit eingeschalteten **Effekten** werden sie heller und glitzern, wenn du sprichst bzw. Ton läuft. BEACN-Bereiche sind mit einem kleinen **BEACN**-Schild markiert.
+
+**Übernehmen:** Mikrofon oder Mix Create → **„Pegel übernehmen“** → wählen, worüber du hörst. Das gilt für beide Geräte zusammen.
 - Pegel schließt die BEACN-App, solange es die Geräte steuert. Beides gleichzeitig geht nicht.
 - Deine Mic-Einstellungen werden beim ersten Verbinden **automatisch gesichert**.
 - Am besten nicht mitten in einem Discord-Gespräch umstellen, der Ton setzt kurz aus.
@@ -219,14 +228,14 @@ Pegel kann die **BEACN-App ersetzen**. Die Seite **BEACN** erscheint nur, wenn e
 - Während der 12 Sekunden sind Rauschunterdrückung, Sperre und Kompressor kurz aus, damit Pegel dein echtes Mikrofon hört. Danach gehen sie von selbst wieder an.
 - Danach stellt Pegel Verstärkung, Ausgang, Rauschunterdrückung, Geräusch-Sperre und Kompressor passend ein. Klang, Equalizer und Licht bleiben, wie sie sind.
 
-**BEACN-Seite:**
-- Verbindung
-- **Hörgerät A/B** zum Wechseln, zum Beispiel AirPods und Kopfhörer am Mic
-- Kopfhörer am Mic: Lautstärke, eigene Stimme, Kopfhörer-Art
-- **Licht am Mic**
-- Mix-Create-Display in sechs Designs (Glas, Glas + Balken, Pegel, Balken, Minimal, Kräftig). **Glas** sieht aus wie die Statuskacheln in Pegel: echtes Schwarz, jede Karte leuchtet in ihrer Kanalfarbe (heller bei höherer Lautstärke), hat eine Glaskante und einen weichen Schein unter dem Ring mit hellem Spitzen-Punkt. **Glas + Balken** hat dieselben Glas-Karten, zeigt die Lautstärke aber als großen, leuchtenden Balken (Farbverlauf, Glanz und heller Spitzen-Strich oben) in einer durchsichtigen Rinne. Das Display bekommt nur dann ein neues Bild, wenn sich etwas ändert (z. B. beim Drehen), und dann nur die geänderten Regler. Das spart Rechenzeit (seit 2.22 ohne Glitzer).
+**Wo was steht:**
+- Verbindung und Firmware: in der Karte oben auf Mikrofon bzw. Mix Create
+- **Hörgerät A/B** zum Wechseln, zum Beispiel AirPods und Kopfhörer am Mic (Kopfhörer)
+- Kopfhörer am Mic: Lautstärke, eigene Stimme, Kopfhörer-Art (Kopfhörer)
+- **Licht am Mic** mit Vorschau-Ring in deinen Farben (Mikrofon)
+- Mix-Create-Display (Seite Mix Create) in sechs Designs (Glas, Glas + Balken, Pegel, Balken, Minimal, Kräftig). **Glas** sieht aus wie die Statuskacheln in Pegel: echtes Schwarz, jede Karte leuchtet in ihrer Kanalfarbe (heller bei höherer Lautstärke), hat eine Glaskante und einen weichen Schein unter dem Ring mit hellem Spitzen-Punkt. **Glas + Balken** hat dieselben Glas-Karten, zeigt die Lautstärke aber als großen, leuchtenden Balken (Farbverlauf, Glanz und heller Spitzen-Strich oben) in einer durchsichtigen Rinne. Das Display bekommt nur dann ein neues Bild, wenn sich etwas ändert (z. B. beim Drehen), und dann nur die geänderten Regler. Das spart Rechenzeit (seit 2.22 ohne Glitzer).
 - **Farben der Regler:** Jeder Kanal und der Ausgang bekommt eine eigene Farbe für Display und Tastenlicht, z. B. Spiel in Grün. Das bunte Feld am Ende öffnet die freie Farbwahl. Die Kanalfarbe gilt auch im Mixer.
-- **Sicherungen** zum Zurückspielen
+- **Sicherungen** zum Zurückspielen und **„BEACN-App wieder benutzen“** (Mikrofon, ohne Mic auf der Seite Mix Create)
 
 **Mix Create:**
 
@@ -236,7 +245,7 @@ Pegel kann die **BEACN-App ersetzen**. Die Seite **BEACN** erscheint nur, wenn e
 | Regler drücken | Stumm an und aus |
 | Pfeiltasten | Nächste Seite mit Kanälen |
 | Mix-Taste | Hörgerät A/B wechseln |
-| Tasten unter den Reglern | **Frei belegbar** (Profil laden, nächstes Profil, Mikrofon stumm, Hörgerät wechseln). Unter BEACN → Mix Create einstellen; ein **Tasten-Test** zeigt beim Drücken, welche Taste es ist |
+| Tasten unter den Reglern | **Frei belegbar** (Profil laden, nächstes Profil, Mikrofon stumm, Hörgerät wechseln). Auf der Seite Mix Create einstellen; ein **Tasten-Test** zeigt beim Drücken, welche Taste es ist |
 
 ---
 
@@ -265,7 +274,7 @@ Was sich in jeder Version geändert hat, steht in **AENDERUNGEN.md** im Pegel-Or
 | Beim Einmessen bricht das Mikrofon/BEACN weg und es klappt nicht | Tritt auf, wenn der Kopfhörer direkt am Mikrofon hängt (z. B. hinten am BEACN Mic, keine Soundkarte): Aufnahme, Wiedergabe und USB-Steuerung auf demselben Gerät kollidieren. Pegel erkennt das jetzt und lässt den Testrausch-Schritt automatisch weg – einfach einmal neu einmessen |
 | „Automatisch einstellen“ hört mich nicht | Ab 2.23.1 entscheidet nur noch die eigentliche Messung, ob deine Stimme ankam. Sie ist großzügig, auch mit Abstand zum Mic oder zu zweit im Raum. Kommt die Meldung trotzdem: zuerst die **Mikrofon-Berechtigung**: Windows-Einstellungen → Datenschutz → Mikrofon: „Mikrofonzugriff“ und ganz unten „Desktop-Apps den Zugriff erlauben“ einschalten. Pegel bietet dafür einen Knopf an. Danach: richtiges Mikrofon als Windows-Standard, nicht stumm/auf 0, näher ran (etwa eine Handbreit) und normal laut sprechen |
 | Discord: „Ausgabegerät auf Standard“ | In Discord unter Sprache & Video das Ausgabegerät auf „Standard“ stellen und Discord neu starten |
-| Mix-Create-Display hängt | BEACN → „Display neu verbinden“, notfalls USB-Kabel kurz ab- und wieder anstecken |
+| Mix-Create-Display hängt | Mix Create → „Display neu verbinden“, notfalls USB-Kabel kurz ab- und wieder anstecken |
 | Pegel reagiert gar nicht | Unten rechts neben der Uhr Rechtsklick aufs Pegel-Symbol → Beenden, dann „Pegel starten“ |
 | Virenschutz meldet Pegel oder schließt es von selbst | Fehlalarm, weil Pegel (noch) nicht weit verbreitet ist. Im Defender-Fenster einmal **„Auf Gerät zulassen“** wählen. Pegel ist signiert. Unter **Einstellungen → Programm → Pegel vertrauen** trägst du die Signatur mit einem Klick auf deinem PC als vertrauenswürdig ein |
 
