@@ -82,7 +82,7 @@ So kannst du dir das Spiel leise stellen, um deine Freunde gut zu verstehen, und
 Pegel legt deine Programme auf ein Gerät, das du nicht benutzt (das **„stille Gerät“**, zum Beispiel den Ton deines Monitors), und schaltet es stumm. Dort nimmt Discord sie in voller Lautstärke auf. Gleichzeitig spielt Pegel dir alles in **deiner** Lautstärke auf dem Kopfhörer vor, und zwar so, dass es nicht ein zweites Mal im Stream landet.
 
 - Ein freies Gerät findet Pegel meistens selbst: den Ton von Monitor oder Fernseher (HDMI/DisplayPort), einen Digitalausgang oder die Lautsprecher-Buchse des Mainboards.
-- Gibt es keins, hilft das kostenlose [VB-CABLE](https://vb-audio.com/Cable/). Installieren, PC neu starten, fertig.
+- Gibt es keins (zum Beispiel, weil du nur über ein Headset am BEACN Mic hörst), hilft das kostenlose [VB-CABLE](https://vb-audio.com/Cable/). Pegel bietet dann in der Einrichtung den Knopf **„VB-CABLE installieren“** an: Es lädt das offizielle Paket, Windows fragt einmal nach Erlaubnis, danach geht es von selbst weiter. Taucht das Gerät nicht auf, PC neu starten. Mit **„Ohne Stream-Schutz weiter“** kannst du den Schritt auch überspringen, dann hört der Stream alles so laut wie du.
 - Programme, die schon liefen, als du den Stream-Schutz eingeschaltet hast, müssen eventuell **einmal neu gestartet** werden. Pegel sagt dir dann, welche.
 
 ### Was nie umgeleitet wird
