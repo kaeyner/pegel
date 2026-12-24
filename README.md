@@ -214,6 +214,7 @@ Pegel kann die **BEACN-App ersetzen**. Die Seite **BEACN** erscheint nur, wenn e
 
 **„Automatisch einstellen“** misst dein BEACN Mic:
 - Du musst vorher nichts umstellen. Pegel übernimmt das Mic bei Bedarf selbst von der BEACN-App, misst genau das BEACN Mic (egal, welches Mikrofon Windows-Standard ist), schaltet es in Windows an und auf 100 % und erlaubt den Mikrofonzugriff in Windows, soweit das ohne Admin geht.
+- Gemessen wird immer das echte Mikrofon „Microphone (BEACN Mic)“, nie die Zwischenwege der BEACN-App wie „Audience Mix“, „Voice Chat Mic“ oder „VOD Track“. Die hängen ohne Mix Create ebenfalls am BEACN Mic.
 - Vor der Messung wird gesichert.
 - Während der 12 Sekunden sind Rauschunterdrückung, Sperre und Kompressor kurz aus, damit Pegel dein echtes Mikrofon hört. Danach gehen sie von selbst wieder an.
 - Danach stellt Pegel Verstärkung, Ausgang, Rauschunterdrückung, Geräusch-Sperre und Kompressor passend ein. Klang, Equalizer und Licht bleiben, wie sie sind.
