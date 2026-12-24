@@ -93,7 +93,8 @@ Discord (außer mit „Discord in Clips voll“, siehe [7](#7-clips-aufnehmen)),
 ### Mixer
 - Ein Streifen pro Kanal, dazu **Ausgang** (deine Gesamtlautstärke) und **Mikrofon**.
 - **Programme in Kanäle ziehen:** Das Programm-Symbol unten im Streifen mit der Maus in einen anderen Kanal ziehen. Neue Programme sortiert Pegel selbst ein (Discord → Chat, Browser → Browser, Spotify → Musik …).
-- **„+“** legt einen neuen Kanal an, **„…“** benennt ihn um, gibt ihm Farbe und Symbol oder löscht ihn.
+- **„+“** legt einen neuen Kanal an, **„…“** benennt ihn um, gibt ihm Farbe (auch jede eigene über das bunte Farbfeld) und Symbol oder löscht ihn.
+- Die **Pegelanzeige** neben jedem Regler steigt schnell und fällt sanft. Ein kleiner Strich zeigt kurz die letzte Spitze, rot heißt: Es war sehr laut.
 - **An/Stumm** unten am Streifen. Stumm gilt nur für dich, der Stream hört weiter.
 - Oben rechts: das **Profil** wechseln und der Zustand des Stream-Schutzes.
 - Beim Mikrofon: **„Stream an/aus“**. Ob deine Stimme zusätzlich im Discord-Stream zu hören sein soll (Standard: aus, weil man dich im Sprachkanal ohnehin hört).
@@ -133,7 +134,7 @@ Die Einstellungen sind in vier Reiter aufgeteilt. Pegel merkt sich, welchen du z
   - *Tastenkürzel:* Mikrofon stumm/an (Standard Strg+Alt+F9) und nächstes Profil (Strg+Alt+F10). Sie funktionieren auch mitten im Spiel.
   - *Automatisch leiser:* Spiel und Musik werden für dich leiser, sobald jemand in Discord spricht. Wie viel leiser, stellst du ein.
   - *Anzeige im Bild:* „Mikrofon stumm“ oben am Bildschirm.
-- **Aussehen:** Hell/Dunkel, Stil (Glas, Schlicht, Gamer, Kontrast), Farbe, Hintergrund und Leichte Darstellung (spart Grafikleistung).
+- **Aussehen:** Hell/Dunkel, Stil (Glas, Schlicht, Gamer, Kontrast), Farbe, Hintergrund, **Effekte** (Regler leuchten und funkeln, solange Ton läuft, Knöpfe geben beim Tippen nach) und Leichte Darstellung (spart Grafikleistung, schaltet auch die Effekte ab).
 - **Programm:** Updates (Version, nach Updates suchen, was neu ist), Start-Check, Mit Windows starten, Desktop-Verknüpfung, **Pegel vertrauen** und Pegel beenden.
 - **Soundkarte** ist ein eigener Reiter links. Oben siehst du groß das aktive Wiedergabegerät mit Live-Pegel, Abtastrate/Bit/Kanäle als Kacheln, Lautstärke sowie Exklusivmodus und Audioverbesserungen. Darunter steht jede erkannte Soundkarte als eigene Kachel mit Anschlussart (USB, PCIe, HD-Audio …), Hersteller, Treiber-Version samt Datum und Status. Die aktive Karte ist hervorgehoben. Zum Ändern führt ein Knopf direkt in die Windows-Soundeinstellungen. Das ist sicher, im Hintergrund wird nichts verstellt.
 - **Pegel vertrauen** (unter Programm): Mit „Pegel vertrauen“ trägst du Pegels Signatur einmalig auf deinem PC als vertrauenswürdig ein. Windows fragt dabei selbst nach, bestätige mit „Ja“. Das hilft gegen Fehlalarme vom Virenscanner. Ist es schon erledigt, steht dort ein Haken.
@@ -217,6 +218,7 @@ Pegel kann die **BEACN-App ersetzen**. Die Seite **BEACN** erscheint nur, wenn e
 - Kopfhörer am Mic: Lautstärke, eigene Stimme, Kopfhörer-Art
 - **Licht am Mic**
 - Mix-Create-Display in vier Designs (Pegel, Balken, Minimal, Kräftig)
+- **Farben der Regler:** Jeder Kanal und der Ausgang bekommt eine eigene Farbe für Display und Tastenlicht, z. B. Spiel in Grün. Das bunte Feld am Ende öffnet die freie Farbwahl. Die Kanalfarbe gilt auch im Mixer.
 - **Sicherungen** zum Zurückspielen
 
 **Mix Create:**
