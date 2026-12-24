@@ -178,7 +178,7 @@ Alles in **Windows-Sound**. Der Start-Check hat dafür einen Knopf, oder: Window
 - **Aufnahme:** Dein Mikrofon als Standardgerät. Mit BEACN: „Microphone (BEACN Mic)“, nicht „Voice Chat Mic“. Pegel erkennt solche Zwischenwege inzwischen selbst.
 - **Aufnahme → Mikrofon → Eigenschaften → Abhören:** „Dieses Gerät als Wiedergabequelle verwenden“ muss **aus** sein. Sonst spielt Windows deine Stimme selbst ab, und sie landet im Stream. Pegel erkennt das und schaltet es mit einem Klick ab.
 - **Aufnahme → Mikrofon → Eigenschaften → Pegel:** **100 %**. Pegel hat dafür einen Knopf.
-- **Kommunikation:** **„Nichts unternehmen“**. Sonst dämpft Windows alle anderen Programme, sobald Discord läuft.
+- **Kommunikation:** **„Nichts unternehmen“**. Sonst dämpft Windows alle anderen Programme, sobald Discord läuft. Pegel selbst löst diese Dämpfung seit 2.24.1 nicht mehr aus (vorher wurden dadurch z. B. Discords Beitritts-Töne leise oder stumm).
 
 ---
 
@@ -273,6 +273,7 @@ Was sich in jeder Version geändert hat, steht in **AENDERUNGEN.md** im Pegel-Or
 | Meine Stimme klingt abgehackt / Wortenden fehlen | Meist schneidet die Geräusch-Sperre zu früh ab. BEACN Mic: einmal **„Neu einmessen“** – die Sperre hält jetzt mehr Abstand zu deiner Stimme. In Discord den Empfindlichkeitsregler **nicht zu weit nach rechts** schieben (nur so weit, dass er in echter Stille nicht auslöst) |
 | Beim Einmessen bricht das Mikrofon/BEACN weg und es klappt nicht | Tritt auf, wenn der Kopfhörer direkt am Mikrofon hängt (z. B. hinten am BEACN Mic, keine Soundkarte): Aufnahme, Wiedergabe und USB-Steuerung auf demselben Gerät kollidieren. Pegel erkennt das jetzt und lässt den Testrausch-Schritt automatisch weg – einfach einmal neu einmessen |
 | „Automatisch einstellen“ hört mich nicht | Ab 2.23.1 entscheidet nur noch die eigentliche Messung, ob deine Stimme ankam. Sie ist großzügig, auch mit Abstand zum Mic oder zu zweit im Raum. Kommt die Meldung trotzdem: zuerst die **Mikrofon-Berechtigung**: Windows-Einstellungen → Datenschutz → Mikrofon: „Mikrofonzugriff“ und ganz unten „Desktop-Apps den Zugriff erlauben“ einschalten. Pegel bietet dafür einen Knopf an. Danach: richtiges Mikrofon als Windows-Standard, nicht stumm/auf 0, näher ran (etwa eine Handbreit) und normal laut sprechen |
+| Discord-Töne (jemand tritt bei/geht) sind leise oder fehlen, Stimmen sind normal | Pegel auf 2.24.1 oder neuer aktualisieren. Hilft das nicht: Windows-Sound → Kommunikation → **„Nichts unternehmen“** und Discord neu starten |
 | Discord: „Ausgabegerät auf Standard“ | In Discord unter Sprache & Video das Ausgabegerät auf „Standard“ stellen und Discord neu starten |
 | Mix-Create-Display hängt | Mix Create → „Display neu verbinden“, notfalls USB-Kabel kurz ab- und wieder anstecken |
 | Pegel reagiert gar nicht | Unten rechts neben der Uhr Rechtsklick aufs Pegel-Symbol → Beenden, dann „Pegel starten“ |
