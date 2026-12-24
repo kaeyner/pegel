@@ -1,5 +1,7 @@
 # Pegel – Mischpult für Windows
 
+**🇩🇪 Deutsch** · [🇬🇧 English](README.en.md) · [🇹🇷 Türkçe](README.tr.md)
+
 Mit Pegel regelst du Spiel, Browser, Musik und Discord **einzeln für dich**. Wer deinen **Discord-Stream** schaut, hört Spiel und Programme trotzdem **in voller Lautstärke**. Dazu kommen ein Mikrofon mit Profi-Effekten, ein Kopfhörer-Equalizer und die Steuerung von BEACN-Geräten ohne BEACN-App.
 
 **Download:** [Pegel.zip (neueste Version)](https://github.com/kaeyner/pegel/releases/latest/download/Pegel.zip) · [Alle Versionen](https://github.com/kaeyner/pegel/releases)
@@ -92,7 +94,7 @@ Discord (außer mit „Discord in Clips voll“, siehe [7](#7-clips-aufnehmen)),
 
 ### Mixer
 - Ein Streifen pro Kanal, dazu **Ausgang** (deine Gesamtlautstärke) und **Mikrofon**.
-- **Programme in Kanäle ziehen:** Das Programm-Symbol unten im Streifen mit der Maus in einen anderen Kanal ziehen. Neue Programme sortiert Pegel selbst ein (Discord → Chat, Browser → Browser, Spotify → Musik …).
+- **Programme in Kanäle ziehen:** Das Programm-Symbol unten im Streifen mit der Maus in einen anderen Kanal ziehen. Neue Programme sortiert Pegel selbst ein (Discord → Chat, Browser → Browser, Spotify → Musik …). Ein Programm taucht erst auf, wenn es einmal Ton abgespielt hat. Bis dahin steht im Kanal „Programm hierher ziehen“.
 - Unter jedem Regler ist Platz für zwei Programme. Hat ein Kanal mehr, kannst du in dem Feld blättern. So bleiben alle Regler gleich hoch.
 - **Viele Kanäle:** Passen nicht alle Kanäle neben die Seitenleiste, zeigt sie nur noch Symbole (Name beim Darüberfahren). Reicht der Platz dann immer noch nicht, sind die Kanäle genau so breit, dass nur ganze Kanäle zu sehen sind. Die übrigen erreichst du durch seitliches Wischen oder Blättern, es rastet Kanal für Kanal ein.
 - **„+“** legt einen neuen Kanal an, **„…“** benennt ihn um, gibt ihm Farbe (auch jede eigene über das bunte Farbfeld) und Symbol oder löscht ihn.
@@ -137,7 +139,7 @@ Die Einstellungen sind in vier Reiter aufgeteilt. Pegel merkt sich, welchen du z
   - *Tastenkürzel:* Mikrofon stumm/an (Standard Strg+Alt+F9) und nächstes Profil (Strg+Alt+F10). Sie funktionieren auch mitten im Spiel.
   - *Automatisch leiser:* Spiel und Musik werden für dich leiser, sobald jemand in Discord spricht. Wie viel leiser, stellst du ein.
   - *Anzeige im Bild:* „Mikrofon stumm“ oben am Bildschirm.
-- **Aussehen:** Hell/Dunkel, Stil (Glas, Schlicht, Gamer, Kontrast), Farbe, Hintergrund (im dunklen Modus ist **Schwarz (OLED)** echtes Schwarz ohne Grauschleier, die Karten wirken dann über feine Lichtkanten wie Glas), **Effekte** (Regler leuchten, solange Ton läuft, und versprühen Glitzerstaub, je lauter, desto mehr, Knöpfe geben beim Tippen nach) und Leichte Darstellung (spart Grafikleistung, schaltet auch die Effekte ab).
+- **Aussehen:** **Sprache** (Automatisch, Deutsch, English, Türkçe; „Automatisch“ nimmt die Sprache von Windows, auch für das Menü am Pegel-Symbol, die Hinweise im Spiel und das Mix-Create-Display), Hell/Dunkel, Stil (Glas, Schlicht, Gamer, Kontrast), Farbe, Hintergrund (im dunklen Modus ist **Schwarz (OLED)** echtes Schwarz ohne Grauschleier, die Karten wirken dann über feine Lichtkanten wie Glas), **Effekte** (Regler leuchten, solange Ton läuft, und versprühen Glitzerstaub, je lauter, desto mehr, Knöpfe geben beim Tippen nach) und Leichte Darstellung (spart Grafikleistung, schaltet auch die Effekte ab).
 - **Programm:** Updates (Version, nach Updates suchen, was neu ist), Start-Check, Mit Windows starten, Desktop-Verknüpfung, **Pegel vertrauen** und Pegel beenden.
 - **Soundkarte** ist ein eigener Reiter links. Oben siehst du groß das aktive Wiedergabegerät mit Live-Pegel, Abtastrate/Bit/Kanäle als Kacheln, Lautstärke sowie Exklusivmodus und Audioverbesserungen. Darunter steht jede erkannte Soundkarte als eigene Kachel mit Anschlussart (USB, PCIe, HD-Audio …), Hersteller, Treiber-Version samt Datum und Status. Die aktive Karte ist hervorgehoben. Zum Ändern führt ein Knopf direkt in die Windows-Soundeinstellungen. Das ist sicher, im Hintergrund wird nichts verstellt.
 - **Pegel vertrauen** (unter Programm): Mit „Pegel vertrauen“ trägst du Pegels Signatur einmalig auf deinem PC als vertrauenswürdig ein. Windows fragt dabei selbst nach, bestätige mit „Ja“. Das hilft gegen Fehlalarme vom Virenscanner. Ist es schon erledigt, steht dort ein Haken.
@@ -296,5 +298,6 @@ Pegel installiert nichts in Windows und schickt keine Daten weg. Es fragt nur be
 | `motor/Update.cs` | Updates |
 | `motor/bauen.cmd` | baut `Pegel.exe` |
 | `Pegel starten.vbs` | baut bei Bedarf und startet |
+| `sprachen/` | Übersetzungen (Englisch, Türkisch) in `texte-*.tsv`, Werkzeug `sprachen.mjs` |
 
 **Achtung:** Ein Update überschreibt eigene Änderungen. Pegel sichert sie vorher unter `Sicherungen\`. Wer Pegel nur für sich verändert, löscht `motor/update-quelle.txt`, dann kommen keine Updates mehr.
