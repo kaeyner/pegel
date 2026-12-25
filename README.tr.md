@@ -125,6 +125,8 @@ Windows'un **sistem sesleri** (bildirimler, hata sesleri) de kendi “programı�
 
 **BEACN Mic ile** sayfanın üstünde parlayan bir **“BEACN Mic algılandı”** kartı görünür ve ışık dahil her şey doğrudan mikrofonda ayarlanır. Bkz. [8](#8-beacn-mic-ve-mix-create).
 
+**Oda açık** (BEACN Mic ile ve olmadan): Odanda birkaç kişinin olduğu ve herkesin duyulması gereken akşamlar için. Tek tık (ya da klavye kısayolu, varsayılan Ctrl+Alt+F11) gürültü kapısını ve gürültü bastırmayı kapatır, kazancı biraz yükseltir ve kompresörü daha erken devreye sokar; böylece uzaktaki sesler de iyi duyulur. BEACN Mic olmadan ses dengeleyici ayrıca 18 dB'ye kadar yükseltir. Kart o sırada turuncu parlar. İkinci tık önceki ayarlarını aynen geri getirir. Kısayol, Pegel penceresi kapalıyken de çalışır.
+
 ### Kulaklık
 - Üstteki parlayan kart neyin üzerinden dinlediğini ve hangi sesin açık olduğunu gösterir. Müzikle birlikte sesin renginde parlar ve ışıldar.
 - **Ön ayarlar:** Nötr, Daha fazla bass, Bas güçlendirme, Ayak seslerini duy, Net sesler, Müzik, Film ve diziler, Sıcak, Parlak, Daha yumuşak tizler ve Akşam sessiz. Her kutu kendi eğrisini gösterir.
@@ -147,7 +149,7 @@ Ayarlar dört sekmeye ayrılmıştır. Pegel en son hangisini açık bıraktığ
   - *Kayıttan yürütme:* **Neyle dinliyorsun?**, **Ek çıkışlar (aynı anda)** ve **Ekstra yüksek**. Ek çıkışlarla aynı sesi aynı anda birden fazla cihaza verirsin, ör. PC'deki hoparlörler ve monitördeki subwoofer. Her cihaz ayrı ayrı açılıp kapanabilir. Bu Pegel'in miksajı üzerinden çalışır, yani sadece yayın koruması açıkken.
   - *Sorun olursa:* daha zayıf bilgisayarlarda cızırtıya karşı **Ekstra kararlı**.
 - **Oyunda:**
-  - *Klavye kısayolları:* mikrofon sessiz/açık (varsayılan Ctrl+Alt+F9) ve sonraki profil (Ctrl+Alt+F10). Oyunun ortasında bile çalışırlar.
+  - *Klavye kısayolları:* mikrofon sessiz/açık (varsayılan Ctrl+Alt+F9), sonraki profil (Ctrl+Alt+F10) ve oda açık (Ctrl+Alt+F11). Oyunun ortasında bile çalışırlar.
   - *Otomatik kıs:* Discord'da biri konuşur konuşmaz oyun ve müzik senin için kısılır. Ne kadar kısılacağını sen ayarlarsın.
   - *Ekran üstü gösterge:* ekranın üstünde “Mikrofon sessiz”.
 - **Görünüm:** **Dil** (Otomatik, Deutsch, English, Türkçe; “Otomatik” Windows'un dilini kullanır, Pegel simgesindeki menü, oyun içi bildirimler ve Mix Create ekranı için de), açık/koyu, stil (Cam, Sade, Oyuncu, Kontrast), renk, arka plan (koyu modda **Siyah (OLED)** gri perde olmadan gerçek siyahtır), **efektler** (ses çalarken kaydırıcılar parlar ve ses ne kadar yüksekse o kadar çok sim saçar; düğmeler dokununca içe çöker) hafif görünüm (grafik gücünden tasarruf sağlar, efektleri de kapatır) ve **oyun modu** (varsayılan: açık): bir oyun çalışırken, kenarlıksız tam ekranda (borderless) da, ya da oyun simgeli kanaldaki bir program ses çalarken, Pegel açık pencereyi kendiliğinden tasarruf moduna alır (hafif görünüm gibi, göstergeler 60 yerine saniyede 30 kare). Sonrasında her şey eskisi gibi olur. Genel olarak Pegel pencereyi saniyede en fazla 60 kez çizer, 144 veya 320 Hz'lik hızlı ekranlarda da. Pencere simge durumuna küçültülmüşse ya da tamamen örtülüyse 3 saniye sonra tamamen durur ve Pegel göstergeleri hesaplamayı bırakır. “Yok” arka planında kenar çubuğu ve kartların arkasındaki bulanıklık kaldırılır, çünkü orada görünmez.
