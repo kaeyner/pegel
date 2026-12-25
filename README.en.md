@@ -126,8 +126,12 @@ The Windows **system sounds** (notifications, error sounds) also show up as thei
 **With a BEACN Mic** the page shows a glowing **“BEACN Mic detected”** card at the top, and everything is set directly in the mic, including the light. See [8](#8-beacn-mic-and-mix-create).
 
 ### Headphones
-- When Pegel controls your BEACN devices, **listening device A/B** and (with a BEACN Mic) the **headphones on the BEACN Mic** are at the top here.
-- **Equalizer** with presets for everything that runs through Pegel. Drag points, type in values.
+- A glowing card at the top shows what you're listening on and which sound is on. It glows and sparkles with the music in the color of the sound.
+- **Presets:** Neutral, More bass, Bass boost, Hear footsteps, Clear voices, Music, Movies and shows, Warm, Brilliant, Softer highs and Quiet in the evening. Each tile shows its curve.
+- **My presets:** Save the current sound with a name and color, e.g. "Valorant". The same name overwrites, the × deletes.
+- **Equalizer** for everything that runs through Pegel, either as **bars** (one glowing fader per band, sparkles with the music) or as a **curve** (drag points, mouse wheel for sharpness). Below, type in values, add or remove points. Double-click a bar to set it to 0 dB.
+- **Hold: hear before** turns the equalizer off briefly so you can hear the difference.
+- When Pegel controls your BEACN devices, **listening device A/B** and (with a BEACN Mic) the **headphones on the BEACN Mic** are further down.
 - **Extra loud:** up to eight times louder if everything is too quiet for you even with full faders. A limiter prevents crackling. Only for you, the stream stays the same.
 
 ### Mix Create
