@@ -123,6 +123,8 @@ Auch die **Systemklänge** von Windows (Benachrichtigungen, Fehlertöne) tauchen
 
 **Mit BEACN Mic** zeigt die Seite oben eine leuchtende Karte **„BEACN Mic erkannt“** und alles wird direkt im Mic eingestellt, auch das Licht. Siehe [8](#8-beacn-mic-und-mix-create).
 
+**Raum offen** (mit und ohne BEACN Mic): Für Abende, an denen mehrere Leute bei dir im Raum sind und alle zu hören sein sollen. Ein Klick (oder das Tastenkürzel, Standard Strg+Alt+F11) schaltet Geräusch-Sperre und Rauschunterdrückung aus, hebt die Verstärkung etwas an und lässt den Kompressor früher zufassen, damit auch Stimmen weiter weg gut ankommen. Ohne BEACN Mic hebt der Lautstärke-Ausgleich zusätzlich bis 18 dB an. Die Karte leuchtet dann orange. Ein zweiter Klick stellt genau deine vorherigen Einstellungen wieder her. Das Tastenkürzel geht auch, wenn das Pegel-Fenster zu ist.
+
 ### Kopfhörer
 - Oben zeigt eine leuchtende Karte, worüber du gerade hörst und welcher Klang an ist. Sie leuchtet und glitzert mit der Musik in der Farbe des Klangs.
 - **Voreinstellungen:** Neutral, Mehr Bass, Bass-Boost, Schritte hören, Klare Stimmen, Musik, Film und Serien, Warm, Brillant, Höhen sanfter und Leise am Abend. Jede Kachel zeigt ihre Kurve.
@@ -145,7 +147,7 @@ Die Einstellungen sind in vier Reiter aufgeteilt. Pegel merkt sich, welchen du z
   - *Wiedergabe:* **Worüber hörst du?**, **Zusätzliche Ausgänge (gleichzeitig)** und **Extra laut**. Mit den zusätzlichen Ausgängen gibst du denselben Ton auf mehrere Geräte zugleich aus, z. B. Boxen am PC und Subwoofer am Monitor. Jedes Gerät lässt sich einzeln an- und ausschalten. Das läuft über Pegels Mix, also nur bei eingeschaltetem Stream-Schutz.
   - *Bei Problemen:* **Extra stabil** gegen Knacken auf schwächeren PCs.
 - **Im Spiel:**
-  - *Tastenkürzel:* Mikrofon stumm/an (Standard Strg+Alt+F9) und nächstes Profil (Strg+Alt+F10). Sie funktionieren auch mitten im Spiel.
+  - *Tastenkürzel:* Mikrofon stumm/an (Standard Strg+Alt+F9), nächstes Profil (Strg+Alt+F10) und Raum offen (Strg+Alt+F11). Sie funktionieren auch mitten im Spiel.
   - *Automatisch leiser:* Spiel und Musik werden für dich leiser, sobald jemand in Discord spricht. Wie viel leiser, stellst du ein.
   - *Anzeige im Bild:* „Mikrofon stumm“ oben am Bildschirm.
 - **Aussehen:** **Sprache** (Automatisch, Deutsch, English, Türkçe; „Automatisch“ nimmt die Sprache von Windows, auch für das Menü am Pegel-Symbol, die Hinweise im Spiel und das Mix-Create-Display), Hell/Dunkel, Stil (Glas, Schlicht, Gamer, Kontrast), Farbe, Hintergrund (im dunklen Modus ist **Schwarz (OLED)** echtes Schwarz ohne Grauschleier, die Karten wirken dann über feine Lichtkanten wie Glas), **Effekte** (Regler leuchten, solange Ton läuft, und versprühen Glitzerstaub, je lauter, desto mehr, Knöpfe geben beim Tippen nach) Leichte Darstellung (spart Grafikleistung, schaltet auch die Effekte ab) und **Spielmodus** (Standard: an): Läuft ein Spiel, auch im randlosen Vollbild (Borderless), oder spielt ein Programm aus dem Kanal mit Spiel-Symbol Ton, schaltet Pegel das offene Fenster von selbst auf sparsam (wie Leichte Darstellung, Anzeigen mit 30 statt 60 Bildern pro Sekunde). Danach ist alles wieder wie vorher. Allgemein zeichnet Pegel das Fenster höchstens 60-mal pro Sekunde, auch auf schnellen Bildschirmen mit 144 oder 320 Hz. Ist das Fenster minimiert oder ganz verdeckt, pausiert es nach 3 Sekunden komplett, und Pegel rechnet keine Anzeigen mehr aus. Beim Hintergrund „Ohne“ entfällt die Unschärfe hinter Seitenleiste und Karten, weil man sie dort nicht sieht.
