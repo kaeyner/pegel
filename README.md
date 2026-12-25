@@ -124,8 +124,12 @@ Auch die **Systemklänge** von Windows (Benachrichtigungen, Fehlertöne) tauchen
 **Mit BEACN Mic** zeigt die Seite oben eine leuchtende Karte **„BEACN Mic erkannt“** und alles wird direkt im Mic eingestellt, auch das Licht. Siehe [8](#8-beacn-mic-und-mix-create).
 
 ### Kopfhörer
-- Steuert Pegel deine BEACN-Geräte, stehen hier oben **Hörgerät A/B** und (mit BEACN Mic) der **Kopfhörer am BEACN Mic**.
-- **Equalizer** mit Voreinstellungen für alles, was über Pegel läuft. Punkte ziehen, Werte eintippen.
+- Oben zeigt eine leuchtende Karte, worüber du gerade hörst und welcher Klang an ist. Sie leuchtet und glitzert mit der Musik in der Farbe des Klangs.
+- **Voreinstellungen:** Neutral, Mehr Bass, Bass-Boost, Schritte hören, Klare Stimmen, Musik, Film und Serien, Warm, Brillant, Höhen sanfter und Leise am Abend. Jede Kachel zeigt ihre Kurve.
+- **Meine Voreinstellungen:** Den jetzigen Klang mit Namen und Farbe speichern, zum Beispiel „Valorant“. Gleicher Name überschreibt, das × löscht.
+- **Equalizer** für alles, was über Pegel läuft, wahlweise als **Balken** (ein leuchtender Regler je Band, glitzert mit der Musik) oder als **Kurve** (Punkte ziehen, Mausrad für die Schärfe). Darunter Werte eintippen, Punkte hinzufügen oder entfernen. Doppelklick auf einen Balken setzt ihn auf 0 dB.
+- **Gedrückt halten: Vorher hören** schaltet den Equalizer kurz aus, so hörst du den Unterschied.
+- Steuert Pegel deine BEACN-Geräte, stehen weiter unten **Hörgerät A/B** und (mit BEACN Mic) der **Kopfhörer am BEACN Mic**.
 - **Extra laut:** Bis zu achtmal lauter, wenn dir trotz voller Regler alles zu leise ist. Ein Begrenzer verhindert Kratzen. Nur für dich, der Stream bleibt gleich.
 
 ### Mix Create
