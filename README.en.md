@@ -125,6 +125,8 @@ The Windows **system sounds** (notifications, error sounds) also show up as thei
 
 **With a BEACN Mic** the page shows a glowing **“BEACN Mic detected”** card at the top, and everything is set directly in the mic, including the light. See [8](#8-beacn-mic-and-mix-create).
 
+**Room open** (with and without a BEACN Mic): for evenings when several people are in the room with you and everyone should be heard. One click (or the keyboard shortcut, default Ctrl+Alt+F11) turns off the noise gate and noise suppression, raises the gain a little and lets the compressor kick in earlier, so voices farther away come through well too. Without a BEACN Mic the volume leveler also raises by up to 18 dB. The card then glows orange. A second click restores exactly your previous settings. The shortcut also works when the Pegel window is closed.
+
 ### Headphones
 - A glowing card at the top shows what you're listening on and which sound is on. It glows and sparkles with the music in the color of the sound.
 - **Presets:** Neutral, More bass, Bass boost, Hear footsteps, Clear voices, Music, Movies and shows, Warm, Brilliant, Softer highs and Quiet in the evening. Each tile shows its curve.
@@ -147,7 +149,7 @@ The settings are split into four tabs. Pegel remembers which one you had open la
   - *Playback:* **What are you listening through?**, **Additional outputs (at the same time)** and **Extra loud**. With additional outputs you play the same sound on several devices at once, e.g. speakers on the PC and a subwoofer on the monitor. Each device can be turned on and off individually. This runs through Pegel's mix, so only with stream protection turned on.
   - *If there are problems:* **Extra stable** against crackling on weaker PCs.
 - **In game:**
-  - *Keyboard shortcuts:* microphone mute/on (default Ctrl+Alt+F9) and next profile (Ctrl+Alt+F10). They work even in the middle of a game.
+  - *Keyboard shortcuts:* microphone mute/on (default Ctrl+Alt+F9) next profile (Ctrl+Alt+F10) and room open (Ctrl+Alt+F11). They work even in the middle of a game.
   - *Automatically quieter:* game and music get quieter for you as soon as someone speaks in Discord. You set how much quieter.
   - *On-screen display:* “Microphone muted” at the top of the screen.
 - **Appearance:** **Language** (Automatic, Deutsch, English, Türkçe; “Automatic” uses the language of Windows, also for the menu on the Pegel icon, the in-game notices and the Mix Create display), light/dark, style (Glass, Plain, Gamer, Contrast), color, background (in dark mode **Black (OLED)** is true black without a gray haze), **effects** (faders glow while sound is playing and spray glitter dust, the louder the more; buttons give way when tapped) light display (saves graphics power, also turns off the effects) and **game mode** (default: on): while a game is running, also in borderless fullscreen, or an app in the channel with the game icon plays sound, Pegel switches the open window to power saving by itself (like light display, meters at 30 instead of 60 frames per second). Afterwards everything is back as before. In general Pegel draws the window at most 60 times per second, also on fast screens with 144 or 320 Hz. If the window is minimized or completely covered, it pauses entirely after 3 seconds and Pegel stops calculating the meters. With the background “None” the blur behind the sidebar and cards is dropped, because you can't see it there.
