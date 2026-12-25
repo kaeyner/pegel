@@ -222,14 +222,15 @@ Mikrofon ve Mix Create sayfalarının üstündeki kartlar mikrofonunun ışık r
 **BEACN Mic ile mikrofon sayfası:** mikrofonla ilgili her şey tek yerde ve sanal kabloya hiç gerek olmadan **doğrudan mikrofonda** ayarlanır:
 - Kazanç, çıkış
 - Gürültü azaltma, gürültü kapısı, kompresör
-- S sesleri, netlik, bass ve BEACN uygulamasındaki ekolayzır
+- S sesleri, netlik, bass ve mikrofondaki ekolayzır
+- **Ses:** Doğal, Net, Basslı, Sıcak veya Podcast, tek tıkla. Pegel bunun için ekolayzırı, kompresörü, S seslerini ve netliği doğrudan mikrofonda ayarlar (önce bir kez yedek alınır). Ekolayzırı sonra elle ince ayarlayabilirsin. Yazılım 1.3 veya üzeri gerekir.
 
 **“Otomatik ayarla”** BEACN Mic'ini ölçer:
 - Önceden hiçbir şeyi değiştirmen gerekmez. Gerekirse Pegel mikrofonu BEACN uygulamasından kendisi devralır, tam olarak BEACN Mic'i ölçer (Windows varsayılanı hangi mikrofon olursa olsun), Windows'ta sesini açar, %100'e getirir ve yönetici hakları olmadan mümkün olduğu kadar Windows'ta mikrofon erişimine izin verir.
 - Her zaman gerçek mikrofon “Microphone (BEACN Mic)” ölçülür, asla BEACN uygulamasının “Audience Mix”, “Voice Chat Mic” veya “VOD Track” gibi ara yolları değil. Mix Create yoksa bunlar da BEACN Mic'e bağlıdır.
 - Ölçümden önce yedek alınır.
 - 12 saniye boyunca gürültü azaltma, kapı ve kompresör, Pegel gerçek mikrofonunu duyabilsin diye kısa süre kapalıdır. Sonrasında kendiliğinden yeniden açılırlar.
-- Ardından Pegel kazancı, çıkışı, gürültü azaltmayı, gürültü kapısını ve kompresörü uygun şekilde ayarlar. Ton, ekolayzır ve ışık olduğu gibi kalır.
+- Ardından Pegel kazancı, çıkışı, gürültü azaltmayı, gürültü kapısını ve kompresörü uygun şekilde ayarlar. Ton, ekolayzır ve ışık olduğu gibi kalır. Yani seçtiğin ses yeniden ölçümden sonra da korunur.
 
 **Ne nerede:**
 - Bağlantı ve yazılım: Mikrofon veya Mix Create sayfasının üstündeki kartta
