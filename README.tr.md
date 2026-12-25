@@ -126,8 +126,12 @@ Windows'un **sistem sesleri** (bildirimler, hata sesleri) de kendi “programı�
 **BEACN Mic ile** sayfanın üstünde parlayan bir **“BEACN Mic algılandı”** kartı görünür ve ışık dahil her şey doğrudan mikrofonda ayarlanır. Bkz. [8](#8-beacn-mic-ve-mix-create).
 
 ### Kulaklık
-- Pegel BEACN cihazlarını yönetiyorsa burada üstte **dinleme cihazı A/B** ve (BEACN Mic ile) **BEACN Mic'teki kulaklık** bulunur.
-- Pegel üzerinden geçen her şey için hazır ayarlı **ekolayzır**. Noktaları sürükle, değerleri yaz.
+- Üstteki parlayan kart neyin üzerinden dinlediğini ve hangi sesin açık olduğunu gösterir. Müzikle birlikte sesin renginde parlar ve ışıldar.
+- **Ön ayarlar:** Nötr, Daha fazla bass, Bas güçlendirme, Ayak seslerini duy, Net sesler, Müzik, Film ve diziler, Sıcak, Parlak, Daha yumuşak tizler ve Akşam sessiz. Her kutu kendi eğrisini gösterir.
+- **Ön ayarlarım:** Mevcut sesi bir ad ve renkle kaydet, örneğin “Valorant”. Aynı ad üzerine yazar, × siler.
+- Pegel üzerinden geçen her şey için **ekolayzır**, ister **çubuklar** (her bant için parlayan bir sürgü, müzikle ışıldar) ister **eğri** (noktaları sürükle, keskinlik için fare tekerleği). Altta değerleri yaz, nokta ekle veya kaldır. Bir çubuğa çift tıklamak onu 0 dB'ye getirir.
+- **Basılı tut: öncesini dinle** ekolayzırı kısa süre kapatır, farkı duyarsın.
+- Pegel BEACN cihazlarını yönetiyorsa daha aşağıda **dinleme cihazı A/B** ve (BEACN Mic ile) **BEACN Mic'teki kulaklık** bulunur.
 - **Ekstra yüksek:** kaydırıcılar sonuna kadar açıkken bile her şey çok kısık geliyorsa sekiz kata kadar daha yüksek. Bir sınırlayıcı cızırtıyı önler. Sadece senin için, yayın aynı kalır.
 
 ### Mix Create
