@@ -222,14 +222,15 @@ The cards at the top of Microphone and Mix Create glow in your mic's light color
 **Microphone page with BEACN Mic:** everything about the mic is in one place and is set **directly in the mic**, no virtual cable needed:
 - Gain, output
 - Noise suppression, noise gate, compressor
-- S sounds, clarity, bass and the equalizer from the BEACN app
+- S sounds, clarity, bass and the equalizer in the mic
+- **Sound:** Natural, Clear, Bassy, Warm or Podcast, with one click. Pegel sets the equalizer, compressor, S sounds and clarity directly in the mic (a backup is made once first). You can fine-tune the equalizer by hand afterwards. Needs firmware 1.3 or later.
 
 **“Set up automatically”** measures your BEACN Mic:
 - You don't need to change anything beforehand. If needed, Pegel takes over the mic from the BEACN app by itself, measures exactly the BEACN Mic (no matter which microphone is the Windows default), unmutes it in Windows, sets it to 100 % and allows microphone access in Windows as far as possible without admin rights.
 - Pegel always measures the real microphone “Microphone (BEACN Mic)”, never the BEACN app's routing devices such as “Audience Mix”, “Voice Chat Mic” or “VOD Track”. Without a Mix Create, these are attached to the BEACN Mic as well.
 - A backup is made before measuring.
 - During the 12 seconds noise suppression, gate and compressor are briefly off so Pegel hears your real microphone. Afterwards they turn back on by themselves.
-- Then Pegel sets gain, output, noise suppression, noise gate and compressor to match. Tone, equalizer and lighting stay as they are.
+- Then Pegel sets gain, output, noise suppression, noise gate and compressor to match. Tone, equalizer and lighting stay as they are. So you keep your chosen sound after measuring again.
 
 **Where to find what:**
 - Connection and firmware: in the card at the top of Microphone or Mix Create
