@@ -85,6 +85,7 @@ Pegel puts your apps on a device you don't use (the **“silent device”**, for
 
 - Pegel usually finds a free device by itself: the audio of a monitor or TV (HDMI/DisplayPort), a digital output or the mainboard's speaker jack.
 - If there is none (for example because you only listen through a headset on the BEACN Mic), the free [VB-CABLE](https://vb-audio.com/Cable/) helps. Pegel then offers the button **“Install VB-CABLE”** in the setup: it downloads the official package, Windows asks for permission once, then it continues by itself. If the device does not show up, restart the PC. With **“Continue without stream protection”** you can also skip this step, then the stream hears everything as loud as you do.
+- **VB-CABLE is only needed if there is no free device.** If you listen through the jack on the mainboard and have a monitor with audio, you don't need it. Since 2.35.0 the setup still always offers VB-CABLE (“Prefer a separate, invisible device?”), for example to keep your monitor's audio free or for **7.1 surround sound**. Afterwards “CABLE Input” is already selected as the silent device.
 - Apps that were already running when you turned on stream protection may need to be **restarted once**. Pegel tells you which ones.
 
 ### What is never rerouted
@@ -96,6 +97,7 @@ Discord (except with “Discord at full volume in clips”, see [7](#7-recording
 
 ### Mixer
 - One strip per channel, plus **Output** (your overall volume) and **Microphone**.
+- **Status light (since 2.35.0):** At the very top you see at a glance whether everything is running. **Green** means: stream protection on, apps protected, nothing in the way. **Orange** means: it runs, but something still needs attention, for example an app that has to be restarted, Windows turning games down as soon as Discord runs, or the wrong Windows default device. **Red** means: something is not working right now, for example an audio error or a missing listening device. Every item comes with the right button. It also shows how many setup steps are done (“Continue setup” jumps to the setup check). If a protected app is below 90 % in Pegel, the status light tells you too, with “Set to 100 %” or “It's fine”. On very low screens (e.g. a touch bar) it hides while everything is green.
 - **Drag apps into channels:** drag the app icon at the bottom of a strip into another channel with the mouse. Pegel sorts new apps in by itself (Discord → Chat, browser → Browser, Spotify → Music …). An app only shows up once it has played sound. Until then a channel says “Drag an app here”.
 - **Discord sounds (from 2.25.0):** Discord plays join, leave and message sounds from a separate process. Pegel therefore shows them as their own app **“Discord-Töne”** (Discord sounds). If they are in the chat channel, the chat gets a second bar **“Sounds”** (bell), from 2.25.1 always, even before the first sound played: it makes the sounds quieter or louder without changing the voices. The “Me” bar controls both together. Discord itself has no slider for this, only on/off under Settings → Notifications → Sounds.
 - Below each fader there's room for two apps. If a channel has more, you can scroll in that field. That way all faders stay the same height.
@@ -194,7 +196,7 @@ Everything is in **Windows Sound**. The setup check has a button for it, or: Win
 - **Recording:** your microphone as the default device. With BEACN: “Microphone (BEACN Mic)”, not “Voice Chat Mic”. Pegel now detects such intermediate devices itself.
 - **Recording → Microphone → Properties → Listen:** “Listen to this device” must be **off**. Otherwise Windows plays back your voice itself and it ends up in the stream. Pegel detects this and turns it off with one click.
 - **Recording → Microphone → Properties → Levels:** **100 %**. Pegel has a button for this.
-- **Communications:** **“Do nothing”**. Otherwise Windows lowers all other apps as soon as Discord is running. Since 2.24.1, Pegel itself no longer triggers this lowering (before, it could make Discord's join sounds quiet or silent).
+- **Communications:** **“Do nothing”**. Otherwise Windows lowers all other apps as soon as Discord is running. Since 2.24.1, Pegel itself no longer triggers this lowering (before, it could make Discord's join sounds quiet or silent). Since 2.35.0, Pegel detects this setting itself and changes it with the **“Turn off”** button (in the status light and the setup check).
 
 ---
 
@@ -279,6 +281,7 @@ What changed in each version is listed in **AENDERUNGEN.md** in the Pegel folder
 | Problem | Solution |
 |---|---|
 | An app is silent or Pegel shows “restart” | Close the app once and open it again |
+| Games are quieter with Pegel than without | Look at the **status light** in the mixer: does Windows turn games down as soon as Discord is running? Then “Turn off”. Is the game below 100 % in Pegel? Then “Set to 100 %”. Up to 2.34, Pegel converted an app's Windows volume incorrectly when it first detected it (50 % became an audible 25 %); fixed in 2.35.0 |
 | Something is too quiet in the stream | Stream protection on? **Attenuation at 0 %** in Discord? “Do nothing” under Windows Sound → Communications? |
 | My voice is doubled in the stream | In Pegel “Stream off” on the microphone, and in Windows “Listen to this device” off (Pegel shows a notice for this) |
 | Someone hears themselves twice / echo | Microphone “Set up automatically”, headphones a bit quieter, don't use speakers, echo cancellation on in Discord |
