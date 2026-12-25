@@ -83,6 +83,7 @@ Pegel legt deine Programme auf ein Gerät, das du nicht benutzt (das **„stille
 
 - Ein freies Gerät findet Pegel meistens selbst: den Ton von Monitor oder Fernseher (HDMI/DisplayPort), einen Digitalausgang oder die Lautsprecher-Buchse des Mainboards.
 - Gibt es keins (zum Beispiel, weil du nur über ein Headset am BEACN Mic hörst), hilft das kostenlose [VB-CABLE](https://vb-audio.com/Cable/). Pegel bietet dann in der Einrichtung den Knopf **„VB-CABLE installieren“** an: Es lädt das offizielle Paket, Windows fragt einmal nach Erlaubnis, danach geht es von selbst weiter. Taucht das Gerät nicht auf, PC neu starten. Mit **„Ohne Stream-Schutz weiter“** kannst du den Schritt auch überspringen, dann hört der Stream alles so laut wie du.
+- **VB-CABLE ist nur nötig, wenn es kein freies Gerät gibt.** Wer über die Klinke am Mainboard hört und einen Monitor mit Ton hat, braucht es nicht. Ab 2.35.0 bietet die Einrichtung VB-CABLE trotzdem immer an („Lieber ein eigenes, unsichtbares Gerät?“), zum Beispiel wenn du den Ton deines Monitors frei halten oder **7.1-Raumklang** willst. Danach ist „CABLE Input“ gleich als stilles Gerät ausgewählt.
 - Programme, die schon liefen, als du den Stream-Schutz eingeschaltet hast, müssen eventuell **einmal neu gestartet** werden. Pegel sagt dir dann, welche.
 
 ### Was nie umgeleitet wird
@@ -93,6 +94,7 @@ Discord (außer mit „Discord in Clips voll“, siehe [7](#7-clips-aufnehmen)),
 ## 4. Die Seiten im Überblick
 
 ### Mixer
+- **Ampel (ab 2.35.0):** Ganz oben siehst du auf einen Blick, ob alles läuft. **Grün** heißt: Stream-Schutz an, Programme geschützt, nichts stört. **Orange** heißt: Es läuft, aber etwas stört noch, zum Beispiel ein Programm, das neu gestartet werden muss, Windows dämpft Spiele, sobald Discord läuft, oder das falsche Windows-Standardgerät. **Rot** heißt: Etwas geht gerade nicht, zum Beispiel ein Ton-Fehler oder das Hörgerät fehlt. Zu jedem Punkt gibt es gleich den passenden Knopf. Dazu zeigt sie, wie viele Schritte der Einrichtung schon erledigt sind („Weiter einrichten“ springt zum Start-Check). Steht ein geschütztes Programm in Pegel unter 90 %, sagt die Ampel das auch, mit „Auf 100 %“ oder „Passt so“. Auf sehr niedrigen Bildschirmen (z. B. einer Touch-Leiste) blendet sie sich aus, solange alles grün ist.
 - Ein Streifen pro Kanal, dazu **Ausgang** (deine Gesamtlautstärke) und **Mikrofon**.
 - **Programme in Kanäle ziehen:** Das Programm-Symbol unten im Streifen mit der Maus in einen anderen Kanal ziehen. Neue Programme sortiert Pegel selbst ein (Discord → Chat, Browser → Browser, Spotify → Musik …). Ein Programm taucht erst auf, wenn es einmal Ton abgespielt hat. Bis dahin steht im Kanal „Programm hierher ziehen“.
 - **Discord-Töne (ab 2.25.0):** Discord spielt Beitreten, Verlassen und Nachrichten aus einem eigenen Prozess ab. Pegel zeigt sie deshalb als eigenes Programm **„Discord-Töne“**. Liegen sie im Chat-Kanal, hat der Chat einen zweiten Balken **„Töne“** (Glocke), ab 2.25.1 immer, auch bevor der erste Ton kam: Damit stellst du die Töne leiser oder lauter, ohne die Stimmen zu ändern. Der „Ich“-Balken regelt beides zusammen. Discord selbst hat dafür keinen Regler, nur an/aus unter Einstellungen → Benachrichtigungen → Sounds.
@@ -192,7 +194,7 @@ Alles in **Windows-Sound**. Der Start-Check hat dafür einen Knopf, oder: Window
 - **Aufnahme:** Dein Mikrofon als Standardgerät. Mit BEACN: „Microphone (BEACN Mic)“, nicht „Voice Chat Mic“. Pegel erkennt solche Zwischenwege inzwischen selbst.
 - **Aufnahme → Mikrofon → Eigenschaften → Abhören:** „Dieses Gerät als Wiedergabequelle verwenden“ muss **aus** sein. Sonst spielt Windows deine Stimme selbst ab, und sie landet im Stream. Pegel erkennt das und schaltet es mit einem Klick ab.
 - **Aufnahme → Mikrofon → Eigenschaften → Pegel:** **100 %**. Pegel hat dafür einen Knopf.
-- **Kommunikation:** **„Nichts unternehmen“**. Sonst dämpft Windows alle anderen Programme, sobald Discord läuft. Pegel selbst löst diese Dämpfung seit 2.24.1 nicht mehr aus (vorher wurden dadurch z. B. Discords Beitritts-Töne leise oder stumm).
+- **Kommunikation:** **„Nichts unternehmen“**. Sonst dämpft Windows alle anderen Programme, sobald Discord läuft. Ab 2.35.0 erkennt Pegel diese Einstellung selbst und stellt sie per Knopf **„Abschalten“** um (in der Ampel und im Start-Check). Pegel selbst löst diese Dämpfung seit 2.24.1 nicht mehr aus (vorher wurden dadurch z. B. Discords Beitritts-Töne leise oder stumm).
 
 ---
 
@@ -277,6 +279,7 @@ Was sich in jeder Version geändert hat, steht in **AENDERUNGEN.md** im Pegel-Or
 | Problem | Lösung |
 |---|---|
 | Ein Programm ist stumm oder Pegel zeigt „neu starten“ | Das Programm einmal schließen und neu öffnen |
+| Spiele sind mit Pegel leiser als ohne | Auf die **Ampel** im Mixer schauen: Dämpft Windows Spiele, sobald Discord läuft? Dann „Abschalten“. Steht das Spiel in Pegel unter 100 %? Dann „Auf 100 %“. Bis 2.34 hat Pegel beim ersten Erkennen eines Programms dessen Windows-Lautstärke falsch umgerechnet (aus 50 % wurde hörbar 25 %), ab 2.35.0 nicht mehr |
 | Im Stream ist etwas zu leise | Stream-Schutz an? In Discord die **Abschwächung auf 0 %**? Bei Windows-Sound → Kommunikation „Nichts unternehmen“? |
 | Meine Stimme ist doppelt im Stream | In Pegel „Stream aus“ beim Mikrofon, und bei Windows „Diesem Gerät zuhören“ aus (Pegel zeigt dafür einen Hinweis) |
 | Jemand hört sich doppelt / Echo | Mikrofon „Automatisch einstellen“, Kopfhörer etwas leiser, keine Lautsprecher benutzen, in Discord Echoentfernung an |
