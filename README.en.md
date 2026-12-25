@@ -97,7 +97,6 @@ Discord (except with “Discord at full volume in clips”, see [7](#7-recording
 
 ### Mixer
 - One strip per channel, plus **Output** (your overall volume) and **Microphone**.
-- **Status light (since 2.35.0):** At the very top you see at a glance whether everything is running. **Green** means: stream protection on, apps protected, nothing in the way. **Orange** means: it runs, but something still needs attention, for example an app that has to be restarted, Windows turning games down as soon as Discord runs, or the wrong Windows default device. **Red** means: something is not working right now, for example an audio error or a missing listening device. Every item comes with the right button. It also shows how many setup steps are done (“Continue setup” jumps to the setup check). If a protected app is below 90 % in Pegel, the status light tells you too, with “Set to 100 %” or “It's fine”. On very low screens (e.g. a touch bar) it hides while everything is green.
 - **Drag apps into channels:** drag the app icon at the bottom of a strip into another channel with the mouse. Pegel sorts new apps in by itself (Discord → Chat, browser → Browser, Spotify → Music …). An app only shows up once it has played sound. Until then a channel says “Drag an app here”.
 - **Discord sounds (from 2.25.0):** Discord plays join, leave and message sounds from a separate process. Pegel therefore shows them as their own app **“Discord-Töne”** (Discord sounds). If they are in the chat channel, the chat gets a second bar **“Sounds”** (bell), from 2.25.1 always, even before the first sound played: it makes the sounds quieter or louder without changing the voices. The “Me” bar controls both together. Discord itself has no slider for this, only on/off under Settings → Notifications → Sounds.
 - Below each fader there's room for two apps. If a channel has more, you can scroll in that field. That way all faders stay the same height.
@@ -153,8 +152,9 @@ Save your setup, for example as “Gaming” or “Stream”. A profile can **lo
 
 ### Settings
 The settings are split into four tabs. Pegel remembers which one you had open last.
+- **Status light (since 2.35.0):** At the very top of the settings (since 2.35.1, before in the mixer) you see at a glance whether everything is running. **Green** means: stream protection on, apps protected, nothing in the way. **Orange** means: it runs, but something still needs attention, for example an app that has to be restarted, Windows turning games down as soon as Discord runs, or the wrong Windows default device. **Red** means: something is not working right now, for example an audio error or a missing listening device. Every item comes with the right button. It also shows how many setup steps are done (“Continue setup” jumps to the setup check). If a protected app is below 90 % in Pegel, the status light tells you too, with “Set to 100 %” or “It's fine”.
 - **Sound:**
-  - *Stream protection:* turn stream protection on, off or change it. **Game in stream and clips:** how loud game and apps are in the stream and in clips, nothing changes for you. **Discord at full volume in clips:** see [7](#7-recording-clips).
+  - *Stream protection:* turn stream protection on, off or change it. **Game in stream and clips:** how loud game and apps are in the stream and in clips, nothing changes for you. **Discord at full volume in clips:** see [7](#7-recording-clips). **Clips with NVIDIA** (since 2.36.0): see [7](#7-recording-clips).
   - *Playback:* **What are you listening through?**, **Additional outputs (at the same time)** and **Extra loud**. With additional outputs you play the same sound on several devices at once, e.g. speakers on the PC and a subwoofer on the monitor. Each device can be turned on and off individually. This runs through Pegel's mix, so only with stream protection turned on.
   - *If there are problems:* **Extra stable** against crackling on weaker PCs.
 - **In game:**
@@ -214,6 +214,7 @@ Clip apps record in two ways. Depending on which, you set something different in
 - These apps record your headphone sound, so exactly your mix.
 - Set the volumes in Pegel the way the clip should sound. Better to have the faders in Pegel higher and the Windows volume lower, then the clips won't be too quiet.
 - Pegel keeps these recording apps at 100 % itself so they don't make the clip even quieter. You don't need to set anything for this.
+- **NVIDIA clips only contain your mic? (since 2.36.0)** The NVIDIA App records in a way that Pegel normally hides its mix from (so it doesn't end up twice in the Discord stream). Then the clip only has your microphone. Fix: Settings → Sound → turn on **“Clips with NVIDIA”**. Clips and Discord stream then work at the same time, as long as you stream the **game window** in Discord. If you stream the **whole screen**, viewers hear the game twice, so turn the switch off first.
 
 Always choose your real microphone as the microphone in the clip app (with BEACN: “Microphone (BEACN Mic)”).
 
@@ -281,7 +282,7 @@ What changed in each version is listed in **AENDERUNGEN.md** in the Pegel folder
 | Problem | Solution |
 |---|---|
 | An app is silent or Pegel shows “restart” | Close the app once and open it again |
-| Games are quieter with Pegel than without | Look at the **status light** in the mixer: does Windows turn games down as soon as Discord is running? Then “Turn off”. Is the game below 100 % in Pegel? Then “Set to 100 %”. Up to 2.34, Pegel converted an app's Windows volume incorrectly when it first detected it (50 % became an audible 25 %); fixed in 2.35.0 |
+| Games are quieter with Pegel than without | Look at the **status light** in the settings: does Windows turn games down as soon as Discord is running? Then “Turn off”. Is the game below 100 % in Pegel? Then “Set to 100 %”. Up to 2.34, Pegel converted an app's Windows volume incorrectly when it first detected it (50 % became an audible 25 %); fixed in 2.35.0 |
 | Something is too quiet in the stream | Stream protection on? **Attenuation at 0 %** in Discord? “Do nothing” under Windows Sound → Communications? |
 | My voice is doubled in the stream | In Pegel “Stream off” on the microphone, and in Windows “Listen to this device” off (Pegel shows a notice for this) |
 | Someone hears themselves twice / echo | Microphone “Set up automatically”, headphones a bit quieter, don't use speakers, echo cancellation on in Discord |
