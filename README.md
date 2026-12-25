@@ -94,7 +94,6 @@ Discord (außer mit „Discord in Clips voll“, siehe [7](#7-clips-aufnehmen)),
 ## 4. Die Seiten im Überblick
 
 ### Mixer
-- **Ampel (ab 2.35.0):** Ganz oben siehst du auf einen Blick, ob alles läuft. **Grün** heißt: Stream-Schutz an, Programme geschützt, nichts stört. **Orange** heißt: Es läuft, aber etwas stört noch, zum Beispiel ein Programm, das neu gestartet werden muss, Windows dämpft Spiele, sobald Discord läuft, oder das falsche Windows-Standardgerät. **Rot** heißt: Etwas geht gerade nicht, zum Beispiel ein Ton-Fehler oder das Hörgerät fehlt. Zu jedem Punkt gibt es gleich den passenden Knopf. Dazu zeigt sie, wie viele Schritte der Einrichtung schon erledigt sind („Weiter einrichten“ springt zum Start-Check). Steht ein geschütztes Programm in Pegel unter 90 %, sagt die Ampel das auch, mit „Auf 100 %“ oder „Passt so“. Auf sehr niedrigen Bildschirmen (z. B. einer Touch-Leiste) blendet sie sich aus, solange alles grün ist.
 - Ein Streifen pro Kanal, dazu **Ausgang** (deine Gesamtlautstärke) und **Mikrofon**.
 - **Programme in Kanäle ziehen:** Das Programm-Symbol unten im Streifen mit der Maus in einen anderen Kanal ziehen. Neue Programme sortiert Pegel selbst ein (Discord → Chat, Browser → Browser, Spotify → Musik …). Ein Programm taucht erst auf, wenn es einmal Ton abgespielt hat. Bis dahin steht im Kanal „Programm hierher ziehen“.
 - **Discord-Töne (ab 2.25.0):** Discord spielt Beitreten, Verlassen und Nachrichten aus einem eigenen Prozess ab. Pegel zeigt sie deshalb als eigenes Programm **„Discord-Töne“**. Liegen sie im Chat-Kanal, hat der Chat einen zweiten Balken **„Töne“** (Glocke), ab 2.25.1 immer, auch bevor der erste Ton kam: Damit stellst du die Töne leiser oder lauter, ohne die Stimmen zu ändern. Der „Ich“-Balken regelt beides zusammen. Discord selbst hat dafür keinen Regler, nur an/aus unter Einstellungen → Benachrichtigungen → Sounds.
@@ -151,8 +150,9 @@ Speichere deine Einstellung, zum Beispiel als „Zocken“ oder „Stream“. Ei
 
 ### Einstellungen
 Die Einstellungen sind in vier Reiter aufgeteilt. Pegel merkt sich, welchen du zuletzt offen hattest.
+- **Ampel (ab 2.35.0):** Ganz oben in den Einstellungen (ab 2.35.1, vorher im Mixer) siehst du auf einen Blick, ob alles läuft. **Grün** heißt: Stream-Schutz an, Programme geschützt, nichts stört. **Orange** heißt: Es läuft, aber etwas stört noch, zum Beispiel ein Programm, das neu gestartet werden muss, Windows dämpft Spiele, sobald Discord läuft, oder das falsche Windows-Standardgerät. **Rot** heißt: Etwas geht gerade nicht, zum Beispiel ein Ton-Fehler oder das Hörgerät fehlt. Zu jedem Punkt gibt es gleich den passenden Knopf. Dazu zeigt sie, wie viele Schritte der Einrichtung schon erledigt sind („Weiter einrichten“ springt zum Start-Check). Steht ein geschütztes Programm in Pegel unter 90 %, sagt die Ampel das auch, mit „Auf 100 %“ oder „Passt so“.
 - **Ton:**
-  - *Stream-Schutz:* Stream-Schutz an, aus oder ändern. **Spiel im Stream und in Clips:** Wie laut Spiel und Programme im Stream und in Clips sind, für dich ändert sich nichts. **Discord in Clips voll:** Siehe [7](#7-clips-aufnehmen).
+  - *Stream-Schutz:* Stream-Schutz an, aus oder ändern. **Spiel im Stream und in Clips:** Wie laut Spiel und Programme im Stream und in Clips sind, für dich ändert sich nichts. **Discord in Clips voll:** Siehe [7](#7-clips-aufnehmen). **Clips mit NVIDIA** (ab 2.36.0): siehe [7](#7-clips-aufnehmen).
   - *Wiedergabe:* **Worüber hörst du?**, **Zusätzliche Ausgänge (gleichzeitig)** und **Extra laut**. Mit den zusätzlichen Ausgängen gibst du denselben Ton auf mehrere Geräte zugleich aus, z. B. Boxen am PC und Subwoofer am Monitor. Jedes Gerät lässt sich einzeln an- und ausschalten. Das läuft über Pegels Mix, also nur bei eingeschaltetem Stream-Schutz.
   - *Bei Problemen:* **Extra stabil** gegen Knacken auf schwächeren PCs.
 - **Im Spiel:**
@@ -212,6 +212,7 @@ Clip-Programme nehmen auf zwei Arten auf. Je nachdem stellst du in Pegel etwas a
 - Diese Programme nehmen deinen Kopfhörer-Ton auf, also genau deine Mischung.
 - Stell dir die Lautstärken in Pegel so ein, wie der Clip klingen soll. Lieber die Regler in Pegel höher und die Windows-Lautstärke niedriger, dann werden die Clips nicht zu leise.
 - Pegel hält diese Aufnahme-Programme selbst auf 100 %, damit sie den Clip nicht noch zusätzlich leiser machen. Du musst dafür nichts einstellen.
+- **NVIDIA-Clips nur mit Mikrofon? (ab 2.36.0)** Die NVIDIA App nimmt auf eine Art auf, vor der Pegel seine Mischung normalerweise versteckt (damit sie im Discord-Stream nicht doppelt landet). Dann ist im Clip nur dein Mikrofon. Lösung: Einstellungen → Ton → **„Clips mit NVIDIA“** einschalten. Clips und Discord-Stream gehen dann gleichzeitig, solange du in Discord das **Spielfenster** streamst. Streamst du den **ganzen Bildschirm**, hören die Zuschauer das Spiel doppelt, dann den Schalter vorher aus.
 
 Als Mikrofon im Clip-Programm immer dein echtes Mikrofon wählen (mit BEACN: „Microphone (BEACN Mic)“).
 
@@ -279,7 +280,7 @@ Was sich in jeder Version geändert hat, steht in **AENDERUNGEN.md** im Pegel-Or
 | Problem | Lösung |
 |---|---|
 | Ein Programm ist stumm oder Pegel zeigt „neu starten“ | Das Programm einmal schließen und neu öffnen |
-| Spiele sind mit Pegel leiser als ohne | Auf die **Ampel** im Mixer schauen: Dämpft Windows Spiele, sobald Discord läuft? Dann „Abschalten“. Steht das Spiel in Pegel unter 100 %? Dann „Auf 100 %“. Bis 2.34 hat Pegel beim ersten Erkennen eines Programms dessen Windows-Lautstärke falsch umgerechnet (aus 50 % wurde hörbar 25 %), ab 2.35.0 nicht mehr |
+| Spiele sind mit Pegel leiser als ohne | Auf die **Ampel** in den Einstellungen schauen: Dämpft Windows Spiele, sobald Discord läuft? Dann „Abschalten“. Steht das Spiel in Pegel unter 100 %? Dann „Auf 100 %“. Bis 2.34 hat Pegel beim ersten Erkennen eines Programms dessen Windows-Lautstärke falsch umgerechnet (aus 50 % wurde hörbar 25 %), ab 2.35.0 nicht mehr |
 | Im Stream ist etwas zu leise | Stream-Schutz an? In Discord die **Abschwächung auf 0 %**? Bei Windows-Sound → Kommunikation „Nichts unternehmen“? |
 | Meine Stimme ist doppelt im Stream | In Pegel „Stream aus“ beim Mikrofon, und bei Windows „Diesem Gerät zuhören“ aus (Pegel zeigt dafür einen Hinweis) |
 | Jemand hört sich doppelt / Echo | Mikrofon „Automatisch einstellen“, Kopfhörer etwas leiser, keine Lautsprecher benutzen, in Discord Echoentfernung an |
