@@ -97,7 +97,6 @@ Discord (“Kliplerde Discord tam ses” hariç, bkz. [7](#7-klip-kaydetmek)), O
 
 ### Mikser
 - Her kanal için bir şerit, ayrıca **Çıkış** (genel ses seviyen) ve **Mikrofon**.
-- **Durum ışığı (2.35.0'dan beri):** En üstte her şeyin çalışıp çalışmadığını bir bakışta görürsün. **Yeşil**: yayın koruması açık, programlar korunuyor, sorun yok. **Turuncu**: çalışıyor ama bir şey hâlâ dikkat istiyor, örneğin yeniden başlatılması gereken bir program, Discord çalışınca oyunları kısan Windows veya yanlış Windows varsayılan cihazı. **Kırmızı**: şu anda bir şey çalışmıyor, örneğin bir ses hatası veya dinleme cihazı yok. Her maddenin yanında doğru düğme vardır. Ayrıca kurulum adımlarının kaçının bittiğini gösterir (“Kuruluma devam et” başlangıç kontrolüne gider). Korunan bir program Pegel'de %90'ın altındaysa durum ışığı bunu da söyler, “%100 yap” veya “Böyle kalsın” ile. Çok alçak ekranlarda (örn. dokunmatik şerit) her şey yeşilken gizlenir.
 - **Programları kanallara sürükle:** şeridin altındaki program simgesini fareyle başka bir kanala sürükle. Pegel yeni programları kendisi yerleştirir (Discord → Sohbet, tarayıcı → Tarayıcı, Spotify → Müzik …). Bir program ancak ses çaldıktan sonra görünür. O zamana kadar kanalda “Buraya bir program sürükle” yazar.
 - **Discord sesleri (2.25.0'dan itibaren):** Discord katılma, ayrılma ve mesaj seslerini ayrı bir işlemden çalar. Pegel bu yüzden onları kendi programı olarak **“Discord-Töne”** (Discord sesleri) adıyla gösterir. Sohbet kanalındaysalar sohbetin ikinci bir çubuğu olur: **“Sesler”** (zil), 2.25.1'den itibaren her zaman, ilk ses çalmadan önce bile. Onunla konuşmaları değiştirmeden sesleri kısar veya açarsın. “Ben” çubuğu ikisini birlikte ayarlar. Discord'un kendisinde bunun için kaydırıcı yok, sadece Ayarlar → Bildirimler → Sesler altında aç/kapat.
 - Her kaydırıcının altında iki program için yer var. Bir kanalda daha fazlası varsa o alanda kaydırabilirsin. Böylece tüm kaydırıcılar aynı yükseklikte kalır.
@@ -153,8 +152,9 @@ Ayarını kaydet, örneğin “Oyun” veya “Yayın” olarak. Bir profil beli
 
 ### Ayarlar
 Ayarlar dört sekmeye ayrılmıştır. Pegel en son hangisini açık bıraktığını hatırlar.
+- **Durum ışığı (2.35.0'dan beri):** Ayarların en üstünde (2.35.1'den beri, önceden mikserde) her şeyin çalışıp çalışmadığını bir bakışta görürsün. **Yeşil**: yayın koruması açık, programlar korunuyor, sorun yok. **Turuncu**: çalışıyor ama bir şey hâlâ dikkat istiyor, örneğin yeniden başlatılması gereken bir program, Discord çalışınca oyunları kısan Windows veya yanlış Windows varsayılan cihazı. **Kırmızı**: şu anda bir şey çalışmıyor, örneğin bir ses hatası veya dinleme cihazı yok. Her maddenin yanında doğru düğme vardır. Ayrıca kurulum adımlarının kaçının bittiğini gösterir (“Kuruluma devam et” başlangıç kontrolüne gider). Korunan bir program Pegel'de %90'ın altındaysa durum ışığı bunu da söyler, “%100 yap” veya “Böyle kalsın” ile.
 - **Ses:**
-  - *Yayın koruması:* yayın korumasını aç, kapat veya değiştir. **Yayında ve kliplerde oyun:** oyunun ve programların yayında ve kliplerde ne kadar yüksek olduğu, senin için hiçbir şey değişmez. **Kliplerde Discord tam ses:** bkz. [7](#7-klip-kaydetmek).
+  - *Yayın koruması:* yayın korumasını aç, kapat veya değiştir. **Yayında ve kliplerde oyun:** oyunun ve programların yayında ve kliplerde ne kadar yüksek olduğu, senin için hiçbir şey değişmez. **Kliplerde Discord tam ses:** bkz. [7](#7-klip-kaydetmek). **NVIDIA ile klipler** (2.36.0'dan beri): bkz. [7](#7-klip-kaydetmek).
   - *Kayıttan yürütme:* **Neyle dinliyorsun?**, **Ek çıkışlar (aynı anda)** ve **Ekstra yüksek**. Ek çıkışlarla aynı sesi aynı anda birden fazla cihaza verirsin, ör. PC'deki hoparlörler ve monitördeki subwoofer. Her cihaz ayrı ayrı açılıp kapanabilir. Bu Pegel'in miksajı üzerinden çalışır, yani sadece yayın koruması açıkken.
   - *Sorun olursa:* daha zayıf bilgisayarlarda cızırtıya karşı **Ekstra kararlı**.
 - **Oyunda:**
@@ -214,6 +214,7 @@ Klip programları iki şekilde kaydeder. Hangisi olduğuna göre Pegel'de farkl�
 - Bu programlar kulaklık sesini, yani tam olarak senin miksajını kaydeder.
 - Pegel'deki ses seviyelerini klibin nasıl duyulmasını istiyorsan öyle ayarla. Pegel'deki kaydırıcılar daha yüksek, Windows ses seviyesi daha düşük olsun, o zaman klipler çok kısık olmaz.
 - Pegel bu kayıt programlarını klibi daha da kısmasınlar diye kendisi %100'de tutar. Bunun için bir şey ayarlaman gerekmez.
+- **NVIDIA kliplerinde sadece mikrofon mu var? (2.36.0'dan beri)** NVIDIA App, Pegel'in karışımını normalde gizlediği bir yolla kayıt yapar (Discord yayınında iki kez çıkmasın diye). O zaman klipte sadece mikrofonun olur. Çözüm: Ayarlar → Ses → **“NVIDIA ile klipler”** seçeneğini aç. Discord'da **oyun penceresini** yayınladığın sürece klipler ve Discord yayını aynı anda çalışır. **Bütün ekranı** yayınlarsan izleyiciler oyunu iki kez duyar, o zaman önce düğmeyi kapat.
 
 Klip programında mikrofon olarak her zaman gerçek mikrofonunu seç (BEACN ile: “Microphone (BEACN Mic)”).
 
@@ -281,7 +282,7 @@ Her sürümde nelerin değiştiği Pegel klasöründeki **AENDERUNGEN.md** dosya
 | Sorun | Çözüm |
 |---|---|
 | Bir program sessiz veya Pegel “yeniden başlat” gösteriyor | Programı bir kez kapat ve yeniden aç |
-| Oyunlar Pegel ile Pegel olmadan daha kısık | Mikserdeki **durum ışığına** bak: Discord çalışınca Windows oyunların sesini kısıyor mu? O zaman “Kapat”. Oyun Pegel'de %100'ün altında mı? O zaman “%100 yap”. 2.34'e kadar Pegel bir programı ilk algıladığında Windows ses seviyesini yanlış çeviriyordu (%50 duyulur şekilde %25 oluyordu), 2.35.0'da düzeltildi |
+| Oyunlar Pegel ile Pegel olmadan daha kısık | Ayarlardaki **durum ışığına** bak: Discord çalışınca Windows oyunların sesini kısıyor mu? O zaman “Kapat”. Oyun Pegel'de %100'ün altında mı? O zaman “%100 yap”. 2.34'e kadar Pegel bir programı ilk algıladığında Windows ses seviyesini yanlış çeviriyordu (%50 duyulur şekilde %25 oluyordu), 2.35.0'da düzeltildi |
 | Yayında bir şey çok kısık | Yayın koruması açık mı? Discord'da **zayıflatma %0** mı? Windows Ses → İletişim altında “Hiçbir şey yapma” seçili mi? |
 | Sesim yayında iki kez duyuluyor | Pegel'de mikrofonda “Yayın kapalı” ve Windows'ta “Bu cihazı dinle” kapalı (Pegel bunun için bir uyarı gösterir) |
 | Biri kendini iki kez duyuyor / yankı | Mikrofonda “Otomatik ayarla”, kulaklığı biraz kıs, hoparlör kullanma, Discord'da yankı iptali açık |
