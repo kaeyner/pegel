@@ -220,14 +220,15 @@ Die Karten oben auf Mikrofon und Mix Create leuchten in der Lichtfarbe deines Mi
 **Mikrofon-Seite mit BEACN Mic:** Alles zum Mic steht an einer Stelle und wird **direkt im Mic** eingestellt, ganz ohne virtuelles Kabel:
 - Verstärkung, Ausgang
 - Rauschunterdrückung, Geräusch-Sperre, Kompressor
-- S-Laute, Klarheit, Bass und der Equalizer aus der BEACN-App
+- S-Laute, Klarheit, Bass und der Equalizer im Mic
+- **Klang:** Natürlich, Klar, Bassig, Warm oder Podcast, mit einem Klick. Pegel stellt dafür Equalizer, Kompressor, S-Laute und Klarheit direkt im Mic ein (vorher wird einmal gesichert). Den Equalizer kannst du danach von Hand nachstellen. Braucht Firmware ab 1.3.
 
 **„Automatisch einstellen“** misst dein BEACN Mic:
 - Du musst vorher nichts umstellen. Pegel übernimmt das Mic bei Bedarf selbst von der BEACN-App, misst genau das BEACN Mic (egal, welches Mikrofon Windows-Standard ist), schaltet es in Windows an und auf 100 % und erlaubt den Mikrofonzugriff in Windows, soweit das ohne Admin geht.
 - Gemessen wird immer das echte Mikrofon „Microphone (BEACN Mic)“, nie die Zwischenwege der BEACN-App wie „Audience Mix“, „Voice Chat Mic“ oder „VOD Track“. Die hängen ohne Mix Create ebenfalls am BEACN Mic.
 - Vor der Messung wird gesichert.
 - Während der 12 Sekunden sind Rauschunterdrückung, Sperre und Kompressor kurz aus, damit Pegel dein echtes Mikrofon hört. Danach gehen sie von selbst wieder an.
-- Danach stellt Pegel Verstärkung, Ausgang, Rauschunterdrückung, Geräusch-Sperre und Kompressor passend ein. Klang, Equalizer und Licht bleiben, wie sie sind.
+- Danach stellt Pegel Verstärkung, Ausgang, Rauschunterdrückung, Geräusch-Sperre und Kompressor passend ein. Klang, Equalizer und Licht bleiben, wie sie sind. Den gewählten Klang behältst du also auch nach dem Neu-Einmessen.
 
 **Wo was steht:**
 - Verbindung und Firmware: in der Karte oben auf Mikrofon bzw. Mix Create
