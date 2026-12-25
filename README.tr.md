@@ -85,6 +85,7 @@ Pegel programlarını kullanmadığın bir cihaza (**“sessiz cihaz”**, örne
 
 - Pegel boş bir cihazı çoğu zaman kendisi bulur: monitörün veya televizyonun sesi (HDMI/DisplayPort), dijital bir çıkış ya da anakartın hoparlör girişi.
 - Hiç yoksa (örneğin yalnızca BEACN Mic'e takılı bir kulaklıkla dinlediğin için) ücretsiz [VB-CABLE](https://vb-audio.com/Cable/) yardımcı olur. Pegel kurulumda **“VB-CABLE'ı kur”** düğmesini sunar: resmi paketi indirir, Windows bir kez izin ister, sonra kendiliğinden devam eder. Aygıt görünmezse bilgisayarı yeniden başlat. **“Yayın koruması olmadan devam et”** ile bu adımı atlayabilirsin de, o zaman yayın her şeyi senin duyduğun seste duyar.
+- **VB-CABLE sadece boş bir cihaz yoksa gerekir.** Anakarttaki jaktan dinliyorsan ve sesli bir monitörün varsa gerekmez. 2.35.0'dan beri kurulum VB-CABLE'ı yine de her zaman sunar (“Ayrı, görünmez bir cihaz mı istersin?”), örneğin monitörünün sesini boş tutmak veya **7.1 surround ses** için. Sonra “CABLE Input” sessiz cihaz olarak zaten seçilidir.
 - Yayın korumasını açtığında zaten çalışan programların **bir kez yeniden başlatılması** gerekebilir. Pegel hangileri olduğunu söyler.
 
 ### Asla yönlendirilmeyenler
@@ -96,6 +97,7 @@ Discord (“Kliplerde Discord tam ses” hariç, bkz. [7](#7-klip-kaydetmek)), O
 
 ### Mikser
 - Her kanal için bir şerit, ayrıca **Çıkış** (genel ses seviyen) ve **Mikrofon**.
+- **Durum ışığı (2.35.0'dan beri):** En üstte her şeyin çalışıp çalışmadığını bir bakışta görürsün. **Yeşil**: yayın koruması açık, programlar korunuyor, sorun yok. **Turuncu**: çalışıyor ama bir şey hâlâ dikkat istiyor, örneğin yeniden başlatılması gereken bir program, Discord çalışınca oyunları kısan Windows veya yanlış Windows varsayılan cihazı. **Kırmızı**: şu anda bir şey çalışmıyor, örneğin bir ses hatası veya dinleme cihazı yok. Her maddenin yanında doğru düğme vardır. Ayrıca kurulum adımlarının kaçının bittiğini gösterir (“Kuruluma devam et” başlangıç kontrolüne gider). Korunan bir program Pegel'de %90'ın altındaysa durum ışığı bunu da söyler, “%100 yap” veya “Böyle kalsın” ile. Çok alçak ekranlarda (örn. dokunmatik şerit) her şey yeşilken gizlenir.
 - **Programları kanallara sürükle:** şeridin altındaki program simgesini fareyle başka bir kanala sürükle. Pegel yeni programları kendisi yerleştirir (Discord → Sohbet, tarayıcı → Tarayıcı, Spotify → Müzik …). Bir program ancak ses çaldıktan sonra görünür. O zamana kadar kanalda “Buraya bir program sürükle” yazar.
 - **Discord sesleri (2.25.0'dan itibaren):** Discord katılma, ayrılma ve mesaj seslerini ayrı bir işlemden çalar. Pegel bu yüzden onları kendi programı olarak **“Discord-Töne”** (Discord sesleri) adıyla gösterir. Sohbet kanalındaysalar sohbetin ikinci bir çubuğu olur: **“Sesler”** (zil), 2.25.1'den itibaren her zaman, ilk ses çalmadan önce bile. Onunla konuşmaları değiştirmeden sesleri kısar veya açarsın. “Ben” çubuğu ikisini birlikte ayarlar. Discord'un kendisinde bunun için kaydırıcı yok, sadece Ayarlar → Bildirimler → Sesler altında aç/kapat.
 - Her kaydırıcının altında iki program için yer var. Bir kanalda daha fazlası varsa o alanda kaydırabilirsin. Böylece tüm kaydırıcılar aynı yükseklikte kalır.
@@ -194,7 +196,7 @@ Her şey **Windows Ses** içinde. Kurulum kontrolünde bunun için bir düğme v
 - **Kayıt:** mikrofonunu varsayılan cihaz yap. BEACN ile: “Microphone (BEACN Mic)”, “Voice Chat Mic” değil. Pegel bu tür ara cihazları artık kendisi tanır.
 - **Kayıt → Mikrofon → Özellikler → Dinle:** “Bu cihazı dinle” **kapalı** olmalı. Yoksa Windows sesini kendisi çalar ve sesin yayına karışır. Pegel bunu algılar ve tek tıkla kapatır.
 - **Kayıt → Mikrofon → Özellikler → Düzeyler:** **%100**. Pegel'de bunun için bir düğme var.
-- **İletişim:** **“Hiçbir şey yapma”**. Yoksa Discord çalışır çalışmaz Windows diğer tüm programları kısar. Pegel 2.24.1'den beri bu kısmayı kendisi tetiklemiyor (önceden Discord'un katılma seslerini kısık veya sessiz yapabiliyordu).
+- **İletişim:** **“Hiçbir şey yapma”**. Yoksa Discord çalışır çalışmaz Windows diğer tüm programları kısar. Pegel 2.24.1'den beri bu kısmayı kendisi tetiklemiyor (önceden Discord'un katılma seslerini kısık veya sessiz yapabiliyordu). 2.35.0'dan beri Pegel bu ayarı kendisi algılar ve **“Kapat”** düğmesiyle değiştirir (durum ışığında ve başlangıç kontrolünde).
 
 ---
 
@@ -279,6 +281,7 @@ Her sürümde nelerin değiştiği Pegel klasöründeki **AENDERUNGEN.md** dosya
 | Sorun | Çözüm |
 |---|---|
 | Bir program sessiz veya Pegel “yeniden başlat” gösteriyor | Programı bir kez kapat ve yeniden aç |
+| Oyunlar Pegel ile Pegel olmadan daha kısık | Mikserdeki **durum ışığına** bak: Discord çalışınca Windows oyunların sesini kısıyor mu? O zaman “Kapat”. Oyun Pegel'de %100'ün altında mı? O zaman “%100 yap”. 2.34'e kadar Pegel bir programı ilk algıladığında Windows ses seviyesini yanlış çeviriyordu (%50 duyulur şekilde %25 oluyordu), 2.35.0'da düzeltildi |
 | Yayında bir şey çok kısık | Yayın koruması açık mı? Discord'da **zayıflatma %0** mı? Windows Ses → İletişim altında “Hiçbir şey yapma” seçili mi? |
 | Sesim yayında iki kez duyuluyor | Pegel'de mikrofonda “Yayın kapalı” ve Windows'ta “Bu cihazı dinle” kapalı (Pegel bunun için bir uyarı gösterir) |
 | Biri kendini iki kez duyuyor / yankı | Mikrofonda “Otomatik ayarla”, kulaklığı biraz kıs, hoparlör kullanma, Discord'da yankı iptali açık |
