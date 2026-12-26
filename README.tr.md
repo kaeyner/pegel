@@ -137,7 +137,8 @@ Windows'un **sistem sesleri** (bildirimler, hata sesleri) de kendi “programı�
 
 ### Kulaklık
 - Üstteki parlayan kart neyin üzerinden dinlediğini ve hangi sesin açık olduğunu gösterir. Müzikle birlikte sesin renginde parlar ve ışıldar.
-- **Ön ayarlar:** Nötr, Daha fazla bass, Bas güçlendirme, Ayak seslerini duy, Net sesler, Müzik, Film ve diziler, Sıcak, Parlak, Daha yumuşak tizler ve Akşam sessiz. Her kutu kendi eğrisini gösterir.
+- **Ön ayarlar:** Nötr, Daha fazla bass, Bas güçlendirme, Ayak seslerini duy, Net sesler, Müzik, Film ve diziler, Sinema: net sesler, Sıcak, Parlak, Daha yumuşak tizler ve Akşam sessiz. Her kutu kendi eğrisini gösterir.
+- **Sinema modu** (Kapalı, Hafif, Orta, Güçlü) filmler ve diziler için. Sesler daha yüksek ve net, yüksek patlamalar ve müzik daha kısık, fısıltılar daha yüksek olur; böylece sürekli ses ayarıyla uğraşmazsın. Pegel üzerinden duyduğun her şeyi etkiler, yayını etkilemez ve ekolayzır kapalıyken de çalışır. 5.1/7.1'de orta kanalı, stereoda ortayı yükseltir. Kapalıysa “Sinema: net sesler” ön ayarı onu Orta seviyeye getirir.
 - **Ön ayarlarım:** Mevcut sesi bir ad ve renkle kaydet, örneğin “Valorant”. Aynı ad üzerine yazar, × siler.
 - Pegel üzerinden geçen her şey için **ekolayzır**, ister **çubuklar** (her bant için parlayan bir sürgü, müzikle ışıldar) ister **eğri** (noktaları sürükle, keskinlik için fare tekerleği). Altta değerleri yaz, nokta ekle veya kaldır. Bir çubuğa çift tıklamak onu 0 dB'ye getirir.
 - **Basılı tut: öncesini dinle** ekolayzırı kısa süre kapatır, farkı duyarsın.
