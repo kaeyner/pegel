@@ -135,7 +135,8 @@ Auch die **Systemklänge** von Windows (Benachrichtigungen, Fehlertöne) tauchen
 
 ### Kopfhörer
 - Oben zeigt eine leuchtende Karte, worüber du gerade hörst und welcher Klang an ist. Sie leuchtet und glitzert mit der Musik in der Farbe des Klangs.
-- **Voreinstellungen:** Neutral, Mehr Bass, Bass-Boost, Schritte hören, Klare Stimmen, Musik, Film und Serien, Warm, Brillant, Höhen sanfter und Leise am Abend. Jede Kachel zeigt ihre Kurve.
+- **Voreinstellungen:** Neutral, Mehr Bass, Bass-Boost, Schritte hören, Klare Stimmen, Musik, Film und Serien, Kino: Stimmen klar, Warm, Brillant, Höhen sanfter und Leise am Abend. Jede Kachel zeigt ihre Kurve.
+- **Kino-Modus** (Aus, Leicht, Mittel, Stark) ist für Filme und Serien gedacht. Stimmen werden lauter und klarer, laute Explosionen und Musik leiser, Flüstern lauter, damit du nicht ständig am Regler drehen musst. Er wirkt auf alles, was du über Pegel hörst, aber nicht auf den Stream, und funktioniert auch bei ausgeschaltetem Equalizer. Bei 5.1/7.1 hebt er den Mittelkanal an, bei Stereo die Mitte. Ist er aus, schaltet ihn die Voreinstellung „Kino: Stimmen klar“ auf Mittel.
 - **Meine Voreinstellungen:** Den jetzigen Klang mit Namen und Farbe speichern, zum Beispiel „Valorant“. Gleicher Name überschreibt, das × löscht.
 - **Equalizer** für alles, was über Pegel läuft, wahlweise als **Balken** (ein leuchtender Regler je Band, glitzert mit der Musik) oder als **Kurve** (Punkte ziehen, Mausrad für die Schärfe). Darunter Werte eintippen, Punkte hinzufügen oder entfernen. Doppelklick auf einen Balken setzt ihn auf 0 dB.
 - **Gedrückt halten: Vorher hören** schaltet den Equalizer kurz aus, so hörst du den Unterschied.
