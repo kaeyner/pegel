@@ -139,9 +139,16 @@ Windows'un **sistem sesleri** (bildirimler, hata sesleri) de kendi “programı�
 - Üstteki parlayan kart neyin üzerinden dinlediğini ve hangi sesin açık olduğunu gösterir. Müzikle birlikte sesin renginde parlar ve ışıldar.
 - **Ön ayarlar:** Nötr, Daha fazla bass, Bas güçlendirme, Ayak seslerini duy, Net sesler, Müzik, Film ve diziler, Sinema: net sesler, Sıcak, Parlak, Daha yumuşak tizler ve Akşam sessiz. Her kutu kendi eğrisini gösterir.
 - **Sinema modu** (Kapalı, Hafif, Orta, Güçlü, Maksimum) filmler ve diziler için. Sesler daha yüksek ve net, yüksek patlamalar ve müzik daha kısık, fısıltılar daha yüksek olur; böylece sürekli ses ayarıyla uğraşmazsın. Pegel üzerinden duyduğun her şeyi etkiler, yayını etkilemez ve ekolayzır kapalıyken de çalışır. 5.1/7.1'de orta kanalı, stereoda ortayı yükseltir. Yanlardan gelen müzik ve efektler, bas kanalı ve derin sesler (patlamalar) da kısılır; seviye ne kadar yüksekse o kadar çok. Müzik veya aksiyon hâlâ çok yüksekse  Kapalıysa “Sinema: net sesler” ön ayarı onu Orta seviyeye getirir.
+  - **Filmlerde otomatik** (2.38.0’dan itibaren): Bir video programı (VLC, MPC, PotPlayer, Netflix uygulaması, Filmler ve TV …) ses çaldığında ya da tam ekran bir tarayıcı ses çaldığında (tarayıcıda Netflix, YouTube, Disney+) sinema modu kendiliğinden açılır. Bittikten 5 saniye sonra yine kapanır. Gücünü altta seçersin. Yukarıda elle seçilen seviye önceliklidir.
+  - **Karşılaştır** (2.38.0’dan itibaren): “Basılı tut” düğmesine bastığın sürece her şeyi hiç işlenmeden duyarsın: sinema modu, ekolayzır, düzeltme, mekan ve “eşit ses” olmadan. Bırak, her şey yeniden açılır.
+- **Eşit ses** (2.38.0’dan itibaren):
+  - *Tüm programlar eşit seste:* YouTube, oyun, Spotify vb. benzer seste gelir. Sessiz programlar yavaşça yükselir (+9 dB’e kadar), yüksek olanlar alçalır. Sürgülerin çalışmaya devam eder, sessizlik yükseltilmez. Sadece senin için, yayın değişmez.
+  - *Discord’daki arkadaşlar eşit seste:* Pegel Discord’daki kısık ve yüksek sesleri eşitler (+12 dB’e kadar). Bunun için Discord’un Pegel üzerinden çalışması, yani **“Kliplerde Discord tam ses”** açık olmalı (“Aç” düğmesi hemen yanında).
+- **Kulaklığın için düzeltme** (2.38.0’dan itibaren): Her kulaklık farklı ses verir. [autoeq.app](https://autoeq.app) binlerce model için ölçülmüş düzeltmeler sunar. Kulaklığını seç, ekolayzır uygulaması olarak “EqualizerAPO ParametricEq” seç, “Preamp” ve “Filter 1 …” içeren metni kopyala, Pegel’e yapıştır ve “Uygula”ya tıkla. Hiçbir şey aşırı yüklenmesin diye Pegel önce preamp değeri kadar kısar. Anahtarla aç/kapat, “Kaldır” ile sil. Düzeltme ekolayzıra ek olarak çalışır.
+- **Doğal mekan** (2.38.0’dan itibaren, Kapalı, Hafif, Orta, Güçlü): Kulaklıkta müzik çoğu zaman “kafanın içinde” gibi gelir. Bununla her kulak, hoparlörlerdeki gibi diğerinden biraz duyar. Uzun dinlemede daha rahat, en iyisi müzik ve eski stereo kayıtlar için.
 - **Ön ayarlarım:** Mevcut sesi bir ad ve renkle kaydet, örneğin “Valorant”. Aynı ad üzerine yazar, × siler.
 - Pegel üzerinden geçen her şey için **ekolayzır**, ister **çubuklar** (her bant için parlayan bir sürgü, müzikle ışıldar) ister **eğri** (noktaları sürükle, keskinlik için fare tekerleği). Altta değerleri yaz, nokta ekle veya kaldır. Bir çubuğa çift tıklamak onu 0 dB'ye getirir.
-- **Basılı tut: öncesini dinle** ekolayzırı kısa süre kapatır, farkı duyarsın.
+- **Basılı tut: öncesini dinle** tüm işlemeyi kısa süre kapatır (“Karşılaştır” gibi), farkı duyarsın.
 - Pegel BEACN cihazlarını yönetiyorsa daha aşağıda **dinleme cihazı A/B** ve (BEACN Mic ile) **BEACN Mic'teki kulaklık** bulunur.
 - **Ekstra yüksek:** kaydırıcılar sonuna kadar açıkken bile her şey çok kısık geliyorsa sekiz kata kadar daha yüksek. Bir sınırlayıcı cızırtıyı önler. Sadece senin için, yayın aynı kalır.
 
@@ -157,7 +164,7 @@ Ayarlar dört sekmeye ayrılmıştır. Pegel en son hangisini açık bıraktığ
 - **Ses:**
   - *Yayın koruması:* yayın korumasını aç, kapat veya değiştir. **Yayında ve kliplerde oyun:** oyunun ve programların yayında ve kliplerde ne kadar yüksek olduğu, senin için hiçbir şey değişmez. **Kliplerde Discord tam ses:** bkz. [7](#7-klip-kaydetmek). **NVIDIA ile klipler** (2.36.0'dan beri): bkz. [7](#7-klip-kaydetmek).
   - *Kayıttan yürütme:* **Neyle dinliyorsun?**, **Ek çıkışlar (aynı anda)** ve **Ekstra yüksek**. Ek çıkışlarla aynı sesi aynı anda birden fazla cihaza verirsin, ör. PC'deki hoparlörler ve monitördeki subwoofer. Her cihaz ayrı ayrı açılıp kapanabilir. Bu Pegel'in miksajı üzerinden çalışır, yani sadece yayın koruması açıkken.
-  - *Sorun olursa:* daha zayıf bilgisayarlarda cızırtıya karşı **Ekstra kararlı**.
+  - *Sorun olursa:* daha zayıf bilgisayarlarda cızırtıya karşı **Ekstra kararlı**. **Sesi yeniden başlat** (2.38.0’dan itibaren) ses takıldığında ya da kaybolduğunda yalnızca ses kısmını yeniden başlatır; saatin yanındaki Pegel simgesine sağ tıklayarak da yapılabilir. Pegel bunu kendisi de yapar: Bir ses kısmı 5 saniye takılırsa ya da cihaz 3 saniye ses almazsa (ör. uyku modundan sonra), Pegel onu yeniden başlatır ve kısaca “Ses takıldı ve yeniden başlatıldı” gösterir. **Sorun bildir** masaüstüne bir “Pegel-Bericht” zip dosyası koyar (sürüm, Windows, cihazlar, programlar, ayarlar ve Pegel’in son mesajları, şifre yok). Bir şey çalışmazsa bunu birine gönderebilirsin.
 - **Oyunda:**
   - *Klavye kısayolları:* mikrofon sessiz/açık (varsayılan Ctrl+Alt+F9), sonraki profil (Ctrl+Alt+F10) ve oda açık (Ctrl+Alt+F11). Oyunun ortasında bile çalışırlar.
   - *Otomatik kıs:* Discord'da biri konuşur konuşmaz oyun ve müzik senin için kısılır. Ne kadar kısılacağını sen ayarlarsın.
@@ -323,8 +330,10 @@ Pegel klasörünü yapay zekâ aracında (Claude Code, Cursor, Copilot vb.) aç 
 | Dosya | İçerik |
 |---|---|
 | `index.html` | Arayüz (görünüm, sayfalar, kurulum kontrolü) |
-| `motor/Programm.cs` | Kontrol: programları tanıma, yönlendirme, kaydetme, küçük sunucu |
-| `motor/Audio.cs` | Ses: yakalama, karıştırma, ekolayzır, mikrofon efektleri, ölçüm |
+| `motor/Programm.cs` | Kontrol: programları tanıma, yönlendirme, kaydetme, sorun bildirme |
+| `motor/Programm.Server.cs`, `Programm.Extras.cs`, `Programm.Beacn.cs` | küçük sunucu; profiller, otomatik sinema modu, mesafe; BEACN bağlantısı |
+| `motor/Audio.cs` | Ses: yakalama, karıştırma, kulaklık sesi, eşit ses, mikrofon efektleri, ölçüm |
+| `motor/test/klangtest.ps1` | Ses testi: sinema modunu, eşit sesi ve mekanı test sinyalleriyle kontrol eder |
 | `motor/Beacn.cs`, `motor/Pult.cs` | BEACN Mic ve Mix Create |
 | `motor/Extras.cs` | Klavye kısayolları ve ekran üstü gösterge |
 | `motor/Update.cs` | Güncellemeler |
