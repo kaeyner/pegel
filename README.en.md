@@ -76,7 +76,7 @@ The items adapt to your PC. With a BEACN Mic, for example, it's about the mic in
 In the **mixer** every channel (Game, Browser, Music …) has two bars:
 
 - **Me**: how loud **you** hear something. You set this one.
-- **Stream**: how loud the viewers of your **Discord stream** hear it. This always stays at 100 % (lock icon).
+- **Stream**: how loud the viewers of your **Discord stream** hear it. Normally this fader is fixed at 100 % (lock icon). If something is too loud in the stream, for example the music, tap the **lock above the fader**. Then you can turn the channel down **in the stream only** (down to 10 %), while you hear it unchanged. Tap the lock again to lock the fader, the value stays. When something is turned down, the number shows in orange and the top of the mixer tells you which channels. Double-click the unlocked fader to go back to 100 %.
 
 So you can turn the game down to understand your friends well, and it's still easy to hear in the stream.
 
