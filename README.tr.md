@@ -271,6 +271,7 @@ Mikrofon ve Mix Create sayfalarının üstündeki kartlar mikrofonunun ışık r
 |---|---|
 | Döner düğmeler | Pegel kanallarının ses seviyesi, sonuncusu çıkıştır |
 | Düğmeye basmak | Sessiz aç ve kapat |
+| Mikrofon düğmesi | BEACN uygulamasındaki gibi mikrofonun için ayrı bir düğme: çevirmek = Windows'taki mikrofon ses seviyesi, basmak = mikrofonu sessize al (her yerde geçerli, Discord'da da). Varsayılan olarak en başta; Mix Create sayfasında “Düğmeler ve tuşlar” altında “Çıkıştan önce” veya “Kapalı” yapılabilir, rengi “Düğme renkleri” altında |
 | Ok tuşları | Sonraki kanal sayfası |
 | Mix tuşu | Dinleme cihazı A/B değiştir |
 | Düğmelerin altındaki tuşlar | **Serbestçe atanabilir** (profil yükle, sonraki profil, mikrofon sessiz, dinleme cihazını değiştir). Mix Create sayfasında ayarlanır; bir **tuş testi** basınca hangi tuş olduğunu gösterir |
