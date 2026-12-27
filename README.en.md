@@ -272,7 +272,7 @@ The cards at the top of Microphone and Mix Create glow in your mic's light color
 | Knobs | Volume of the Pegel channels, the last one is the output |
 | Press a knob | Mute on and off |
 | Mic knob | A separate knob for your microphone like in the BEACN app: turn = microphone volume in Windows, press = mute the microphone (applies everywhere, including Discord). Sits first by default, can be turned on and off under “Knobs and buttons”, colour under “Knob colors” |
-| Knob order | Under “Knobs and buttons” you move each channel and the mic with the arrows to the spot where it should sit on the Mix Create, e.g. the mic in third place. The output always stays on the far right. “Reset order” brings back the normal order. The order in the Pegel mixer is not affected |
+| Knob order | Drag a knob in the display preview (top of the Mix Create page) with the mouse or your finger to the spot where it should sit on the Mix Create, e.g. the mic in third place. With more than four knobs, every display page is shown as its own picture and you can drag between pages too. The output always stays on the far right. “Reset order” brings back the normal order. The order in the Pegel mixer is not affected |
 | Arrow buttons | Next page of channels |
 | Mix button | Switch listening device A/B |
 | Buttons below the knobs | **Freely assignable** (load profile, next profile, microphone mute, switch listening device). Set on the Mix Create page; a **button test** shows which button it is when you press it |
