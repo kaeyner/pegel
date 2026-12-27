@@ -137,9 +137,16 @@ Auch die **Systemklänge** von Windows (Benachrichtigungen, Fehlertöne) tauchen
 - Oben zeigt eine leuchtende Karte, worüber du gerade hörst und welcher Klang an ist. Sie leuchtet und glitzert mit der Musik in der Farbe des Klangs.
 - **Voreinstellungen:** Neutral, Mehr Bass, Bass-Boost, Schritte hören, Klare Stimmen, Musik, Film und Serien, Kino: Stimmen klar, Warm, Brillant, Höhen sanfter und Leise am Abend. Jede Kachel zeigt ihre Kurve.
 - **Kino-Modus** (Aus, Leicht, Mittel, Stark, Maximal) ist für Filme und Serien gedacht. Stimmen werden lauter und klarer, laute Explosionen und Musik leiser, Flüstern lauter, damit du nicht ständig am Regler drehen musst. Er wirkt auf alles, was du über Pegel hörst, aber nicht auf den Stream, und funktioniert auch bei ausgeschaltetem Equalizer. Bei 5.1/7.1 hebt er den Mittelkanal an, bei Stereo die Mitte. Musik und Effekte von den Seiten, der Bass-Kanal und tiefe Töne (Explosionen) werden zusätzlich zurückgenommen, je höher die Stufe, desto mehr. Ist dir Musik oder Action noch zu laut, nimm „Maximal“. Ist er aus, schaltet ihn die Voreinstellung „Kino: Stimmen klar“ auf Mittel.
+  - **Automatisch bei Filmen** (ab 2.38.0): Der Kino-Modus schaltet sich von selbst ein, sobald ein Videoprogramm (VLC, MPC, PotPlayer, Netflix-App, Filme & TV …) Ton macht oder ein Browser im Vollbild Ton macht (Netflix, YouTube, Disney+ im Browser). 5 Sekunden nach dem Ende geht er wieder aus. Die Stärke dafür wählst du darunter. Eine oben von Hand gewählte Stufe hat Vorrang.
+  - **Vergleichen** (ab 2.38.0): Solange du „Gedrückt halten“ drückst, hörst du alles ganz ohne Bearbeitung, also ohne Kino-Modus, Equalizer, Korrektur, Raum und „gleich laut“. Loslassen, und alles ist wieder an.
+- **Gleich laut** (ab 2.38.0):
+  - *Alle Programme gleich laut:* YouTube, Spiel, Spotify und Co. kommen ähnlich laut an. Leise Programme werden sanft lauter (bis +9 dB), laute leiser. Deine Regler wirken weiter, Stille wird nicht angehoben. Nur für dich, der Stream bleibt unverändert.
+  - *Freunde in Discord gleich laut:* Pegel gleicht leise und laute Stimmen in Discord an (bis +12 dB). Dafür muss Discord über Pegel laufen, also **„Discord in Clips voll“** an sein (der Knopf „Einschalten“ steht gleich daneben).
+- **Korrektur für deinen Kopfhörer** (ab 2.38.0): Jeder Kopfhörer klingt anders. Auf [autoeq.app](https://autoeq.app) gibt es gemessene Korrekturen für tausende Modelle. Kopfhörer auswählen, als Equalizer-App „EqualizerAPO ParametricEq“ wählen, den Text mit „Preamp“ und „Filter 1 …“ kopieren und bei Pegel einfügen, dann „Übernehmen“. Pegel senkt vorher um den Preamp-Wert ab, damit nichts übersteuert. Mit dem Schalter an und aus, mit „Entfernen“ weg. Die Korrektur wirkt zusätzlich zum Equalizer.
+- **Natürlicher Raum** (ab 2.38.0, Aus, Leicht, Mittel, Stark): Auf Kopfhörern klingt Musik oft „im Kopf“. Damit hört jedes Ohr ein wenig vom anderen, wie bei Lautsprechern. Entspannter bei langem Hören, am besten für Musik und alte Stereo-Aufnahmen.
 - **Meine Voreinstellungen:** Den jetzigen Klang mit Namen und Farbe speichern, zum Beispiel „Valorant“. Gleicher Name überschreibt, das × löscht.
 - **Equalizer** für alles, was über Pegel läuft, wahlweise als **Balken** (ein leuchtender Regler je Band, glitzert mit der Musik) oder als **Kurve** (Punkte ziehen, Mausrad für die Schärfe). Darunter Werte eintippen, Punkte hinzufügen oder entfernen. Doppelklick auf einen Balken setzt ihn auf 0 dB.
-- **Gedrückt halten: Vorher hören** schaltet den Equalizer kurz aus, so hörst du den Unterschied.
+- **Gedrückt halten: Vorher hören** schaltet die ganze Bearbeitung kurz aus (wie „Vergleichen“), so hörst du den Unterschied.
 - Steuert Pegel deine BEACN-Geräte, stehen weiter unten **Hörgerät A/B** und (mit BEACN Mic) der **Kopfhörer am BEACN Mic**.
 - **Extra laut:** Bis zu achtmal lauter, wenn dir trotz voller Regler alles zu leise ist. Ein Begrenzer verhindert Kratzen. Nur für dich, der Stream bleibt gleich.
 
@@ -155,7 +162,7 @@ Die Einstellungen sind in vier Reiter aufgeteilt. Pegel merkt sich, welchen du z
 - **Ton:**
   - *Stream-Schutz:* Stream-Schutz an, aus oder ändern. **Spiel im Stream und in Clips:** Wie laut Spiel und Programme im Stream und in Clips sind, für dich ändert sich nichts. **Discord in Clips voll:** Siehe [7](#7-clips-aufnehmen). **Clips mit NVIDIA** (ab 2.36.0): siehe [7](#7-clips-aufnehmen).
   - *Wiedergabe:* **Worüber hörst du?**, **Zusätzliche Ausgänge (gleichzeitig)** und **Extra laut**. Mit den zusätzlichen Ausgängen gibst du denselben Ton auf mehrere Geräte zugleich aus, z. B. Boxen am PC und Subwoofer am Monitor. Jedes Gerät lässt sich einzeln an- und ausschalten. Das läuft über Pegels Mix, also nur bei eingeschaltetem Stream-Schutz.
-  - *Bei Problemen:* **Extra stabil** gegen Knacken auf schwächeren PCs.
+  - *Bei Problemen:* **Extra stabil** gegen Knacken auf schwächeren PCs. **Ton neu starten** (ab 2.38.0) startet nur den Ton-Teil neu, wenn der Ton hängt oder weg ist; das geht auch per Rechtsklick auf das Pegel-Symbol neben der Uhr. Pegel macht das auch von selbst: Hängt ein Ton-Teil 5 Sekunden lang oder nimmt das Gerät 3 Sekunden lang keinen Ton mehr an (z. B. nach dem Aufwachen aus dem Standby), startet Pegel ihn neu und zeigt kurz „Ton hing und wurde neu gestartet“. **Problem melden** legt eine zip-Datei „Pegel-Bericht“ auf den Desktop (Version, Windows, Geräte, Programme, Einstellungen und die letzten Meldungen von Pegel, keine Passwörter). Die kannst du weiterschicken, wenn etwas nicht klappt.
 - **Im Spiel:**
   - *Tastenkürzel:* Mikrofon stumm/an (Standard Strg+Alt+F9), nächstes Profil (Strg+Alt+F10) und Raum offen (Strg+Alt+F11). Sie funktionieren auch mitten im Spiel.
   - *Automatisch leiser:* Spiel und Musik werden für dich leiser, sobald jemand in Discord spricht. Wie viel leiser, stellst du ein.
@@ -323,8 +330,10 @@ Pegel installiert nichts in Windows und schickt keine Daten weg. Es fragt nur be
 | Datei | Inhalt |
 |---|---|
 | `index.html` | Oberfläche (Aussehen, Seiten, Start-Check) |
-| `motor/Programm.cs` | Steuerung: Programme erkennen, umleiten, speichern, kleiner Server |
-| `motor/Audio.cs` | Ton: Abgreifen, Mischen, Equalizer, Mikrofon-Effekte, Einmessen |
+| `motor/Programm.cs` | Steuerung: Programme erkennen, umleiten, speichern, Problem melden |
+| `motor/Programm.Server.cs`, `Programm.Extras.cs`, `Programm.Beacn.cs` | kleiner Server; Profile, Kino automatisch, Abstand; BEACN-Anbindung |
+| `motor/Audio.cs` | Ton: Abgreifen, Mischen, Kopfhörer-Klang, gleich laut, Mikrofon-Effekte, Einmessen |
+| `motor/test/klangtest.ps1` | Klangtest: prüft Kino-Modus, gleich laut und Raum mit Testsignalen |
 | `motor/Beacn.cs`, `motor/Pult.cs` | BEACN Mic und Mix Create |
 | `motor/Extras.cs` | Tastenkürzel und Anzeige im Bild |
 | `motor/Update.cs` | Updates |
