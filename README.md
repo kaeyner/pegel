@@ -269,6 +269,7 @@ Die Karten oben auf Mikrofon und Mix Create leuchten in der Lichtfarbe deines Mi
 |---|---|
 | Drehregler | Lautstärke der Pegel-Kanäle, der letzte ist der Ausgang |
 | Regler drücken | Stumm an und aus |
+| Mikro-Regler | Eigener Regler für dein Mikrofon wie in der BEACN-App: Drehen = Mikrofon-Lautstärke in Windows, Drücken = Mikrofon stumm (gilt überall, auch in Discord). Sitzt standardmäßig ganz vorne; auf der Seite Mix Create unter „Regler und Tasten“ auf „Vor dem Ausgang“ oder „Aus“ stellbar, Farbe unter „Farben der Regler“ |
 | Pfeiltasten | Nächste Seite mit Kanälen |
 | Mix-Taste | Hörgerät A/B wechseln |
 | Tasten unter den Reglern | **Frei belegbar** (Profil laden, nächstes Profil, Mikrofon stumm, Hörgerät wechseln). Auf der Seite Mix Create einstellen; ein **Tasten-Test** zeigt beim Drücken, welche Taste es ist |
