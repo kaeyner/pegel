@@ -272,7 +272,7 @@ Mikrofon ve Mix Create sayfalarının üstündeki kartlar mikrofonunun ışık r
 | Döner düğmeler | Pegel kanallarının ses seviyesi, sonuncusu çıkıştır |
 | Düğmeye basmak | Sessiz aç ve kapat |
 | Mikrofon düğmesi | BEACN uygulamasındaki gibi mikrofonun için ayrı bir düğme: çevirmek = Windows'taki mikrofon ses seviyesi, basmak = mikrofonu sessize al (her yerde geçerli, Discord'da da). Varsayılan olarak en başta, “Düğmeler ve tuşlar” altında açılıp kapatılabilir, rengi “Düğme renkleri” altında |
-| Düğme sıralaması | “Düğmeler ve tuşlar” altında her kanalı ve mikrofonu oklarla Mix Create'te durması gereken yere taşırsın, örneğin mikrofonu üçüncü sıraya. Çıkış her zaman en sağda kalır. “Sıralamayı sıfırla” normal sırayı geri getirir. Pegel mikserindeki sıralama bundan etkilenmez |
+| Düğme sıralaması | Ekran önizlemesinde (Mix Create sayfasının üstünde) bir düğmeyi fare veya parmağınla Mix Create'te durması gereken yere sürükle, örneğin mikrofonu üçüncü sıraya. Dörtten fazla düğme varsa her ekran sayfası ayrı bir resim olarak görünür ve sayfalar arasında da sürükleyebilirsin. Çıkış her zaman en sağda kalır. “Sıralamayı sıfırla” normal sırayı geri getirir. Pegel mikserindeki sıralama bundan etkilenmez |
 | Ok tuşları | Sonraki kanal sayfası |
 | Mix tuşu | Dinleme cihazı A/B değiştir |
 | Düğmelerin altındaki tuşlar | **Serbestçe atanabilir** (profil yükle, sonraki profil, mikrofon sessiz, dinleme cihazını değiştir). Mix Create sayfasında ayarlanır; bir **tuş testi** basınca hangi tuş olduğunu gösterir |
