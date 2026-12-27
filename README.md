@@ -74,7 +74,7 @@ Die Punkte passen sich deinem PC an. Mit einem BEACN Mic geht es zum Beispiel um
 Im **Mixer** hat jeder Kanal (Spiel, Browser, Musik …) zwei Balken:
 
 - **Ich**: Wie laut **du** etwas hörst. Den stellst du ein.
-- **Stream**: Wie laut es die Zuschauer in deinem **Discord-Stream** hören. Der bleibt immer auf 100 % (Schloss-Symbol).
+- **Stream**: Wie laut es die Zuschauer in deinem **Discord-Stream** hören. Normal bleibt der Balken fest auf 100 % (Schloss-Symbol). Ist dir im Stream etwas zu laut, zum Beispiel die Musik, tippst du auf das **Schloss über dem Balken**. Dann kannst du den Kanal **nur im Stream** leiser machen (bis 10 %), du selbst hörst ihn unverändert. Noch mal aufs Schloss tippen sperrt den Balken wieder, der Wert bleibt. Ist etwas leiser gestellt, steht die Zahl in Orange, und oben im Mixer siehst du, welche Kanäle betroffen sind. Doppelklick auf den offenen Balken stellt wieder 100 % ein.
 
 So kannst du dir das Spiel leise stellen, um deine Freunde gut zu verstehen, und im Stream ist es trotzdem gut zu hören.
 
