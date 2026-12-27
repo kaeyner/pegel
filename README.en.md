@@ -139,9 +139,16 @@ The Windows **system sounds** (notifications, error sounds) also show up as thei
 - A glowing card at the top shows what you're listening on and which sound is on. It glows and sparkles with the music in the color of the sound.
 - **Presets:** Neutral, More bass, Bass boost, Hear footsteps, Clear voices, Music, Movies and shows, Movies: clear voices, Warm, Brilliant, Softer highs and Quiet in the evening. Each tile shows its curve.
 - **Movie mode** (Off, Light, Medium, Strong, Maximum) is meant for movies and shows. Voices get louder and clearer, loud explosions and music quieter, whispers louder, so you don't have to keep reaching for the volume. It affects everything you hear through Pegel, but not the stream, and also works with the equalizer off. With 5.1/7.1 it lifts the center channel, with stereo the middle. Music and effects from the sides, the bass channel and low tones (explosions) are also turned down, more with each level. If music or action is still too loud, pick “Maximum”. If it is off, the preset “Movies: clear voices” sets it to Medium.
+  - **Automatically for movies** (from 2.38.0): Movie mode turns on by itself as soon as a video app (VLC, MPC, PotPlayer, Netflix app, Movies & TV …) plays sound or a full-screen browser plays sound (Netflix, YouTube, Disney+ in the browser). It turns off again 5 seconds after it ends. You choose the strength for it below. A level picked by hand above takes priority.
+  - **Compare** (from 2.38.0): While you hold “Hold”, you hear everything completely unprocessed, i.e. without movie mode, equalizer, correction, space and “equal loudness”. Let go, and everything is back on.
+- **Equal loudness** (from 2.38.0):
+  - *All apps equally loud:* YouTube, game, Spotify and co. arrive at a similar volume. Quiet apps get gently louder (up to +9 dB), loud ones quieter. Your sliders still work, silence is not raised. Just for you, the stream stays unchanged.
+  - *Friends in Discord equally loud:* Pegel evens out quiet and loud voices in Discord (up to +12 dB). For this, Discord has to run through Pegel, i.e. **“Discord at full volume in clips”** has to be on (the “Turn on” button is right next to it).
+- **Correction for your headphones** (from 2.38.0): Every headphone sounds different. [autoeq.app](https://autoeq.app) has measured corrections for thousands of models. Choose your headphones, pick “EqualizerAPO ParametricEq” as the equalizer app, copy the text with “Preamp” and “Filter 1 …”, paste it into Pegel and click “Apply”. Pegel lowers the volume by the preamp value first so nothing clips. Switch it on and off with the toggle, “Remove” deletes it. The correction works on top of the equalizer.
+- **Natural space** (from 2.38.0, Off, Light, Medium, Strong): On headphones, music often sounds “inside your head”. With this, each ear hears a little of the other, like with speakers. More relaxed for long listening, best for music and old stereo recordings.
 - **My presets:** Save the current sound with a name and color, e.g. "Valorant". The same name overwrites, the × deletes.
 - **Equalizer** for everything that runs through Pegel, either as **bars** (one glowing fader per band, sparkles with the music) or as a **curve** (drag points, mouse wheel for sharpness). Below, type in values, add or remove points. Double-click a bar to set it to 0 dB.
-- **Hold: hear before** turns the equalizer off briefly so you can hear the difference.
+- **Hold: hear before** turns off all processing briefly (like “Compare”) so you can hear the difference.
 - When Pegel controls your BEACN devices, **listening device A/B** and (with a BEACN Mic) the **headphones on the BEACN Mic** are further down.
 - **Extra loud:** up to eight times louder if everything is too quiet for you even with full faders. A limiter prevents crackling. Only for you, the stream stays the same.
 
@@ -157,7 +164,7 @@ The settings are split into four tabs. Pegel remembers which one you had open la
 - **Sound:**
   - *Stream protection:* turn stream protection on, off or change it. **Game in stream and clips:** how loud game and apps are in the stream and in clips, nothing changes for you. **Discord at full volume in clips:** see [7](#7-recording-clips). **Clips with NVIDIA** (since 2.36.0): see [7](#7-recording-clips).
   - *Playback:* **What are you listening through?**, **Additional outputs (at the same time)** and **Extra loud**. With additional outputs you play the same sound on several devices at once, e.g. speakers on the PC and a subwoofer on the monitor. Each device can be turned on and off individually. This runs through Pegel's mix, so only with stream protection turned on.
-  - *If there are problems:* **Extra stable** against crackling on weaker PCs.
+  - *If there are problems:* **Extra stable** against crackling on weaker PCs. **Restart audio** (from 2.38.0) restarts only the audio part when the sound is stuck or gone; also available by right-clicking the Pegel icon next to the clock. Pegel also does this by itself: if an audio part hangs for 5 seconds or the device stops accepting sound for 3 seconds (e.g. after waking from sleep), Pegel restarts it and briefly shows “Audio got stuck and was restarted”. **Report a problem** puts a zip file “Pegel-Bericht” on your desktop (version, Windows, devices, apps, settings and Pegel’s latest messages, no passwords). You can send it to someone when something doesn’t work.
 - **In game:**
   - *Keyboard shortcuts:* microphone mute/on (default Ctrl+Alt+F9) next profile (Ctrl+Alt+F10) and room open (Ctrl+Alt+F11). They work even in the middle of a game.
   - *Automatically quieter:* game and music get quieter for you as soon as someone speaks in Discord. You set how much quieter.
@@ -323,8 +330,10 @@ Open the Pegel folder in your AI tool (Claude Code, Cursor, Copilot etc.) and de
 | File | Contents |
 |---|---|
 | `index.html` | User interface (look, pages, setup check) |
-| `motor/Programm.cs` | Control: detect apps, reroute, save, small server |
-| `motor/Audio.cs` | Sound: capture, mixing, equalizer, microphone effects, measuring |
+| `motor/Programm.cs` | Control: detect apps, reroute, save, report a problem |
+| `motor/Programm.Server.cs`, `Programm.Extras.cs`, `Programm.Beacn.cs` | small server; profiles, automatic movie mode, distance; BEACN connection |
+| `motor/Audio.cs` | Sound: capture, mixing, headphone sound, equal loudness, microphone effects, measuring |
+| `motor/test/klangtest.ps1` | Sound test: checks movie mode, equal loudness and space with test signals |
 | `motor/Beacn.cs`, `motor/Pult.cs` | BEACN Mic and Mix Create |
 | `motor/Extras.cs` | Keyboard shortcuts and on-screen display |
 | `motor/Update.cs` | Updates |
