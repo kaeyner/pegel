@@ -76,7 +76,7 @@ Maddeler bilgisayarına uyum sağlar. Örneğin BEACN Mic ile sanal kablolar yer
 **Mikserde** her kanalın (Oyun, Tarayıcı, Müzik …) iki çubuğu var:
 
 - **Ben**: bir şeyi **senin** ne kadar yüksek duyduğun. Bunu sen ayarlarsın.
-- **Yayın**: **Discord yayınındaki** izleyicilerin onu ne kadar yüksek duyduğu. Bu her zaman %100'de kalır (kilit simgesi).
+- **Yayın**: **Discord yayınındaki** izleyicilerin onu ne kadar yüksek duyduğu. Normalde bu kaydırıcı %100'de sabittir (kilit simgesi). Yayında bir şey çok yüksekse, örneğin müzik, **kaydırıcının üstündeki kilide** dokun. Böylece kanalı **sadece yayında** kısabilirsin (%10'a kadar), sen aynı şekilde duymaya devam edersin. Kilide tekrar dokunmak kaydırıcıyı yeniden kilitler, değer kalır. Bir şey kısıldığında sayı turuncu görünür ve mikserin üstünde hangi kanalların etkilendiğini görürsün. Açık kaydırıcıya çift tıklamak yeniden %100 yapar.
 
 Böylece arkadaşlarını iyi anlamak için oyunu kendin için kısabilirsin, yayında yine de iyi duyulur.
 
