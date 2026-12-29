@@ -116,7 +116,7 @@ The Windows **system sounds** (notifications, error sounds) also show up as thei
 ### Microphone
 **Without a BEACN Mic** Pegel processes your voice itself:
 - **Set up automatically:** Pegel listens for about 10 seconds (stay quiet, soft hiss in your headphones, then speak) and sets gain, noise gate, compressor, echo protection, tone and background filter to match.
-- **Sound:** Natural, Clear, Bassy, Warm or Podcast.
+- **Sound:** Natural, Clear, Bassy, Warm, Podcast or Studio (warm and rich, inspired by a Shure SM7B).
 - **Microphone effects:** so Discord gets the processed voice, Pegel sends it to a virtual cable (e.g. VB-CABLE). In Discord you then choose “CABLE Output” as the microphone. Without a cable Discord hears your microphone unprocessed, which works too.
 - **Microphone channel:** for sound cards where the microphone only arrives on the left or right.
 - **Remove background noise** (Off, Light, Medium, Strong, Maximum): since 2.30 an AI works here (RNNoise, the same one built into OBS). It recognizes your voice and filters out everything else. A first stage removes steady noise (fans, hum, air conditioning). From **“Strong”** on, keyboard and mouse disappear too, and in speech pauses a gate closes that only opens when your voice is detected. **“Maximum”** is as strong as Krisp: only your voice gets through, and quieter voices further away in the room stay out once Pegel has heard your voice for a few seconds. Delay about 40 ms. If you use this, turn off Krisp in Discord. Keyboard or other voices exactly while you speak can't be removed completely even by the AI, but they get much quieter. Since 2.33 your voice sounds more natural with it: the gate looks 20 ms ahead (quiet word beginnings like “s”, “f” or “h” stay on), stays open longer on hissing sounds and word endings and then closes softly instead of abruptly. The first stage now filters only at “medium”, so nothing gets filtered twice. In testing, “Maximum” cut off only a third as many spots as before, and the pauses still stay silent. At the very end there is always a limiter, so your voice never clips or suddenly gets too loud.
@@ -247,7 +247,7 @@ The cards at the top of Microphone and Mix Create glow in your mic's light color
 - Gain, output
 - Noise suppression, noise gate, compressor
 - S sounds, clarity, bass and the equalizer in the mic
-- **Sound:** Natural, Clear, Bassy, Warm or Podcast, with one click. Pegel sets the equalizer, compressor, S sounds and clarity directly in the mic (a backup is made once first). You can fine-tune the equalizer by hand afterwards. Needs firmware 1.3 or later.
+- **Sound:** Natural, Clear, Bassy, Warm, Podcast or Studio (inspired by a Shure SM7B), with one click. Pegel sets the equalizer, compressor, S sounds and clarity directly in the mic (a backup is made once first). You can fine-tune the equalizer by hand afterwards. Needs firmware 1.3 or later.
 
 **“Set up automatically”** measures your BEACN Mic:
 - You don't need to change anything beforehand. If needed, Pegel takes over the mic from the BEACN app by itself, measures exactly the BEACN Mic (no matter which microphone is the Windows default), unmutes it in Windows, sets it to 100 % and allows microphone access in Windows as far as possible without admin rights.
