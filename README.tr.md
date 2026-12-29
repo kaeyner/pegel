@@ -116,7 +116,7 @@ Windows'un **sistem sesleri** (bildirimler, hata sesleri) de kendi “programı�
 ### Mikrofon
 **BEACN Mic olmadan** Pegel sesini kendisi işler:
 - **Otomatik ayarla:** Pegel yaklaşık 10 saniye dinler (sessiz ol, kulaklıkta hafif hışırtı, sonra konuş) ve kazancı, gürültü kapısını, kompresörü, yankı korumasını, ton rengini ve arka plan filtresini uygun şekilde ayarlar.
-- **Ses tonu:** Doğal, Net, Basslı, Sıcak veya Podcast.
+- **Ses tonu:** Doğal, Net, Basslı, Sıcak, Podcast veya Stüdyo (Shure SM7B'den esinlenen sıcak ve dolgun ses).
 - **Mikrofon efektleri:** Discord işlenmiş sesi alsın diye Pegel onu sanal bir kabloya (ör. VB-CABLE) gönderir. Discord'da mikrofon olarak “CABLE Output” seçersin. Kablo olmadan Discord mikrofonunu işlenmemiş duyar, bu da olur.
 - **Mikrofon kanalı:** mikrofonun sadece solda veya sağda geldiği ses kartları için.
 - **Arka plan gürültüsünü kaldır** (Kapalı, Hafif, Orta, Güçlü, Maksimum): 2.30'dan itibaren burada bir yapay zekâ çalışır (OBS'de de bulunan RNNoise). Sesini tanır ve geri kalan her şeyi filtreler. Önce bir ön aşama sabit gürültüyü kaldırır (fanlar, uğultu, klima). **“Güçlü”**den itibaren klavye ve fare de kaybolur ve konuşma aralarında sadece sesin algılandığında açılan bir kapı kapanır. **“Maksimum”** Krisp kadar güçlüdür: sadece sesin geçer, Pegel sesini birkaç saniye duyduktan sonra odada daha uzaktaki kısık sesler de dışarıda kalır. Gecikme yaklaşık 40 ms. Bunu kullanıyorsan Discord'da Krisp'i kapat. Tam konuştuğun anda gelen klavye veya başka sesleri yapay zekâ da tamamen kaldıramaz, ama belirgin şekilde kısılırlar. 2.33'ten itibaren ses bu sırada daha doğal duyulur: Kapı 20 ms ileriye bakar (“s”, “f” veya “h” gibi kısık kelime başları kalır), tıslama seslerinde ve kelime sonlarında daha uzun açık kalır, sonra aniden değil yumuşakça kapanır. Ön aşama artık sadece “orta” filtreler, böylece hiçbir şey iki kez filtrelenmez. Testte “Maksimum” öncekinin sadece üçte biri kadar yeri kesti, aralar yine de sessiz kalır. En sonda her zaman bir sınırlayıcı vardır, böylece sesin asla bozulmaz ya da aniden çok yükselmez.
@@ -247,7 +247,7 @@ Mikrofon ve Mix Create sayfalarının üstündeki kartlar mikrofonunun ışık r
 - Kazanç, çıkış
 - Gürültü azaltma, gürültü kapısı, kompresör
 - S sesleri, netlik, bass ve mikrofondaki ekolayzır
-- **Ses:** Doğal, Net, Basslı, Sıcak veya Podcast, tek tıkla. Pegel bunun için ekolayzırı, kompresörü, S seslerini ve netliği doğrudan mikrofonda ayarlar (önce bir kez yedek alınır). Ekolayzırı sonra elle ince ayarlayabilirsin. Yazılım 1.3 veya üzeri gerekir.
+- **Ses:** Doğal, Net, Basslı, Sıcak, Podcast veya Stüdyo (Shure SM7B'den esinlenen), tek tıkla. Pegel bunun için ekolayzırı, kompresörü, S seslerini ve netliği doğrudan mikrofonda ayarlar (önce bir kez yedek alınır). Ekolayzırı sonra elle ince ayarlayabilirsin. Yazılım 1.3 veya üzeri gerekir.
 
 **“Otomatik ayarla”** BEACN Mic'ini ölçer:
 - Önceden hiçbir şeyi değiştirmen gerekmez. Gerekirse Pegel mikrofonu BEACN uygulamasından kendisi devralır, tam olarak BEACN Mic'i ölçer (Windows varsayılanı hangi mikrofon olursa olsun), Windows'ta sesini açar, %100'e getirir ve yönetici hakları olmadan mümkün olduğu kadar Windows'ta mikrofon erişimine izin verir.
