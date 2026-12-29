@@ -114,7 +114,7 @@ Auch die **Systemklänge** von Windows (Benachrichtigungen, Fehlertöne) tauchen
 ### Mikrofon
 **Ohne BEACN Mic** bearbeitet Pegel deine Stimme selbst:
 - **Automatisch einstellen:** Pegel hört gut 10 Sekunden zu (still sein, leises Rauschen im Kopfhörer, dann sprechen) und stellt Verstärkung, Rauschsperre, Kompressor, Echo-Schutz, Klangfarbe und Hintergrundfilter passend ein.
-- **Klang:** Natürlich, Klar, Bassig, Warm oder Podcast.
+- **Klang:** Natürlich, Klar, Bassig, Warm, Podcast oder Studio (warm und satt, angelehnt an ein Shure SM7B).
 - **Mikrofon-Effekte:** Damit Discord die bearbeitete Stimme bekommt, schickt Pegel sie an ein virtuelles Kabel (z. B. VB-CABLE). In Discord wählst du dann „CABLE Output“ als Mikrofon. Ohne Kabel hört Discord dein Mikrofon unbearbeitet, das geht auch.
 - **Mikrofon-Kanal:** Für Soundkarten, bei denen das Mikrofon nur links oder rechts ankommt.
 - **Hintergrundgeräusche entfernen** (Aus, Leicht, Mittel, Stark, Maximal): Ab 2.30 arbeitet hier eine KI (RNNoise, wie sie auch in OBS steckt). Sie erkennt deine Stimme und filtert alles andere heraus. Eine Vorstufe nimmt zuerst gleichmäßiges Rauschen weg (Lüfter, Brummen, Klimaanlage). Ab **„Stark“** verschwinden auch Tastatur und Maus, und in Sprechpausen schließt eine Sperre, die nur bei erkannter Stimme öffnet. **„Maximal“** ist so stark wie Krisp: Nur deine Stimme kommt durch, auch leisere Stimmen weiter weg im Raum lässt Pegel draußen, sobald es deine Stimme ein paar Sekunden gehört hat. Verzögerung etwa 40 ms. Nutzt du das, schalte Krisp in Discord aus. Tastatur oder andere Stimmen genau in dem Moment, in dem du sprichst, kann auch die KI nicht ganz entfernen, sie werden aber deutlich leiser. Ab 2.33 klingt die Stimme dabei natürlicher: Die Sperre schaut 20 ms voraus (leise Wortanfänge wie „s“, „f“ oder „h“ bleiben dran), hält bei Zischlauten und Wortenden länger offen und schließt danach weich statt abrupt. Die Vorstufe filtert nur noch „mittel“, damit nichts doppelt weggefiltert wird. Im Test wurden bei „Maximal“ nur noch ein Drittel so viele Stellen abgeschnitten wie vorher, die Pausen bleiben trotzdem still. Ganz am Ende sitzt immer ein Begrenzer, damit deine Stimme nie übersteuert oder plötzlich zu laut wird.
@@ -245,7 +245,7 @@ Die Karten oben auf Mikrofon und Mix Create leuchten in der Lichtfarbe deines Mi
 - Verstärkung, Ausgang
 - Rauschunterdrückung, Geräusch-Sperre, Kompressor
 - S-Laute, Klarheit, Bass und der Equalizer im Mic
-- **Klang:** Natürlich, Klar, Bassig, Warm oder Podcast, mit einem Klick. Pegel stellt dafür Equalizer, Kompressor, S-Laute und Klarheit direkt im Mic ein (vorher wird einmal gesichert). Den Equalizer kannst du danach von Hand nachstellen. Braucht Firmware ab 1.3.
+- **Klang:** Natürlich, Klar, Bassig, Warm, Podcast oder Studio (angelehnt an ein Shure SM7B), mit einem Klick. Pegel stellt dafür Equalizer, Kompressor, S-Laute und Klarheit direkt im Mic ein (vorher wird einmal gesichert). Den Equalizer kannst du danach von Hand nachstellen. Braucht Firmware ab 1.3.
 
 **„Automatisch einstellen“** misst dein BEACN Mic:
 - Du musst vorher nichts umstellen. Pegel übernimmt das Mic bei Bedarf selbst von der BEACN-App, misst genau das BEACN Mic (egal, welches Mikrofon Windows-Standard ist), schaltet es in Windows an und auf 100 % und erlaubt den Mikrofonzugriff in Windows, soweit das ohne Admin geht.
