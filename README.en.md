@@ -175,6 +175,17 @@ The settings are split into four tabs. Pegel remembers which one you had open la
 - **Sound card** is its own tab on the left. It appears as soon as Pegel detects a real sound card (built-in or external, not virtual cables, BEACN devices or sound over HDMI). At the top you see the active playback device with live level, sample rate/bit/channels as tiles, volume as well as exclusive mode and audio enhancements. Below, every detected sound card is shown as its own tile with connection type (USB, PCIe, HD Audio …), manufacturer, driver version with date and status. To change anything, a button leads straight into the Windows sound settings. This is safe, nothing is changed in the background.
 - **Trust Pegel** (under App): with “Trust Pegel” you register Pegel's signature as trusted on your PC once. Windows asks for confirmation itself, confirm with “Yes”. This helps against false alarms from your antivirus. If it's already done, there's a checkmark.
 
+### Extras (from 2.50, all off until you turn them on)
+Nothing changes by itself after the update. You turn each of these on individually:
+- **Soundboard** (Settings → In game): play MP3, WAV or OGG files (30 seconds max) with a click or shortcut, **for you**, **for Discord** or **both**. A **Sounds** page then appears on the left. For Discord to hear them, choose the device Discord uses as its microphone (e.g. “CABLE Input”) under “Sounds for Discord via”. “Automatic” uses the path of the microphone effects. Press again to stop a sound.
+- **Push-to-talk / cough key** (Settings → In game): with push-to-talk your microphone is only on while you hold the key. With the cough key it is muted while you hold it. A single key is enough, even Space, Caps Lock or a mouse side button. The game still gets the key.
+- **Night mode** (Settings → Sound): between two times (default 11 pm–7 am) everything you hear gets gently quieter (default 6 dB). “Even volume at night” evens out loud and quiet programs and Discord voices. The Discord stream stays at full volume.
+- **Hearing protection** (Settings → Sound): a limiter catches sudden loud moments before they reach your headphones (adjustable limit). Pegel also roughly counts how long you listened today and how much of it was loud.
+- **What was loud?** (Settings → Sound): a timeline of the last 15 minutes shows when each program made sound. Kept in memory only.
+- **Remote control** (Settings → App): control Pegel via web addresses, for example with a Stream Deck plugin that calls addresses (“API Ninja”, “Web Requests”, method GET), or from your phone. The addresses contain a secret key; “Generate new” invalidates old addresses. Default: only from this PC. With “From the phone too (on Wi-Fi)” you open the shown address in your phone's browser and get a remote with mic mute, open room, sounds, profiles and channel sliders (Windows asks once about the firewall: allow “Private networks”). Commands: `mute`, `mikro-an`, `mikro-aus`, `naechstes-profil`, `raum`, `stille`, `sound/<id>`, `profil/<name or number>`, `kanal/<channel>/plus|minus|stumm|0–100`.
+- **Mic test** (Microphone page, always there): records 5 seconds the way Discord hears you and plays them back.
+- **Pegel's resource use** (Settings → App): shows how much CPU and memory Pegel is using right now. Optionally Pegel warns at the top of the screen if it uses unusually much for a while (at most every 30 minutes).
+
 ---
 
 ## 5. Setting up Discord
