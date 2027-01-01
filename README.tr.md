@@ -175,6 +175,17 @@ Ayarlar dört sekmeye ayrılmıştır. Pegel en son hangisini açık bıraktığ
 - **Ses kartı** soldaki ayrı bir sekmedir. Pegel gerçek bir ses kartı algılar algılamaz görünür (dahili veya harici; sanal kablolar, BEACN cihazları ve HDMI üzerinden ses sayılmaz). Üstte aktif kayıttan yürütme cihazını canlı seviyesiyle, örnekleme hızı/bit/kanalları kutucuklar hâlinde, ses seviyesini, özel modu ve ses geliştirmelerini görürsün. Altında algılanan her ses kartı bağlantı türü (USB, PCIe, HD Audio …), üretici, tarihiyle sürücü sürümü ve durumuyla birlikte kendi kutucuğunda gösterilir. Değiştirmek için bir düğme doğrudan Windows ses ayarlarına götürür. Bu güvenlidir, arka planda hiçbir şey değiştirilmez.
 - **Pegel'e güven** (Program altında): “Pegel'e güven” ile Pegel'in imzasını bilgisayarında bir kez güvenilir olarak kaydedersin. Windows kendisi onay ister, “Evet” ile onayla. Bu, virüs tarayıcısının yanlış alarmlarına karşı yardımcı olur. Zaten yapıldıysa orada bir onay işareti görünür.
 
+### Ekstralar (2.50'den itibaren, sen açana kadar hepsi kapalı)
+Güncellemeden sonra hiçbir şey kendiliğinden değişmez. Bunların her birini tek tek açarsın:
+- **Ses paneli** (Ayarlar → Oyunda): MP3, WAV veya OGG dosyalarını (en fazla 30 saniye) tıklayarak veya kısayolla çal: **senin için**, **Discord için** ya da **ikisi için**. Solda **Sesler** sayfası belirir. Discord'un duyması için “Discord için sesler şuradan” altında Discord'un mikrofon olarak kullandığı cihazı seç (ör. “CABLE Input”). “Otomatik” mikrofon efektlerinin yolunu kullanır. Tekrar basmak sesi durdurur.
+- **Bas-konuş / öksürük tuşu** (Ayarlar → Oyunda): Bas-konuşta mikrofonun yalnızca tuşu basılı tuttuğun sürece açıktır. Öksürük tuşunda tuttuğun sürece sessizdir. Tek bir tuş yeterli, Boşluk, Caps Lock veya farenin yan tuşu da olur. Oyun tuşu yine de alır.
+- **Gece modu** (Ayarlar → Ses): İki saat arasında (varsayılan 23–07) duyduğun her şey yumuşakça kısılır (varsayılan 6 dB). “Geceleri her şey eşit seste” yüksek ve alçak programları ve Discord seslerini eşitler. Discord yayını tam seste kalır.
+- **Kulak koruması** (Ayarlar → Ses): Bir sınırlayıcı ani yüksek sesleri kulaklığa ulaşmadan yakalar (üst sınır ayarlanabilir). Ayrıca Pegel bugün yaklaşık ne kadar ses dinlediğini ve bunun ne kadarının yüksek olduğunu sayar.
+- **Ne yüksekti?** (Ayarlar → Ses): Son 15 dakikanın zaman çizelgesi her programın ne zaman ses çıkardığını gösterir. Yalnızca bellekte tutulur.
+- **Uzaktan kumanda** (Ayarlar → Program): Pegel'i web adresleriyle kontrol et, örneğin adres çağıran bir Stream Deck eklentisiyle (“API Ninja”, “Web Requests”, yöntem GET) veya telefondan. Adresler gizli bir anahtar içerir, “Yeniden oluştur” eski adresleri geçersiz kılar. Varsayılan: yalnızca bu bilgisayardan. “Telefondan da (Wi-Fi'de)” ile gösterilen adresi telefonun tarayıcısında açarsın ve mikrofon sessiz, oda açık, sesler, profiller ve kanal sürgüleri olan bir kumanda elde edersin (Windows bir kez güvenlik duvarını sorar: “Özel ağlar”a izin ver). Komutlar: `mute`, `mikro-an`, `mikro-aus`, `naechstes-profil`, `raum`, `stille`, `sound/<id>`, `profil/<ad veya numara>`, `kanal/<kanal>/plus|minus|stumm|0–100`.
+- **Mikrofon testi** (Mikrofon sayfası, her zaman var): Discord'un seni duyduğu gibi 5 saniye kaydeder ve sonra sana çalar.
+- **Pegel'in kaynak kullanımı** (Ayarlar → Program): Pegel'in şu an ne kadar işlemci ve bellek kullandığını gösterir. İstersen Pegel bir süre alışılmadık derecede çok kullanırsa ekranın üstünde uyarır (en fazla 30 dakikada bir).
+
 ---
 
 ## 5. Discord'u doğru ayarlamak
